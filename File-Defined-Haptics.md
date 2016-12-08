@@ -1,125 +1,90 @@
-Note: **all haptics must be within one folder**. 
+Note: **all haptics must be within the StreamingAssets folder**. 
 
-*The directory structure of haptic files is under development. We do not want to rush this, as it will impact backwards compatibility and will shape the future SDK.*
-
+[Click here](#use-in-unity) to jump to use of file-defined haptics in C#.
 ***
 
 
-For examples of file-defined haptics, see the `StreamingAssets/NS Haptics` directory in the SDK. 
+For examples of file-defined haptics, see the `StreamingAssets/NS Core` and `StreamingAssets/NS Demos` directories in the SDK. 
+
 Haptic files come in three flavors: [sequences](#sequences), [patterns](#patterns), and [experiences](#experiences).
 
 
 
 ### Sequences
-A sequence is a list of *one or more [waveforms](haptic-effects)* that play on a single motor. 
-Sequence may map directly onto a single waveform, but this is not necessary.
+A sequence is a list of *one or more [effects](haptic-effects)* that play on a single motor. 
+A sequence may map directly onto a single effect as is the case in `NS Core`, but this is not necessary.
 
 ```json
-    {"sequence":
-      [
-        {
-          "time" : 0.0,
-          "atom" : {"waveform" : "Sharp_Tick_100"}
-        },
-        {
-          "time" : 0.2,
-          "atom" : {"waveform" : "Sharp_Tick_100"}
-        },
-        {
-          "time" : 0.4,
-          "atom" : {"waveform" : "Sharp_Tick_100", "duration" : 1.0}
-        }
-      ] 
-    }
+    {"sequence": [	{"time" : 0.0, "effect" : "bump", "strength" : 1.0, "duration" : 0.0}	]}
 ```
 
-This sequence contains three waveforms, each at different time offsets. The list of possible waveforms is in the API Docs under `NullSpace.API.Enums.Effects`.
+This sequence contains one effect, at time offset `0.0`, playing at full strength. Any effect with a duration of `0.0` will play for its natural duration, which is about 1/10 of a second. 
 
 ### Patterns
-One step up from sequences, patterns are the bread and butter of a haptic artist. A pattern is a collection of sequences on at different locations.
+One step up from sequences, patterns are the bread and butter of a haptic artist. A pattern is a collection of sequences on one or more areas. 
 Think a gunshot, a punch, a teleportation effect, or a shockwave. 
 
 ```json
-       {  
-         "pattern":[  
-            {  
-               "time":0.0,
-               "frame":[  
-                  {  
-                     "sequence" : "rumble.sequence",
-                     "location" : "lower_ab",
-                     "side" : "inherit",
-                     "repeat" : 2
-                  }
-               ]
-            }
-         ]
-      }
+      {
+	"pattern" : [
+		{"time" : 0.0, "sequence" : "ns.demos.click_click_click", "area": "Lower_Ab_Left"},
+		{"time" : 3.8, "sequence" : "ns.demos.click_click_click", "area": "Mid_Ab_Left"},
+		{"time" : 7.6, "sequence" : "ns.demos.click_click_click", "area": "Upper_Ab_Left"}
+	]
+}
+
 ```
 
-This is a pattern containing only one time offset. A `frame` is a slice into time, which can contain multiple sequences on multiple motors. 
+This pattern contains three sequences, each within the `ns.demos` namespace. Your patterns and experiences can reference ours by using the relevant namespace, which can be found in the `config.json` file in a haptic asset folder. 
 
-Here, the sole offset's frame contains only one sequence. Specification of where that sequence should play is left up to an experience file, or the programmer at runtime. This is indicated by `"side" : "inherit"`. 
-
-**The location of sequences must be specified here.**
+Areas can be specified using the same names as the `AreaFlag` enum in the SDK, and can be combined using the `|` operator. For example, you could write `"area" : "Mid_Ab_Left|Right_All"`.
 
 
 ### Experiences
 An experience is best thought of as a collection of time indexed patterns, and is suitable for long running (think movie-like, on-rails) haptic experiences. 
 
 ```json
-    {  
-       "experience": [  
-        {  
-             "time": 0.0,
-             "pattern" : "lower_pads_rumble.pattern",
-             "side" : "mirror",
-             "repeat" : 5
-        }
-       ]
-    }
+    {
+	"experience" : [
+		{"time" : 0.0, "pattern" : "ns.demos.test"}
+ 		{"time" : 5.0, "pattern" : "ns.demos.test"}
+
+	]
+}
+
 ```
-This is a basic experience containing only one pattern. This pattern is referenced by name, and is repeated five times. Additionally, this pattern will run on both sides of the suit (`"mirror"`) if `lower_pads_rumble` is using the `"inherit"` modifier. If `lower_pads_rumble` specifies a side, then it **will not be overridden**. Patterns are simple array elements in an experience. 
+This experience contains two patterns. The first will play immediately, while the second will begin playing after five seconds. 
 
 ***
 
 ### Use in Unity
 After you save your file with the correct extensions (`.pattern`, `.pat`, `.experience`, `.exp`, `.sequence`, `.seq`), it can be used through the SDK.
 
-**Be sure to validate the files first, as explained [here](haptics-validator)**. 
+Sequences, Patterns, and Experiences can be created by calling their constructors with a namespaced name as the argument. 
 
-First, acquire a reference to `NSManager.Instance.HapticLoader`. Also, set the `BasePath` property, which specifies where to 
-find the haptic files.
+`new Sequence("ns.click")`
 
-```c#
-    var haptics = NSManager.Instance.HapticLoader;
-    haptics.BasePath = System.IO.Path.Combine(Application.streamingAssetsPath, "Your Haptics Folder");
-```
+`new Pattern("yourcompany.gunshot")`
 
-Then, play an experience, pattern or sequence using the relevant methods.
+`new Experience("yourcompany.movie")`
 
-```c#  
-    haptics.PlayPattern("lava_burn", Side.Left);
-    haptics.PlayPattern("lava_burn"); //will default to Side.Mirror if not specified
-    haptics.PlayExperience("lava_2016_the_movie")
-    haptics.PlaySequence("ouch_sharp", Location.Chest_Left)
-```
+The act of calling the constructor represents acquiring an asset. If you have a gigantic haptic file, it would not be a good idea to call `new Experience()` in a tight loop, but rather in your setup code. 
 
-These methods are designed for ease of use, but come with some caveats. 
+Then, call the `CreateHandle(..)` method:
 
-__Be aware that the first time a file is played, it will be hot loaded into memory.__ 
+`new Sequence("ns.click").CreateHandle(AreaFlag.Chest_Left)`
 
-If you attempt to play a gigantic experience file, it may take a while to load. While this 
-operation is asynchronous, there *will* be a delay present between programmatic triggering and feeling it on the suit. 
+`new Pattern("ns.test").CreateHandle()`
 
-To solve this, explicitly load large files up front in a Start() method. You may choose to block while waiting for the file like so:
-```c#
-    haptics.LoadBlocking("whatever.pattern"); //note the file extension, to help the SDK find the file 
-```
+The `CreateHandle` method returns a `HapticHandle` which can be used to manipulate the haptic effect. 
+The methods available on `HapticHandle` are `Play`, `Pause`, and `Reset`. 
 
-Or load asynchronously:
-```c#
-    var result = haptics.LoadAsync("whatever.exp", OptionalAsyncCallback); //note the extension, and optional callback
-```
-Here, `result` will be an `IAsyncResult` which can be queried to see if the load is complete.
-To play a previously loaded file, use the same methods as above.
+`Play` will play the effect until completion. 
+- Calling `Play` after the effect is already playing has no effect
+- If the effect finishes, calling `Play` will restart the effect
+
+`Pause` will pause the effect.
+
+`Reset` will "seek" the effect to the beginning, allowing it to be played again.
+
+Additionally, `Dispose` will release the haptic handle, allowing the haptics engine to reclaim resources. 

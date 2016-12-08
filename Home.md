@@ -9,7 +9,7 @@ Current requirements:
 2. Plug one end of the Micro USB into the suit, and the other end into a free USB port on your computer.
 3. Around 10 seconds after connecting to the computer or connecting power, the suit should play a startup routine, activating all motors. 
 
-## Install the service
+### Install the service
 1. See the README.md in this repo
 
 ### Unity SDK

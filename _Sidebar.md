@@ -14,5 +14,4 @@
 * [Can't connect to suit](can't-connect-to-suit)
 * [Suit reconnects frequently](frequent-reconnects)
 * [Uncommanded vibrations](Uncommanded-vibrations)
-* [My effect won't play](ghost-effects)
 * [Only one half of the suit vibrates] (only-one-half-of-the-suit-vibrates)

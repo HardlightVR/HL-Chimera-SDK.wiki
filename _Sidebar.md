@@ -6,9 +6,7 @@
 * [Terminology](terminology)
 * [A simple example](simple-example)
 * [Suit options](suit-options)
-* [Code-defined haptics](code-defined-haptics)
 * [File-defined haptics](file-defined-haptics)
-* [Haptics Validator](haptics-validator)
 
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)

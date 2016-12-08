@@ -1,4 +1,4 @@
-The NullSpace SDK operates through Windows serial ports. But, the first step in fixing a connection issue is always: 
+The first step in fixing a connection issue is always: 
 
 1. **Is the suit plugged in?** 
 

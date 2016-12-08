@@ -14,4 +14,3 @@
 * [Can't connect to suit](can't-connect-to-suit)
 * [Suit reconnects frequently](frequent-reconnects)
 * [Uncommanded vibrations](Uncommanded-vibrations)
-* [Only one half of the suit vibrates] (only-one-half-of-the-suit-vibrates)

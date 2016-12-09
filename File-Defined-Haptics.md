@@ -37,7 +37,7 @@ Think a gunshot, a punch, a teleportation effect, or a shockwave.
 
 This pattern contains three sequences, each within the `ns.demos` namespace. Your patterns and experiences can reference ours by using the relevant namespace, which can be found in the `config.json` file in a haptic asset folder. 
 
-Areas can be specified using the same names as the `AreaFlag` enum in the SDK, and can be combined using the `|` operator. For example, you could write `"area" : "Mid_Ab_Left|Right_All"`.
+Areas can be specified using the same names as the `AreaFlag` enum in the SDK, and can be combined using the `|` operator. For example, you could write `"area" : "Mid_Ab_Left|Right_All"`. See [Using Area Flags](using-area-flags).
 
 
 ### Experiences

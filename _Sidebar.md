@@ -8,6 +8,7 @@
 * [Suit options](suit-options)
 * [File-defined haptics](file-defined-haptics)
 * [Using Area Flags](Area-Flags)
+* [Effects List](effects)
 
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)

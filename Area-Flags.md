@@ -9,11 +9,11 @@ Operators
 Through the use of bitwise operations, you can create a specific AreaFlag value that only activates just the zones you want.
 
 Bitwise OR
-'Left_All | Right_All' is equivalent to 'All_Areas'
-'Upper_Arm_Right | Shoulder_Right' would only activate those two areas.
+`AreaFlags.Left_All | AreaFlags.Right_All` is equivalent to `AreaFlags.All_Areas`
+`AreaFlags.Upper_Arm_Right | AreaFlags.Shoulder_Right` would only activate those two areas.
 Bitwise XOR
-You can also select a large variety of areas, and remove out specific ones you do not want using the bitwise xor operator '^'.
-'All_Areas ^ Chest_Left' is equivalent to all areas without the left chest case.
+You can also select a large variety of areas, and remove out specific ones you do not want using the bitwise xor operator `^`.
+`AreaFlags.All_Areas ^ AreaFlags.Chest_Left` is equivalent to all areas without the left chest case.
 
 Example
 

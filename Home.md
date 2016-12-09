@@ -24,5 +24,5 @@ double click the `.unitypackage` provided in this repo
 
 #### Further reading
 - Try out the `NullSpace SDK/NullSpace API Test Haptics` scene, which has a few example haptic effects 
-- Create your own [haptics](simple-example)!
+- Creating your own [haptics](simple-example)!
 - See the *Troubleshooting* articles in the sidebar if you experience problems

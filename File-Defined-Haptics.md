@@ -6,7 +6,7 @@ Note: **all haptics must be within the StreamingAssets folder**.
 
 For examples of file-defined haptics, see the `StreamingAssets/NS Core` and `StreamingAssets/NS Demos` directories in the SDK. 
 
-Haptic files come in three flavors: [sequences](#sequences), [patterns](#patterns), and [experiences](#experiences).
+Haptic files come in three flavors: [sequences](#sequences), [patterns](#patterns), and [experiences](#experiences). Haptics are defined in files using the JSON format. This allows haptic effects to be distributed and shared.
 
 
 

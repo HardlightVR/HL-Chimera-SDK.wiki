@@ -7,6 +7,7 @@
 * [A simple example](simple-example)
 * [Suit options](suit-options)
 * [File-defined haptics](file-defined-haptics)
+* [Using Area Flags](Area-Flags)
 
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)

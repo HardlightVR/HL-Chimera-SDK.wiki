@@ -11,7 +11,7 @@ Haptic files come in three flavors: [sequences](#sequences), [patterns](#pattern
 
 
 ### Sequences
-A sequence is a list of *one or more [effects](haptic-effects)* that play on a single motor. 
+A sequence is a list of *one or more [effects](haptic-effects)* that play on a single area. 
 A sequence may map directly onto a single effect as is the case in `NS Core`, but this is not necessary.
 
 ```json

@@ -1,5 +1,6 @@
 #### Area
 An area on the suit refers to a set of physical feedback zones. Although there are 16 physical zones, there are more than 16 areas: for example, `Back_Both` refers to the two back zones, and `Left_All` refers to all zones on the left side of the body. Areas can be combined using bitwise operations, such as `Left_All | Right_All`, or `Chest_Left | Forearm_Left`.  
+
 For more information on these processes, look at the [Area Flags](Area-Flags) page.
 
 ![A picture of the 16 haptic feedback zones on the suit](images/suit.png)

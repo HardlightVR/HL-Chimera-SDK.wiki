@@ -28,3 +28,37 @@ allAbs = allAbs | AreaFlag.Mid_Ab_Both;
 allAbs = allAbs | AreaFlag.Upper_Ab_Both;
 new Sequence(file).CreateHandle(allAbs).Play();
 ```
+
+
+## All Area Flags
+
+This is a list of all current area flags.
+
+* None
+* Forearm_Left
+* Upper_Arm_Left
+* Shoulder_Left
+* Back_Left
+* Chest_Left
+* Upper_Ab_Left
+* Mid_Ab_Left
+* Lower_Ab_Left
+* Left_All
+* Forearm_Right
+* Forearm_Both
+* Upper_Arm_Right
+* Upper_Arm_Both
+* Shoulder_Right
+* Shoulder_Both
+* Back_Right
+* Back_Both
+* Chest_Right
+* Chest_Both
+* Upper_Ab_Right
+* Upper_Ab_Both
+* Mid_Ab_Right
+* Mid_Ab_Both
+* Lower_Ab_Both
+* Lower_Ab_Right
+* Right_All
+* All_Areas

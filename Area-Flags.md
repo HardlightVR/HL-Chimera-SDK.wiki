@@ -36,6 +36,10 @@ This is a list of all current area flags.
 
 ```c#
 None
+Left_All
+Right_All
+All_Areas
+
 Forearm_Left
 Upper_Arm_Left
 Shoulder_Left
@@ -62,8 +66,4 @@ Chest_Both
 Upper_Ab_Both
 Mid_Ab_Both
 Lower_Ab_Both
-
-Left_All
-Right_All
-All_Areas
 ```

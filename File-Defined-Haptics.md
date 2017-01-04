@@ -39,6 +39,7 @@ This pattern contains three sequences, each within the `ns.demos` namespace. You
 
 Areas can be specified using the same names as the `AreaFlag` enum in the SDK, and can be combined using the `|` operator. For example, you could write `"area" : "Mid_Ab_Left|Right_All"`. See [Using Area Flags](area-flags).
 
+**Note: Only the `|` operator is supported in files.**
 
 ### Experiences
 An experience is best thought of as a collection of time indexed patterns, and is suitable for long running (think movie-like, on-rails) haptic experiences. 

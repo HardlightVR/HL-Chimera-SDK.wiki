@@ -18,8 +18,7 @@
 * [Uncommanded vibrations](Uncommanded-vibrations)
 
 **Revised Troubleshooting**
-* [Unreal Troubleshooting](Unreal-Troubleshooting)
-* [Unity Troubleshooting](pad-malfunctioning)
-* [Setup Troubleshooting](can't-connect-to-suit)
-* [Suit Troubleshooting](frequent-reconnects)
-* [Uncommanded vibrations](Uncommanded-vibrations)
+* [Unreal Troubleshooting](Unreal-Troubleshooting) - Unreal Dev Kit specific problems
+* [Unity Troubleshooting](Unity-Troubleshooting) - Unity Dev Kit specific problems
+* [Setup Troubleshooting](Setup-Troubleshooting) - Service setup and core software
+* [Suit Troubleshooting](Suit-Troubleshooting) - hardware and physical behavior

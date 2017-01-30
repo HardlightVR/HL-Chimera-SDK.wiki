@@ -51,3 +51,25 @@ You can also use the [HapticExplorer](https://github.com/NullSpaceVR/NullSpace-C
 Once you have confirmed the suit works, feel free to begin your application.
 
 ## ====Troubleshooting====
+
+### The tray icon is green but it isn't detecting the suit/working.
+This is likely a Tray Icon/Service problem.  
+This assumes you have properly set up the data & power cables as they can cause this problem.
+  
+
+* Press Ctrl+Shift+Esc to open the task manager.  
+* Navigate to the Processes Tab. Click More Details on the bottom (Don't click Fewer Details)  
+* Select a process and press 'N' on your keyboard to cycle through Processes that start with N  
+* Confirm both NSVRGUI and NSVRService exist.  
+* Navigate to the Services Tab.  
+* Press 'N' to find 'NullSpace VR Runtime' and confirm it is in the Running status.  
+
+If each of these processes & services are in the appropriate states and you're still having problems, [contact us](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us).  
+
+Attempt to end the process of NSVRService. This should set the 'NullSpace VR Runtime' to Stopped.
+
+### NullSpace VR Runtime is stuck with a status of 'Stopping'
+
+* This is a fixed bug and shouldn't happen again.  
+* If stopping the process fails to fix this issue, [contact us](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us) and we will help resolve this issue.  
+This was likely a problem caused during installation/uninstallation. Think about when you installed or uninstalled the service last, this information will be helpful in fixing your issue.

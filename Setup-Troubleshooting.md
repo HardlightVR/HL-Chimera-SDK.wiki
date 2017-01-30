@@ -44,7 +44,7 @@ You have been provided with:
 ### Step 4: Test the Suit using Software  
 There are many ways to test the suit.  
 The tray icon has an option [Test Suit]. This will play a simple effect on each pad.
-You can also use the [HapticExplorer](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptic-Explorer).
+You can also use the [**HapticExplorer**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptic-Explorer).
 
 * The source for the HapticExplorer is included in the Unity SDK .unitypackage.  
 * A standalone built version of the HapticExplorer is included in the Unreal SDK.  
@@ -65,12 +65,12 @@ This assumes you have properly set up the data & power cables as they can cause 
 * Navigate to the Services Tab.  
 * Press 'N' to find 'NullSpace VR Runtime' and confirm it is in the Running status.  
 
-If each of these processes & services are in the appropriate states and you're still having problems, [contact us](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us).  
+If each of these processes & services are in the appropriate states and you're still having problems, [**contact us**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us).  
 
 Attempt to end the process of NSVRService. This should set the 'NullSpace VR Runtime' to Stopped.
 
 ### NullSpace VR Runtime is stuck with a status of 'Stopping'
 
 * This is a fixed bug and shouldn't happen again.  
-* If stopping the process fails to fix this issue, [contact us](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us) and we will help resolve this issue.  
+* If stopping the process fails to fix this issue, [**contact us**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us) and we will help resolve this issue.  
 This was likely a problem caused during installation/uninstallation. Think about when you installed or uninstalled the service last, this information will be helpful in fixing your issue.

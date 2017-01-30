@@ -3,10 +3,11 @@ This section covers
 * Common troubleshooting
 
 ## NullSpace Service
-### Step 1: Ensure the NullSpace Service is up to date and running.  
-If you were specified to use a specific version, use that one, otherwise use the most up to date.  
-The service does not yet automatically update. You can check the version by right clicking the trap icon and selecting the [Version Info] option.  
-For more information on the service: check the [Readme](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/blob/master/README.md).
+### Step 1: Ensure the NullSpace Service is up to date and running
+
+* If you were specified to use a specific version, use that one, otherwise use the most up to date.  
+* The service does not yet automatically update. You can check the version by right clicking the trap icon and selecting the [Version Info] option.  
+* For more information on the service: check the [**Readme**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/blob/master/README.md).
 
 ### Step 2: Enable the Service.
 * The service does not automatically run or automatically enable. This is temporary while we ensure stability of the service before we make it run and enable on boot.

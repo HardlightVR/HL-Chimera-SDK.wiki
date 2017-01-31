@@ -9,6 +9,7 @@
 * [File-defined haptics](file-defined-haptics)
 * [Using Area Flags](Area-Flags)
 * [Effects List](haptic-effects)
+* [Haptic Explorer Test Bench](Haptic-Explorer)
 
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)

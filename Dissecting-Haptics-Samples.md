@@ -162,6 +162,17 @@ Lets look back at the area in the second half of FlexingPectorals. It plays on C
 Playing on Chest_Both twice changes the experience up from the first half of moving ClickStorm. Then right as the user expects a third HeavyBuzz on Chest_Both, we play it on All_Areas to surprise them.  
 Finally, we play the third HeavyBuzz on Chest_Both as they expected, but we have subverted their expectations yeilding a positive experience. This third HeavyBuzz also serves to tone them down after HeavyBuzz being played on every pad.  
 
+##Flexing Pectorals Lessons
+
+So what did we learn from FlexingPectorals.pattern?
+
+1. Sequences don't need to be perfect to create great effects.
+2. Set up the users expectations but also subvert them. Guide their focus in a direction and then do something different than what they expected.
+3. Using only a few areas at any given time makes using all areas more surprising
+4. Overlapping haptics with other haptics playing can make it difficult to focus, but this can create a textured feeling rather than overload.
+5. Try out the different effects (effect families) that exist, they have subtle differences that add up over time
+
+
 [BUMP SPAM]
 
 

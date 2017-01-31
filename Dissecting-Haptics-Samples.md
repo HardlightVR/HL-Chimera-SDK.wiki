@@ -33,8 +33,8 @@ Let's look at one of the stomps (Left and Right only differ in their area flags)
 		{"time" : 0.5, "sequence"  : "ns.sharp_tick",      "area": "Back_Left"},  
 		{"time" : 0.5, "sequence"  : "ns.demos.HeavyBuzz", "area": "Back_Left|Upper_Arm_Left|Chest_Left"}  
 
-The general idea here is that it begins in the lower sections and moves up the body. Due to the greater delays the farther the feet, the more it feels like a movement going up the user's body. Due to the use of ns.sharp_tick instead of continued HeavyBuzz, this causes the effect to feel like it is falling off.  
-Finally, a HeavyBuzz on three locations (see [Area Flags](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Area-Flags) for that last line syntax) makes it feel like a 'Stomp finished shudder' across the upper section of the user's body.
+The general idea here is that it begins in the lower sections and moves up the body. Due to the greater delays the farther the feet, the more it feels like a movement going up the user's body. Due to the use of **ns.sharp_tick** instead of continued **HeavyBuzz**, this causes the effect to feel like it is falling off.  
+Finally, a **HeavyBuzz** on three locations (see **[Area Flags](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Area-Flags)** for that last line syntax) makes it feel like a 'Stomp finished shudder' across the upper section of the user's body.
 
 Looking back at **mech_stomp.experience** we can see the times of each stomp decrease every couple stomps.
 
@@ -62,9 +62,34 @@ Lets look at the ending haptics:
 
 **intense.pattern**
 
-		{"time" : 0.0, "sequence" : "ns.buzz", "area": "All_Areas"},
-		{"time" : 0.1, "sequence" : "ns.buzz", "area": "All_Areas"},
-		[Repeated ns.buzz on all areas with increasing time delay]
+		{"time" : 0.0, "sequence" : "ns.buzz", "area": "All_Areas"},  
+		{"time" : 0.1, "sequence" : "ns.buzz", "area": "All_Areas"},  
+		[Repeated ns.buzz on all areas every 0.1 seconds]  
+
+This is about giving the user a strong ending to the effect to simulate flight, tackling something or taking damage. The effect however follows up with a light effect.
+
+**on_fire.pattern**
+
+		{"time" : 0.00, "sequence" : "ns.buzz", "area": "Lower_Ab_Both", "strength" : 0.2},  
+		{"time" : 0.10, "sequence" : "ns.buzz", "area": "Mid_Ab_Both", "strength" : 0.2},  
+		{"time" : 0.20, "sequence" : "ns.buzz", "area": "Upper_Ab_Both", "strength" : 0.2},  
+		{"time" : 0.30, "sequence" : "ns.buzz", "area": "Chest_Both|Back_Both", "strength" : 0.2},  
+		{"time" : 0.40, "sequence" : "ns.buzz", "area": "Shoulder_Both", "strength" : 0.2},  
+		{"time" : 0.50, "sequence" : "ns.buzz", "area": "Mid_Ab_Both|Upper_Arm_Left", "strength" : 0.2},  
+		{"time" : 0.60, "sequence" : "ns.buzz", "area": "Upper_Ab_Both|Upper_Arm_Left|Forearm_Left", "strength" : 0.2},  
+		[Many areas with ns.buzz played on low strengths]
+
+This ending is physically very mild through the use of the strength parameter. Part of the reason for this is to taper out off of the intensity of the majority of **mech_stomp.experience**. We don't want to suddenly stop the **HeavyBuzz**, as that sudden absence would 'feel' like an effect tacked onto the end of the experience.
+
+##Mech Stomp Lessons
+
+So what did we learn from mech_stomp.experience?
+
+1. Changing timing does a good job at preventing effects from becoming stale or repetitive.  
+2. **[Area Flags](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Area-Flags)** rock. Look at the files and how much more complex they'd have to be without Area Flags.  
+3. This experience wouldn't be a very valuable in-game asset. Instead, it's component parts could be utilized effective. For instance, you could connect each side of stomp to the animation rig for when the foot touches down. That way the effect would dynamically adjust depending on the player's input.
+4. The strength parameter is a necessary part of accessing lower strength members of each [**effect family**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects)
+5. Sudden stopping of strong effects can feel like something on their own. This is a topic we aim to spend a bit of time researching.
 
 [FLEXING PECTORALS]
 

@@ -100,14 +100,15 @@ Let's dig in
 
 **FlexingPectorals.pattern (part 1 of 2)**
 
-`
-	{"time" : 0.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Chest_Right"},  
-	{"time" : 0.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Chest_Left"},  
-	{"time" : 1.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Shoulder_Right"},  
-	{"time" : 1.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Shoulder_Left"},  
-	{"time" : 2.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Upper_Arm_Right"},  
-	{"time" : 2.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Upper_Arm_Left"},  
-`
+
+
+		{"time" : 0.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Chest_Right"},   
+		{"time" : 0.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Chest_Left"},   
+		{"time" : 1.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Shoulder_Right"},  
+		{"time" : 1.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Shoulder_Left"},  
+		{"time" : 2.0, "sequence" : "ns.demos.ClickStorm"	, "area": "Upper_Arm_Right"},  
+		{"time" : 2.5, "sequence" : "ns.demos.ClickStorm"	, "area": "Upper_Arm_Left"},  
+
 
 The time appears to have every component about half a second after the previous.  
 The area starts in the chest and moves out to the shoulder. One of the (upper body) strengths of this pattern is that it isn't mirroring itself which draws the users attention to focus on the pattern as its playing.  
@@ -116,37 +117,43 @@ Note that on the Right side of the body it steps from 0.0s to 1.0s to 2.0s. The 
 Before we look at the ending, we'll look at ClickStorm and HeavyBuzz:
 
 **ClickStorm.sequence**
-`
-		{"time" : 0.0, "effect" : "double_click", 				"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.1, "effect" : "click", 						"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.2, "effect" : "long_double_sharp_tick", 	"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.3, "effect" : "sharp_click", 				"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.4, "effect" : "sharp_tick", 				"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.5, "effect" : "short_double_click", 		"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.6, "effect" : "short_double_sharp_tick", 	"strength" : 1.0, 	"duration" : 0.0},
-		{"time" : 0.7, "effect" : "triple_click", 				"strength" : 1.0, 	"duration" : 0.0}
-`
 
-ClickStorm is all over the place. It features the 8 different click effects. This is probably overkill but it does create a unique combination. Note the total duration of ~.8 seconds. Recall how the FlexingPectorals, each side offset the motion down the arms by 1s.   
+		{"time" : 0.0, "effect" : "double_click", 				"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.1, "effect" : "click", 						"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.2, "effect" : "long_double_sharp_tick", 	"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.3, "effect" : "sharp_click", 				"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.4, "effect" : "sharp_tick", 				"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.5, "effect" : "short_double_click", 		"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.6, "effect" : "short_double_sharp_tick", 	"strength" : 1.0, 	"duration" : 0.0},  
+		{"time" : 0.7, "effect" : "triple_click", 				"strength" : 1.0, 	"duration" : 0.0}  
+
+
+ClickStorm is all over the place.  
+
+It features the 8 different click effects. This is probably overkill but it does create a unique combination. Note the total duration of ~.8 seconds.  
+
+Recall how the FlexingPectorals, each side offset the motion down the arms by 1s.   
 This means that per side, the previous effect had ended before the next one began. Additionally, the left side will start playing a bit before the right finishes. This creates the effect of pulling the user attention in multiple directions maintaining novelty of the effect despite constant timing and sequence choice.  
 
 **FlexingPectorals.pattern (part 2 of 2)**
 
-`
-	{"time" : 3.4, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"},   
-	{"time" : 3.9, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"},  
-	{"time" : 4.4, "sequence" : "ns.demos.HeavyBuzz"	, "area": "All_Areas"},  
-	{"time" : 4.9, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"}  
-`
+
+
+		{"time" : 3.4, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"},   
+		{"time" : 3.9, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"},   
+		{"time" : 4.4, "sequence" : "ns.demos.HeavyBuzz"	, "area": "All_Areas"},   
+		{"time" : 4.9, "sequence" : "ns.demos.HeavyBuzz"	, "area": "Chest_Both"}   
+
+
 
 The second half of FlexingPectorals uses HeavyBuzz. This is partially to shake up the experience around the time the user starts to get used to ClickStorm as well as to increase the intensity of the haptics as the Pattern reaches it's conclusion.  
 
 **HeavyBuzz.sequence components**
 
-`
+
 		{"time" : 0.00, "effect" : "buzz", "strength" : 1.0, "duration" : 0.0},  
 		[6 total buzzes, each .04 seconds apart]  
-`
+
 
 HeavyBuzz is very simple but there is a point to it.  
 Lots of haptics close together is usually a bit stronger than the base buzz for .25 seconds. The reason for this is this starts and stops the motor in atypical ways which creates a more changing and therefore more noticeable haptic.  

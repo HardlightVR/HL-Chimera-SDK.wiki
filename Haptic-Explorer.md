@@ -34,10 +34,10 @@ The bottom left half is dedicated to suit display and testing options.
 ## Testing Options
 
 * **[Stop All Haptics]** - Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours.
-* **[Massage] - Starts or Stops the green collider box from massing up and down on the suit.
+* **[Massage]** - Starts or Stops the green collider box from massing up and down on the suit.
 * **[Select All Areas]** - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)
 * **[Select No Areas]** - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)
-* **[Quit] - Self Explanatory
+* **[Quit]** - Self Explanatory
 * **[Enable Tracking]** - Enables the hidden Tracking Widget & tracking communications with more advanced suits
 * **[Disable Tracking]** - Disables and hides the Tracking Widget. This turns off tracking communication with more advanced suits.
 * **Green Haptic Collider** - Can be moved around using the arrow keys (or Massage button). When it collides with a pad, it will play the sequence listed on the green box.

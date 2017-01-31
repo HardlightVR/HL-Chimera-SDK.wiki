@@ -2,6 +2,14 @@
 
 The Haptic Explorer is intended as a standalone test bench for playing and testing haptics.
 
+# Quick Explanation
+Top Left: Haptic Packages. Groups of different haptics. Click the folder icon to open the directory.
+Right Half: All the files in the selected. Green = sequence, Blue = pattern, Yellow = experience. Click the icon to open the file. Reload scene to test changes.
+Bottom Left: Testing options and buttons. 
+
+* Green box plays its haptic on pads it touches (control with arrows)
+* You can click pads to toggle them from being played when a Sequence button is played
+
 The full source of the Haptic Explorer is provided in the NullSpace Unity SDK.
 
 # Packages

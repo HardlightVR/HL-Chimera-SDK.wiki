@@ -11,6 +11,10 @@
 * [Effects List](haptic-effects)
 * [Haptic Explorer Test Bench](Haptic-Explorer)
 
+**Haptics**
+* [Best Practices](Haptics-Best-Practices)
+* [Dissecting Samples](Dissecting-Haptics-Samples)
+
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)
 * [Pad is malfunctioning](pad-malfunctioning)

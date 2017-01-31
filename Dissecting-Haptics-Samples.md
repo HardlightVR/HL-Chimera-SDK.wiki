@@ -8,7 +8,7 @@ Mech Stomp is made up of many Left-Right-Repeat individual stomps at decreasing 
 
 		{"time" : 0.0, "pattern" : "ns.demos.mech_stomp_left"},  
 		{"time" : 1.2, "pattern" : "ns.demos.mech_stomp_right"},  
-		*[Repeated stomps at decreasing intervals]*
+		[Repeated stomps at decreasing intervals]
 
 It is then followed by an intense segment and a light haptic effect.
 
@@ -64,7 +64,7 @@ Lets look at the ending haptics:
 
 		{"time" : 0.0, "sequence" : "ns.buzz", "area": "All_Areas"},
 		{"time" : 0.1, "sequence" : "ns.buzz", "area": "All_Areas"},
-		*[Repeated ns.buzz on all areas with increasing time delay]*
+		[Repeated ns.buzz on all areas with increasing time delay]
 
 [FLEXING PECTORALS]
 

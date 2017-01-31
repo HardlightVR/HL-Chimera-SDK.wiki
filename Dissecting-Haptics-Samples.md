@@ -3,8 +3,9 @@ This page is for taking apart several provided samples as well as talking about 
 ## Experience: MECH STOMP
 
 Mech Stomp is made up of many Left-Right-Repeat individual stomps at decreasing intervals.
-{"time" : 0.0, "pattern" : "ns.demos.mech_stomp_left"},
-{"time" : 1.2, "pattern" : "ns.demos.mech_stomp_right"},
+
+		{"time" : 0.0, "pattern" : "ns.demos.mech_stomp_left"},  
+		{"time" : 1.2, "pattern" : "ns.demos.mech_stomp_right"},  
 
 It is then followed by an intense segment and a light haptic effect.
 

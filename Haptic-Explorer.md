@@ -1,5 +1,3 @@
-# Under Construction
-
 The Haptic Explorer is intended as a standalone test bench for playing and testing haptics.
 
 # Quick Explanation

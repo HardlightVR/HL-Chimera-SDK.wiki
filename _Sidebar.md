@@ -1,4 +1,4 @@
-**[Quickstart](/NullSpaceVR/NullSpace-Dev-Kit/wiki/)**
+**[Quickstart](/NullSpaceVR/NullSpace-Chimera-SDK/wiki/)**
 
 [**Contact Us**](contact-us)
 

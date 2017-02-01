@@ -5,9 +5,11 @@ Current requirements:
 
 
 ###  Verify that the hardware is working 
-1. Plug the suit into its power source. 
+1. Plug the suit into its power source.
 2. Plug one end of the Micro USB into the suit, and the other end into a free USB port on your computer.
-3. Around 10 seconds after connecting to the computer or connecting power, the suit should play a startup routine, activating all motors. 
+3. Around 10 seconds after connecting to the computer or connecting power, the suit should play a startup routine, activating all motors.
+
+Make sure you power the suit before connecting the USB data cable. 
 
 ### Install the service
 1. See the README.md in this repo

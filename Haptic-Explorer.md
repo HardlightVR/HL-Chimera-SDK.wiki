@@ -32,17 +32,50 @@ You can also open the source of a file by pressing the star, stars or galaxy ico
 
 
 ## Validity Checking
-A haptic file representation will turn red when played if the file is invalid.
+A haptic file representation will turn red when played if the file is invalid.  
 
 # Suit Panel
-The bottom left half is dedicated to suit display and testing options.
-
+The bottom left half is dedicated to suit display and testing options.  
+  
 ## Testing Options
+  
+### Mode: Select Pads  
+  
+### Mode: Emanation Impulses  
+Opens configuration options:
+
+* Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
+* Depth - How many neighbors the impulse will traverse before ending.  
+* Effect Duration - How long to play each individual effect for.  
+* Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
+
+Then click on a pad to create an emanating impulse with the selected parameters.  
+You can spam click to start multiple impulses.  
+  
+### Mode: Traversal Impulses  
+Opens configuration options:
+
+* Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
+* Effect Duration - How long to play each individual effect for.  
+* Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
+
+Click on a first pad to select an origin.   
+Click on a second pad to set a destination.   
+Click on the first pad to clear the origin.  
+You can spam click to start multiple impulses.  
+  
+### Mode: Tracking [Incomplete]  
+  
+### Option: Massage  
+Starts or Stops the green collider box from massaging up and down on the suit.  
+### Option: Stop All Haptics  
+Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours... Not speaking from personal experience or anything.
+### Option: Quit Explorer  
+
+
 
 ### [Stop All Haptics]
-Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours.
 ### [Massage
-Starts or Stops the green collider box from massing up and down on the suit.
 ### Select All Areas
 Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)
 ### [Select No Areas]

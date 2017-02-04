@@ -21,28 +21,31 @@ The right half of the Haptic Explorer is dedicated to individual files within th
 
 There are three types of files included - Experiences, Patterns and Sequence. To learn more about Sequences, Patterns and Experiences [**check out the terminology page**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/terminology)
 
-* Experience - Yellow buttons, galaxy icon
-* Pattern - Blue buttons, 3 stars icon
-* Sequence - Green buttons, single star icon
+* Experience - Yellow buttons, galaxy icon  
+* Pattern - Blue buttons, 3 stars icon  
+* Sequence - Green buttons, single star icon  
 
 You can click on each file to play it on the connected suit.  
-Sequence files will play on all of the selected pads (configurable in the bottom left area)
+Sequence files will play on all of the selected pads (configurable in the bottom left area)  
 
-You can also open the source of a file by pressing the star, stars or galaxy icon.
+You can also open the source of a file by pressing the star, stars or galaxy icon.  
 
 
-## Validity Checking
+## Validity Checking  
 A haptic file representation will turn red when played if the file is invalid.  
 
-# Suit Panel
+# Suit Panel  
 The bottom left half is dedicated to suit display and testing options.  
   
-## Testing Options
+## Testing Options   
   
 ### Mode: Select Pads  
-  
+
+* Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)  
+* Select No Areas - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)  
+
 ### Mode: Emanation Impulses  
-Opens configuration options:
+Opens configuration options:  
 
 * Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
 * Depth - How many neighbors the impulse will traverse before ending.  
@@ -53,7 +56,7 @@ Then click on a pad to create an emanating impulse with the selected parameters.
 You can spam click to start multiple impulses.  
   
 ### Mode: Traversal Impulses  
-Opens configuration options:
+Opens configuration options:  
 
 * Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
 * Effect Duration - How long to play each individual effect for.  
@@ -65,31 +68,22 @@ Click on the first pad to clear the origin.
 You can spam click to start multiple impulses.  
   
 ### Mode: Tracking [Incomplete]  
+This is a stub for the mode when stable & robust source is released later.  
+Currently in development.
   
 ### Option: Massage  
 Starts or Stops the green collider box from massaging up and down on the suit.  
+Will play the last selected haptic sequence.  
+
 ### Option: Stop All Haptics  
-Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours... Not speaking from personal experience or anything.
+Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours... Not speaking from personal experience or anything.  
+
 ### Option: Quit Explorer  
+Self explanatory - this surrenders your creativity and freedom as you settle into a life in the suburbs full of longing for what could have been.
 
-
-
-### [Stop All Haptics]
-### [Massage
-### Select All Areas
-Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)
-### [Select No Areas]
-Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)
-### [Quit]
-Self Explanatory
-### [Enable Tracking]
-Enables the hidden Tracking Widget & tracking communications with more advanced suits
-### [Disable Tracking]
-Disables and hides the Tracking Widget. This turns off tracking communication with more advanced suits.
-### Green Haptic Collider
+### Green Haptic Collider  
 Can be moved around using the arrow keys (or Massage button). When it collides with a pad, it will play the sequence listed on the green box.
-### Suit Status Indicator
-This will update whether or not the suit is currently connected. A new approach to checking this is coming in the future, but this should work for now.
 
-
-
+### Suit Status Indicator  
+This will update whether or not the suit is currently connected.  
+A new approach to handling this is coming in the future. This would come with better ability to directly query the state of actively playing haptics  

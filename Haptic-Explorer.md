@@ -1,5 +1,7 @@
 The Haptic Explorer is intended as a standalone test bench for playing and testing haptics.
 
+[**Quick Download Link**](https://drive.google.com/drive/u/0/folders/0BzDLhj68fxxvM1VNcmhRejhkN1k)
+
 # Quick Explanation
 **Top Left**: Haptic Packages. Groups of different haptics. Click the folder icon to open the directory.  
 **Right Half**: All the files in the selected. Green = sequence, Blue = pattern, Yellow = experience. Click the icon to open the file. Reload scene to test changes.  

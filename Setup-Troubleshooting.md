@@ -73,4 +73,4 @@ Attempt to end the process of NSVRService. This should set the 'NullSpace VR Run
 
 * This is a fixed bug and shouldn't happen again.  
 * If stopping the process fails to fix this issue, [**contact us**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us) and we will help resolve this issue.  
-* This was likely a problem caused during installation/uninstallation. Think about when you installed or uninstalled the service last, this information will be helpful in fixing your issue.
+* This was likely a problem caused during installation/uninstallation. Think about when you installed or uninstalled the service last, this information will be helpful to us in fixing your issue.

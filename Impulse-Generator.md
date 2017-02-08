@@ -1,10 +1,10 @@
-##ImpulseGenerator
+#ImpulseGenerator
 
 In C# we have an Impulse Generator. We'll be re-implementing a similar system into Unreal as we get our Editor tools into a better state.  
 To understand it, first we'll talk about an Impulse is.
 
 
-#Impulse 
+#What is an Impulse 
 
 An Impulse is a solved haptic effect that happens in multiple stages across multiple areas. Think of it like a Unity prefab that you instantiate, or an Unreal Blueprint. It is the basis for a complex effect that will change based on runtime.
 
@@ -52,12 +52,21 @@ Traversal is a more controlled type of impulse. It is about a moving effect goin
 ### Traversal Options  
 Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.    
 Start Location: A single starting AreaFlag (again, do not provide a multi AreaFlag value). This is where the effect will first start playing.   
-End Location: A single ending AreaFlag (no multi-AreaFlag values). This is where the effect will pathfind towards taking the most 'direct' route. For more information on how this works, look at the source of GraphEngine.cs.  
+End Location: A single ending AreaFlag (no multi-AreaFlag values). This is where the effect will path-find towards taking the most 'direct' route. For more information on how this works, look at the source of GraphEngine.cs.  
 Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
 Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
 
 ### Examples
 TRAVERSAL EXAMPLE
+
+## Graph Engine
+
+The current implementation of the ImpulseGenerator works closely with a temporary class called GraphEngine.  
+The purpose of the GraphEngine is to construct a simple graph representing the suit and perform searches on it to evaluate adjacency, optimal paths and other pathfinding like behaviors.
+
+We aim to integrate a similar functionality into the lower layers in the future. We are exposing the GraphEngine for the time being in the event you want to modify it or reimplement your own.
+
+For the source: check out the included source of the .unitypackage - if this fails, email devs@nullSpacevr.com 
 
 ## Unfinished Features
 

@@ -58,7 +58,9 @@ Impulse Duration: The total duration the impulse takes to reach every pad at eve
 
 ### Examples
 
-The player reached out and touched an electrical source. They receive an haptic effect that mimics the electric shock to their heart. This means our start location will be Forearm_Right and the end will be Chest_Left. Because it is an electrical shock, we will conceptualize that the impulse will be re-run multiple times while the player is touching the electrical source.
+The player reached out and touched an electrical source.  
+They receive an haptic effect that mimics the electric shock to their heart. This means our start location will be Forearm_Right and the end will be Chest_Left.  
+Because it is an electrical shock, we will conceptualize that the impulse will be re-run multiple times while the player is touching the electrical source. However, we only want to do the more expensive operation of calculating the impulse once.
 
 ````
 using UnityEngine;
@@ -131,7 +133,7 @@ public class LightningExample : MonoBehaviour
       breakout++;
     }
   
-    //If we stop shocking the player, we want to clean up the last effect played. This means when the player stops touching the   outlet, they stop getting shocked.
+    //If we stop shocking the player, we want to clean up the last effect played. This means when the player stops touching the outlet, they stop getting shocked.
     shockHandle.Reset();
   
     //Mark that we aren't shocking the player.

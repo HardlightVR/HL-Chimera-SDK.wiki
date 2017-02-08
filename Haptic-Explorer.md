@@ -69,6 +69,16 @@ Click on a second pad to set a destination.
 Click on the first pad to clear the origin.  
 You can spam click to start multiple impulses.  
   
+### Mode: CodeSequence Emanation  
+Opens configuration options:  
+
+* CodeSequence - The first field is a slider for selecting one of eleven different CodeSequences. The source for these can be found in ImpulseCodeSequenceSamples.cs  
+How many neighbors the impulse will traverse before ending.  
+* Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
+
+Note: The last three CodeSequence samples use randomization, so the impulse will have a different effect from usage to usage. This is most noticeable with the last VeryRandomEffect option. This is to demonstrate that it is possible and one way of doing it rather than stating it is the best possible haptic.
+  
+
 ### Mode: Tracking [Incomplete]  
 This is a stub for the mode when stable & robust source is released later.  
 Currently in development.

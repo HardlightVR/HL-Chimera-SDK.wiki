@@ -60,7 +60,7 @@ Impulse Duration: The total duration the impulse takes to reach every pad at eve
 
 The player reached out and touched an electrical source. They receive an haptic effect that mimics the electric shock to their heart. This means our start location will be Forearm_Right and the end will be Chest_Left. Because it is an electrical shock, we will conceptualize that the impulse will be re-run multiple times while the player is touching the electrical source.
 
-https://gist.github.com/JonathanPalmerGD/25c90fe46174d0c514ff77910d00742d
+["https://gist.github.com/JonathanPalmerGD/25c90fe46174d0c514ff77910d00742d"]
 
 ## Graph Engine
 

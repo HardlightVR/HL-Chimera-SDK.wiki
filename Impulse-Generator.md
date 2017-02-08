@@ -14,7 +14,7 @@ Impulses offer our developers a way to deliver on that higher fidelity haptic ef
 
 ##Type of Impulse - Emanation
 
-Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.
+Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.  
 
 ### Emanation Options  
 Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
@@ -24,8 +24,8 @@ Effect Duration: An extrapolation of the created CodeSequence for the HapticsExp
 Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
 
 
-### Impulse Example
-The player was shot in the Left Chest. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.
+### Impulse Example  
+The player was shot in the Left Chest. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.  
 
 ````
 int depth = 1;
@@ -45,19 +45,19 @@ myImpulse.WithEffect("buzz", effectDuration, effectStrength);
 myImpulse.Play();
 ````
 
-##Type of Impulse - Traversal
+##Type of Impulse - Traversal  
 
-Traversal is a more controlled type of impulse. It is about a moving effect going from a start point to an end point.
+Traversal is a more controlled type of impulse. It is about a moving effect going from a start point to an end point.  
 
-### Traversal Options
-Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
-Start Location: A single starting AreaFlag (again, do not provide a multi AreaFlag value). This is where the effect will first start playing.  
+### Traversal Options  
+Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.    
+Start Location: A single starting AreaFlag (again, do not provide a multi AreaFlag value). This is where the effect will first start playing.   
 End Location: A single ending AreaFlag (no multi-AreaFlag values). This is where the effect will pathfind towards taking the most 'direct' route. For more information on how this works, look at the source of GraphEngine.cs.  
 Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
 Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
 
-Examples:
-The player was shot in the Left Chest. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.
+### Examples
+TRAVERSAL EXAMPLE
 
 ## Unfinished Features
 
@@ -67,12 +67,11 @@ Much like File-defined haptics, code defined haptics intend to support strength 
 
 The Attenuation feature will behave like an Impulse Modification function letting you change the intended strength of future components of the impulse.
 
-Example
-
-**Default Attenuation**  
+#### Attenuation Examples  
 
 ````
-    Attenuation 1  
+    Default Attenuation
+Attenuation 1  
 Strength 1 -> 1 -> 1 -> 1  
 Strength .5 -> .5 -> .5 -> .5  
 
@@ -95,3 +94,9 @@ Strength 1 -> 0 (clamped from -1) -> 1 -> 0 (clamped from -1) -> 1
 Code and file defined haptics are not capable of cross use quite yet.
 
 This means you'll have to use CodeSequences to instead of file sequences for more complicated Impulse created haptics.
+
+
+### Unreal Impulse Generator
+
+The ImpulseGenerator is not on the short list of features for Unreal. We aim to reimplement it in the future. You have access to the ImpulseGenerator and GraphEngine source so you could create a C++ or Blueprint implementation yourself.  
+If this feature is important to you - please reach out to us so we know to prioritize it more. We legitimately care about your game and want to do our best to help you.

@@ -8,7 +8,7 @@ To understand it, first we'll talk about an Impulse is.
 
 An Impulse is a solved haptic effect that happens in multiple stages across multiple areas. Think of it like a Unity prefab that you instantiate, or an Unreal Blueprint. It is the basis for a complex effect that will change based on runtime.
 
-Example: The player gets shot in Chest_Left. We want to have that location play a haptic, but we also want it to emanate to nearby pads. This is because real impact effects result in the applied forces getting distributed to the connected areas. Any substantial impact is not an isolated effect.
+**Example**: The player gets shot in Chest_Left. We want to have that location play a haptic, but we also want it to emanate to nearby pads. This is because real impact effects result in the applied forces getting distributed to the connected areas. Any substantial impact is not an isolated effect.
 
 Impulses offer our developers a way to deliver on that higher fidelity haptic effect.
 
@@ -17,11 +17,11 @@ Impulses offer our developers a way to deliver on that higher fidelity haptic ef
 Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.  
 
 ### Emanation Options  
-Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
-Start Location: A single starting AreaFlag (do not provide Chest_Left|Chest_Right or Left_All or other multiple Area Flags)  
-Depth: The number of stages that this will create. Max is currently 7 for the default Graph Engine connections.  
-Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
-Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
+**Effect**: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
+**Start Location**: A single starting AreaFlag (do not provide Chest_Left|Chest_Right or Left_All or other multiple Area Flags)  
+**Depth**: The number of stages that this will create. Max is currently 7 for the default Graph Engine connections.  
+**Effect Duration**: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
+**Impulse Duration**: The total duration the impulse takes to reach every pad at every stage.  
 
 
 ### Impulse Example  

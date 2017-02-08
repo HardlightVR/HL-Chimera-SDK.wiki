@@ -1,0 +1,97 @@
+##ImpulseGenerator
+
+In C# we have an Impulse Generator. We'll be re-implementing a similar system into Unreal as we get our Editor tools into a better state.  
+To understand it, first we'll talk about an Impulse is.
+
+
+#Impulse 
+
+An Impulse is a solved haptic effect that happens in multiple stages across multiple areas. Think of it like a Unity prefab that you instantiate, or an Unreal Blueprint. It is the basis for a complex effect that will change based on runtime.
+
+Example: The player gets shot in Chest_Left. We want to have that location play a haptic, but we also want it to emanate to nearby pads. This is because real impact effects result in the applied forces getting distributed to the connected areas. Any substantial impact is not an isolated effect.
+
+Impulses offer our developers a way to deliver on that higher fidelity haptic effect.
+
+##Type of Impulse - Emanation
+
+Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.
+
+### Emanation Options  
+Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
+Start Location: A single starting AreaFlag (do not provide Chest_Left|Chest_Right or Left_All or other multiple Area Flags)  
+Depth: The number of stages that this will create. Max is currently 7 for the default Graph Engine connections.  
+Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
+Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
+
+
+### Impulse Example
+The player was shot in the Left Chest. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.
+
+````
+int depth = 1;
+float totalImpulseDuration = .25f;
+float effectDuration = .25f;
+float effectStrength = 1;
+//Create the Impulse object (which can be told to play, which instantiates what it 'is')
+ImpulseGenerator.Impulse myImpulse = ImpulseGenerator.BeginEmanatingEffect(AreaFlag.Chest_Left, depth);
+
+// This sets the duration to be .25 seconds
+myImpulse.WithDuration(totalImpulseDuration); 
+
+//This defines the base effect (needs an effect name, a strength and a duration. 0.0 defaults to the effects natural duration)`
+myImpulse.WithEffect("buzz", effectDuration, effectStrength);
+
+//Finally, don't forget to play the effect.
+myImpulse.Play();
+````
+
+##Type of Impulse - Traversal
+
+Traversal is a more controlled type of impulse. It is about a moving effect going from a start point to an end point.
+
+### Traversal Options
+Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
+Start Location: A single starting AreaFlag (again, do not provide a multi AreaFlag value). This is where the effect will first start playing.  
+End Location: A single ending AreaFlag (no multi-AreaFlag values). This is where the effect will pathfind towards taking the most 'direct' route. For more information on how this works, look at the source of GraphEngine.cs.  
+Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
+Impulse Duration: The total duration the impulse takes to reach every pad at every stage.  
+
+Examples:
+The player was shot in the Left Chest. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.
+
+## Unfinished Features
+
+### Strength & Attenuation 
+
+Much like File-defined haptics, code defined haptics intend to support strength and inherited strength for components of haptics. However, strength and attenuation aren't yet implemented in the ImpulseGenerator.
+
+The Attenuation feature will behave like an Impulse Modification function letting you change the intended strength of future components of the impulse.
+
+Example
+
+**Default Attenuation**  
+
+````
+    Attenuation 1  
+Strength 1 -> 1 -> 1 -> 1  
+Strength .5 -> .5 -> .5 -> .5  
+
+    Decaying  
+Attenuation .75  
+Strength 1 -> .75 -> .56 -> .42 -> etc  
+
+    Growing  
+Attenuation 1.5    
+Strength .2 -> .3 -> .45 -> .675 -> 1.00  
+
+    Inverting  
+Attenuation -1 (I don't know if this will work, but crazy ideas are sometimes good - like the internet)  
+Strength 1 -> 0 (clamped from -1) -> 1 -> 0 (clamped from -1) -> 1  
+
+````
+
+### File Sequence Support
+
+Code and file defined haptics are not capable of cross use quite yet.
+
+This means you'll have to use CodeSequences to instead of file sequences for more complicated Impulse created haptics.

@@ -10,6 +10,7 @@
 * [Using Area Flags](Area-Flags)
 * [Effects List](haptic-effects)
 * [Haptic Explorer Test Bench](Haptic-Explorer)
+* [C# Impulse Generator](Impulse-Generator)
 
 **Haptics**
 * [Best Practices](Haptics-Best-Practices)

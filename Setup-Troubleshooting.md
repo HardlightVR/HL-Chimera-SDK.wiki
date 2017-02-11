@@ -1,5 +1,5 @@
 This section covers  
-* Setting up the suit in it's entirety
+* Setting up the suit in its entirety
 * Common troubleshooting
 
 ## NullSpace Service

@@ -19,7 +19,7 @@ The minimum required version of Unity is Unity 5.3.4f1
 #### Run the test scene
 1. Import the NullSpace SDK into Unity (*Assets → Import Package → Custom Package*), or
 double click the `.unitypackage` provided in this repo
-2. Open the scene `NullSpace SDK/Suit.unity` in the Unity Editor
+2. Open the scene `NullSpace SDK/Demos/Haptic Library.unity` in the Unity Editor
 3. Hit play, and then click on the grey pads to verify that the suit is working. The pads should play a five second long hum. 
 
 ***

@@ -7,7 +7,7 @@ This is a well known issue and we're working on the inner level workings to fix 
 If you experience this to an excessive degree, send an email to casey@nullspacevr.com or message him in Slack.
 
 ##Fixes
-These are all temporary holdover fixes.
+These are temporary holdover fixes.
 
-* Play another effect (which will end and that ending will likely not get ignored, ceasing the overall effect).  
-* Call a Halt All Effects command to the lower level APIs.
+* Play another effect
+* Call ClearAll() a few times on NS Manager

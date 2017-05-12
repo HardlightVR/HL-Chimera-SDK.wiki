@@ -14,13 +14,13 @@ Within the Hardlight Plugin folder, you'll find two folders.
 
 Your project should look a bit like this:
 
-`YourProject /
+YourProject /
 	Build
 	Config
 	Content
 	..etc.
 	Plugins
-		HapticSuit <-- the Hardlight Plugin`
+		HapticSuit <-- the Hardlight Plugin
 
 2. Copy and paste the Binaries folder into your project so that it merges with your project's Binaries folder. If your project doesn't have a Binaries folder, that's fine; now it does.
 

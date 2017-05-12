@@ -4,21 +4,21 @@ Hello. I hope you are having a wonderful day. If it's not wonderful, hopefully u
 ## Quickstart
 
 ````
-      +------------------------------------+
-      | Hardlight Unreal Distribution    |X|
-      +------------------------------------+
-      |                                    |
-      |                                    |
-      |       +---+           +---+        |
-      |    +-------+       +-------+       |
-      |    |       |       |       |       |
-      |    |       |       |       |       |
-      |    +-------+       +-------+       |
-      |                                    |
-      |    Hardlight        Service        |
-      |     Plugin                         |
-      |                                    |
-      +------------------------------------+
++------------------------------------------+
+|       Hardlight Unreal Distribution    |X|
++------------------------------------------+
+|                                          |
+|                                          |
+|       +-----+         +-----+            |
+|    +---------+     +---------+           |
+|    |         |     |         |           |
+|    |         |     |         |           |
+|    +---------+     +---------+           |
+|                                          |
+|     Hardlight       Service              |
+|      Plugin                              |
+|                                          |
++------------------------------------------+
 
 
 
@@ -34,10 +34,11 @@ Hello. I hope you are having a wonderful day. If it's not wonderful, hopefully u
 |    |            |  |          |            |
 |    +------------+  +----------+            |
 |                                            |
-|    HapticSuit      Binaries                |
+|      HapticSuit      Binaries              |
 |                                            |
 |                                            |
 +--------------------------------------------+
+
 
 ````
 

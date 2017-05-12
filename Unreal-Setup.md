@@ -140,7 +140,8 @@ You can right click -> Edit the assets to see how they are built. Right click-> 
 
 A haptic handle ('Create Experience Handle', 'Create Pattern Handle', 'Create Sequence Handle') is your manipulation tool. You can 'Play', 'Pause', and 'Stop' an effect using these handles.  
 
-Additionally, you can control the state of the entire haptics pipeline by using the BP nodes 'Pause all haptics', 'Resume all haptics', and 'Clear all haptics'. Note that 'Clear all haptics' will invalidate any handles you have,
+Additionally, you can control the state of the entire haptics pipeline by using the BP nodes 'Pause all haptics', 'Resume all haptics', and 'Clear all haptics'.  
+Note that 'Clear all haptics' will invalidate any handles you have,
 so you'd only want to use it when switching levels or quitting the game.  
 
 

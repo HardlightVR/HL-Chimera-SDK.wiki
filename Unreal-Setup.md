@@ -1,7 +1,7 @@
 Hello. I hope you are having a wonderful day. If it's not wonderful, hopefully using the Hardlight Plugin won't make it any worse =)
 
 
-Quickstart
+## Quickstart
 ----------
 
 Within the Hardlight Plugin folder, you'll find two folders. 
@@ -28,6 +28,7 @@ Your project should look a bit like this:
 
 The Binaries folder in your project should now look like this:
 
+````
 Binaries /
 	Win32
 		..stuff
@@ -35,32 +36,33 @@ Binaries /
 	Win64
 		..stuff
 		NSLoader.dll <-- important, should be present
+````
 
 3. Right click on your .uproject and select Generate Visual Studio project files. If it says you need to add C++ files to the project, add an empty class first.
 
 Open up VS and build your project. You should be good to go, if the Unreal Gods are smiling upon us today. 
 
 
-Verify that it's functional
+## Verify that it's functional
 ---------------------------
 
 1. Open up a blueprint, such as your level blueprint. Use the node 'Play Test Routine' (just type 'Play test' and it should pop up).
 2. Listen for 5 clicks from the suit when the node triggers. 
 
 
-Utilities
+## Utilities
 --------
 To check if the suit is plugged in, use the BP node Is Connected To Suit.
 To check if the service is running, use the BP node Is Connected To Service. 
 
 
-Haptics Quickstart
+## Haptics Quickstart
 ------------------
 Create BP node 'Create Pattern Handle', select any pattern asset you want as input to the node, then drag out BP node 'Play'. Play the game.
 See Haptics Theory for what this means or how to view the assets.
 
 
-Haptics Theory
+## Haptics Theory
 -------------
 
 Haptics come in three related flavors - Sequences, Patterns, and Experiences. 
@@ -99,7 +101,7 @@ You can browse our sample content in Unreal's Content Browser. To do this:
 You can right click -> Edit the assets to see how they are built. Right click-> Reference Viewer is also very helpful to visualize the tree structure and jump between assets. Be sure to drag the Search Depth Limit out to 2 to see the full Experience -> Pattern -> Sequence chain. 
 
 
-Manipulating Playback
+## Manipulating Playback
 ---------------------
 
 A haptic handle ('Create Experience Handle', 'Create Pattern Handle', 'Create Sequence Handle') is your manipulation tool. You can 'Play', 'Pause', and 'Stop' an effect using these handles. 
@@ -108,13 +110,13 @@ Additionally, you can control the state of the entire haptics pipeline by using 
 so you'd only want to use it when switching levels or quitting the game. 
 
 
-Packaging a game
+## Packaging a game
 ----------------
 1. Drag the 'Binaries' folder (the one directly inside 'Hardlight Plugin' that came with the kit) into your packaged project folder. That is, if your game is called
 MyCoolGame, drag it into WindowsNoEditor/MyCoolGame where it will merge with the binaries folder there. 
 
 
-Asset Loading
+## Asset Loading
 -------------
 The haptic assets refer to eachother using TAssetPtr<>. This means the assets are not loaded until they are needed. The Create X Handle BP nodes synchronously load the assets when called, so if you have complex experiences, the game may skip frames. You can mitigate this by loading the assets up front or loading them asynchronously. We do not do this in the plugin yet. 
 

@@ -69,17 +69,18 @@ You might have a few sequences grouped together in a pattern, which is then grou
 
 This allows you to reuse your assets over and over, referencing them when needed. 
 
-										
-					 ->	t=0.0 HapticPattern -> t=0.0 HapticSequence	
-					|
-					|
+
+````										
+			 ->  t=0.0 HapticPattern -> t=0.0 HapticSequence	
+			|
+			|
 HapticExperience ---
-					|
-					|
-					 -> t=2.0 HapticPattern -> t=0.0 HapticSequence
+			|
+			|
+			 ->  t=2.0 HapticPattern -> t=0.0 HapticSequence
 
-										 	   t=0.1 HapticSequence
-
+						    t=0.1 HapticSequence
+````
 
 Why not use the same node type for each level - say, call everything a HapticSequence? The node types have fundamental differences.
  

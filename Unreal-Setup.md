@@ -2,6 +2,45 @@ Hello. I hope you are having a wonderful day. If it's not wonderful, hopefully u
 
 
 ## Quickstart
+
+````
+      +------------------------------------+
+      | Hardlight Unreal Distribution    |X|
+      +------------------------------------+
+      |                                    |
+      |                                    |
+      |       +---+           +---+        |
+      |    +-------+       +-------+       |
+      |    |       |       |       |       |
+      |    |       |       |       |       |
+      |    +-------+       +-------+       |
+      |                                    |
+      |    Hardlight        Service        |
+      |     Plugin                         |
+      |                                    |
+      +------------------------------------+
+
+
+
+
++------------------------------------------+-+
+| Hardlight Plugin.zip              X      | |
++------------------------------------------+-+
+|                                            |
+|                                            |
+|       +--------+      +------+             |
+|    +------------+  +----------+            |
+|    |            |  |          |            |
+|    |            |  |          |            |
+|    +------------+  +----------+            |
+|                                            |
+|    HapticSuit      Binaries                |
+|                                            |
+|                                            |
++--------------------------------------------+
+
+````
+
 Within the Hardlight Plugin folder, you'll find two folders. 
 
 'Binaries' - contains essential DLLs necessary for running in editor and packaged game 

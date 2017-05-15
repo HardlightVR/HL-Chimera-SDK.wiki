@@ -41,6 +41,26 @@ The bottom left half is dedicated to suit display and testing options.
   
 ## Testing Options   
   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Mode: Select Pads  
 
 * Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)  

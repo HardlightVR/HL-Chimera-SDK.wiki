@@ -7,6 +7,24 @@ Each of these effects is a family made up of different members. Depending on the
 |buzz|
 |click|
 |double_click|
+|triple_click|
+|hum ***(repeatable)***|
+|fuzz|
+|pulse|
+
+###The Future
+
+
+The following list is our broader 'old family list' but many of them feel too similar which increases the challenges of creating haptics. We will add support for more of the 'old family list' when we feel a family feels substantially different from other families. One goal of ours is to make more custom collections of families for greater variety.
+
+###Old Effects
+
+| Old Effect|
+| --- |
+|bump|
+|buzz|
+|click|
+|double_click|
 |fuzz|
 |hum ***(repeatable)***|
 |long_double_sharp_tick|
@@ -19,7 +37,3 @@ Each of these effects is a family made up of different members. Depending on the
 |transition_click|
 |transition_hum|
 |triple_click|
-
-###The Future
-
-One goal of ours is to make a more meaningful collection of families that are differentiated in more noticeable ways.

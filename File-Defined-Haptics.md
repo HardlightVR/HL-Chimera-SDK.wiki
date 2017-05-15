@@ -89,7 +89,7 @@ void Start()
 	StartCoroutine(PlayHeartbeat());
 }
 
-The coroutine for playing the heartbeat
+//The coroutine for playing the heartbeat
 IEnumerator PlayHeartbeat()
 {
 	while (KeepBeating)
@@ -100,6 +100,7 @@ IEnumerator PlayHeartbeat()
 
 		//To avoid overwriting this, you could hold reference to the HapticPattern and call .Play() instead of creating a handle.
 	}
+
 	//The benefit of a HapticHandle is that you can stop a playing effect when you want.
 	heartbeatHandle.Stop().Dispose();
 }

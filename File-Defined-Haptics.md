@@ -63,9 +63,47 @@ After you save your file with the correct extensions (`.pattern`, `.pat`, `.expe
 
 Sequences, Patterns, and Experiences can be created by calling their constructors with a namespaced name as the argument. 
 
-`new Sequence("ns.click")`
+````
+		//Define the pattern object
+		HapticSequence heartBeatSeq = new HapticSequence();
 
-`new Pattern("yourcompany.gunshot")`
+		//This loads the HDF (haptic definition file) named "heartbeat" from Resources/Haptics
+		heartBeatSeq.LoadFromAsset("Haptics/heartbeat");
+
+		//Creates a HapticHandle from heartBeatSeq, tells it to Play() on the Left Chest, then calls Dispose() of the HapticHandle.
+		heartBeatSeq.Play(AreaFlag.Chest_Left);
+````
+
+````
+		HapticHandle heartbeatHandle;
+		bool KeepBeating = true;
+		float heartbeatFreq = 1.0f;
+
+		//We load the asset and create the handle
+		void Start()
+		{
+			HapticPattern pat = new HapticPattern();
+			pat.LoadFromAsset("Haptics/heartbeat");
+			heartbeatHandle = pat.CreateHandle();
+
+			StartCoroutine(PlayHeartbeat());
+		}
+
+		The coroutine for playing the heartbeat
+		IEnumerator PlayHeartbeat()
+		{
+			while (KeepBeating)
+			{
+				//Replay is the same as Stop() followed by Play(). If the heartbeatFreq is too low, this will interrupt existing effects.
+				heartbeatHandle.Replay();
+				yield return new WaitForSeconds(heartbeatFreq);
+
+				//To avoid overwriting this, you could hold reference to the HapticPattern and call .Play() instead of creating a handle.
+			}
+			//The benefit of a HapticHandle is that you can stop a playing effect when you want.
+			heartbeatHandle.Stop().Dispose();
+		}
+````
 
 `new Experience("yourcompany.movie")`
 

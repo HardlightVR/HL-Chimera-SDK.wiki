@@ -75,34 +75,33 @@ Sequences, Patterns, and Experiences can be created by calling their constructor
 ````
 
 ````
-		HapticHandle heartbeatHandle;
-		bool KeepBeating = true;
-		float heartbeatFreq = 1.0f;
+HapticHandle heartbeatHandle;
+bool KeepBeating = true;
+float heartbeatFreq = 1.0f;
+	//We load the asset and create the handle
+void Start()
+{
+	HapticPattern pat = new HapticPattern();
+	pat.LoadFromAsset("Haptics/heartbeat");
+	heartbeatHandle = pat.CreateHandle();
 
-		//We load the asset and create the handle
-		void Start()
-		{
-			HapticPattern pat = new HapticPattern();
-			pat.LoadFromAsset("Haptics/heartbeat");
-			heartbeatHandle = pat.CreateHandle();
+	StartCoroutine(PlayHeartbeat());
+}
 
-			StartCoroutine(PlayHeartbeat());
-		}
+The coroutine for playing the heartbeat
+IEnumerator PlayHeartbeat()
+{
+	while (KeepBeating)
+	{
+		//Replay is the same as Stop() followed by Play(). If the heartbeatFreq is too low, this will interrupt existing effects.
+		heartbeatHandle.Replay();
+		yield return new WaitForSeconds(heartbeatFreq);
 
-		The coroutine for playing the heartbeat
-		IEnumerator PlayHeartbeat()
-		{
-			while (KeepBeating)
-			{
-				//Replay is the same as Stop() followed by Play(). If the heartbeatFreq is too low, this will interrupt existing effects.
-				heartbeatHandle.Replay();
-				yield return new WaitForSeconds(heartbeatFreq);
-
-				//To avoid overwriting this, you could hold reference to the HapticPattern and call .Play() instead of creating a handle.
-			}
-			//The benefit of a HapticHandle is that you can stop a playing effect when you want.
-			heartbeatHandle.Stop().Dispose();
-		}
+		//To avoid overwriting this, you could hold reference to the HapticPattern and call .Play() instead of creating a handle.
+	}
+	//The benefit of a HapticHandle is that you can stop a playing effect when you want.
+	heartbeatHandle.Stop().Dispose();
+}
 ````
 
 `new Experience("yourcompany.movie")`

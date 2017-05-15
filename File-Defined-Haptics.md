@@ -64,14 +64,17 @@ After you save your file with the correct extensions (`.pattern`, `.pat`, `.expe
 Sequences, Patterns, and Experiences can be created by calling their constructors with a namespaced name as the argument. 
 
 ````
-		//Define the pattern object
-		HapticSequence heartBeatSeq = new HapticSequence();
+void Start()
+{
+	//Define the pattern object
+	HapticSequence heartBeatSeq = new HapticSequence();
 
-		//This loads the HDF (haptic definition file) named "heartbeat" from Resources/Haptics
-		heartBeatSeq.LoadFromAsset("Haptics/heartbeat");
+	//This loads the HDF (haptic definition file) named "heartbeat" from Resources/Haptics
+	heartBeatSeq.LoadFromAsset("Haptics/heartbeat");
 
-		//Creates a HapticHandle from heartBeatSeq, tells it to Play() on the Left Chest, then calls Dispose() of the HapticHandle.
-		heartBeatSeq.Play(AreaFlag.Chest_Left);
+	//Creates a HapticHandle from heartBeatSeq, tells it to Play() on the Left Chest, then calls Dispose() of the HapticHandle.
+	heartBeatSeq.Play(AreaFlag.Chest_Left);
+}
 ````
 
 ````

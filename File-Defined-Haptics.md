@@ -78,7 +78,8 @@ Sequences, Patterns, and Experiences can be created by calling their constructor
 HapticHandle heartbeatHandle;
 bool KeepBeating = true;
 float heartbeatFreq = 1.0f;
-	//We load the asset and create the handle
+
+//We load the asset and create the handle
 void Start()
 {
 	HapticPattern pat = new HapticPattern();

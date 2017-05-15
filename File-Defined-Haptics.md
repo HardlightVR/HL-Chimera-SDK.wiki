@@ -109,7 +109,6 @@ IEnumerator PlayHeartbeat()
 }
 ````
 
-`new Experience("yourcompany.movie")`
 
 The act of calling the constructor represents acquiring an asset. If you have a gigantic haptic file, it would not be a good idea to call `new Experience()` in a tight loop, but rather in your setup code. 
 

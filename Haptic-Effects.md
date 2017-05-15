@@ -16,12 +16,10 @@ Each of these effects is a family made up of different members. Depending on the
 ### The Future
  
 
-The following list is our broader 'old family list' but many of them feel too similar which increases the challenges of creating haptics. We will add support for more of the 'old family list' when we feel a family feels substantially different from other families. One goal of ours is to make more custom collections of families for greater variety.
+The following list is our broader 'old family list' but many of them feel too similar which increases the challenges of creating haptics. We narrowed our scope to the above list and plan to re-add the best candidates from the old list. This way we are adding support as opposed to removing support.
 
 
-### Old Effects
-
-| Old Effect|
+| Old Effects|
 | --- |
 |bump|
 |buzz|

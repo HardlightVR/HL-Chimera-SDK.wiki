@@ -2,7 +2,7 @@
 
 
 
-## Later Haptic Effects are stepping on prior ones
+## Later Haptic Effects are Disrupting Prior Effects
 
 Say you have a sequence like this
 

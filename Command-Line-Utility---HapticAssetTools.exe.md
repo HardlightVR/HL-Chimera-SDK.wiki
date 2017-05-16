@@ -6,11 +6,11 @@ The utility is called from inside of the Unity and Unreal editors directly. It c
 
 ## Allowed Options
 
-[**--help**]: Displays the available options
-[**--root-path arg**]: Set the root haptics directory (in the event some patterns or experiences use elements from a different haptic package)
-[**--list-packages**]: Shows the found packages
-[**--json**]: You MUST pass this command to get actual HDF content (and then take the string output and save it to a file). This is a relic from when you would choose between a json and a flatbuffer output.)
-[**--generate-asset arg**] Specify the effect to generate binary asset.
-[**--out-file arg**] Used to control where the binary asset will go.
+[**--help**]: Displays the available options  
+[**--root-path arg**]: Set the root haptics directory (in the event some patterns or experiences use elements from a different haptic package)  
+[**--list-packages**]: Shows the found packages  
+[**--json**]: You MUST pass this command to get actual HDF content (and then take the string output and save it to a file). This is a relic from when you would choose between a json and a flatbuffer output.)  
+[**--generate-asset arg**] Specify the effect to generate binary asset.  
+[**--out-file arg**] Used to control where the binary asset will go.  
 
 You should not need to use the HapticAssetTools, but if you need to develop a specialized build pipeline, this page exists to help you. If you need further assistance related to this, feel free to contact us!

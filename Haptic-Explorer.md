@@ -44,40 +44,8 @@ The bottom left half is dedicated to suit display and testing options.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Mode: Select Pads  
-
-* Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)  
-* Select No Areas - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)  
-
-### Mode: Emanation Impulses  
-Opens configuration options:  
-
-* Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
-* Depth - How many neighbors the impulse will traverse before ending.  
-* Effect Duration - How long to play each individual effect for.  
-* Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
-
-Then click on a pad to create an emanating impulse with the selected parameters.  
-You can spam click to start multiple impulses.  
-  
 ### Mode: Traversal Impulses  
+Hotkey: [1]   
 Opens configuration options:  
 
 * Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
@@ -88,8 +56,23 @@ Click on a first pad to select an origin.
 Click on a second pad to set a destination.   
 Click on the first pad to clear the origin.  
 You can spam click to start multiple impulses.  
-  
-### Mode: CodeSequence Emanation  
+
+
+### Mode: Emanation Impulses   
+Hotkey: [2]  
+Opens configuration options:  
+
+* Effect - which of the base Effects is used for the Impulse. This can only support CodeSequences and not file sequences (for the time being).  
+* Depth - How many neighbors the impulse will traverse before ending.  
+* Effect Duration - How long to play each individual effect for.  
+* Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
+
+Then click on a pad to create an emanating impulse with the selected parameters.  
+You can spam click to start multiple impulses.  
+
+
+### Mode: CodeSequence Emanation   
+Hotkey: [3]  
 Opens configuration options:  
 
 * CodeSequence - The first field is a slider for selecting one of eleven different CodeSequences. The source for these can be found in ImpulseCodeSequenceSamples.cs  
@@ -97,25 +80,55 @@ How many neighbors the impulse will traverse before ending.
 * Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
 
 Note: The last three CodeSequence samples use randomization, so the impulse will have a different effect from usage to usage. This is most noticeable with the last VeryRandomEffect option. This is to demonstrate that it is possible and one way of doing it rather than stating it is the best possible haptic.
-  
 
-### Mode: Tracking [Incomplete]  
-This is a stub for the mode when stable & robust source is released later.  
-Currently in development.
+
+### Mode: Select Pads   
+Hotkey: [4]
+
+* Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)  
+* Select No Areas - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)  
+
+
+### Mode: Drawing Haptics  
+Hotkey: [5]
+
+Click and drag across the pads to play haptics.
+The last selected sequence (labeled on the green box) is played when touched by a mouse when the primary mouse button is down.
+
+* Refresh Duration: The frequency before it begins a new effect on the drawn location. Most effects have a natural duration of .10 to .25 seconds.
+
   
-### Option: Massage  
+### Mode: Tracking [Incomplete]   
+Hotkey: [6]
+This is a stub for the mode when stable & robust source is released later.  
+Currently in development and partially hidden.
+
+  
+### Option: Massage   
+Hotkey: [7]
 Starts or Stops the green collider box from massaging up and down on the suit.  
 Will play the last selected haptic sequence.  
 
+
+### Mode: Emulation [Incomplete]  
+Hotkey: [8]
+A panel that visually emulates the functionality of a connected suit.
+Currently in development and partially hidden.
+
+
 ### Option: Stop All Haptics  
+Hotkey: [Space]
 Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours... Not speaking from personal experience or anything.  
 
-### Option: Quit Explorer  
+### Option: Quit Explorer   
+Hotkey: [Escape]
 Self explanatory - this surrenders your creativity and freedom as you settle into a life in the suburbs full of longing for what could have been.
 
 ### Green Haptic Collider  
+Hotkey: [Arrow Keys]
 Can be moved around using the arrow keys (or Massage button). When it collides with a pad, it will play the sequence listed on the green box.
 
 ### Suit Status Indicator  
 This will update whether or not the suit is currently connected.  
-A new approach to handling this is coming in the future. This would come with better ability to directly query the state of actively playing haptics  
+During high volume periods with lots of haptic traffic, the suit will appear to disconnect.
+Important Note: Do not regularly poll for if the suit is connected and use that information to branch your code. It could result in incorrect information depending on the volume of haptic traffic.

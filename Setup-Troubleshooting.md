@@ -16,7 +16,7 @@ This section covers
 ### Step 3: Plug and Power the Suit
 Current versions of the suit require 2 things:  
 
-1. Power
+1. Power [must be plugged in first]
 2. Data
 
 You have been provided with:  

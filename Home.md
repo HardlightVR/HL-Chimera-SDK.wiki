@@ -3,6 +3,8 @@
 Current requirements:
 - Windows (7, 8, 8.1, 10)
 
+### Install the service
+1. See the README.md in this repo
 
 ###  Verify that the hardware is working 
 1. Plug the suit into its power source.
@@ -11,8 +13,6 @@ Current requirements:
 
 Make sure you power the suit before connecting the USB data cable. 
 
-### Install the service
-1. See the README.md in this repo
 
 ### Unity SDK
 The minimum required version of Unity is Unity 5.3.4f1

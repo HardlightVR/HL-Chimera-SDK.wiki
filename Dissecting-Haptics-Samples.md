@@ -170,11 +170,3 @@ So what did we learn from FlexingPectorals.pattern?
 3. Using only a few areas at any given time makes using all areas more surprising
 4. Overlapping haptics with other haptics playing can make it difficult to focus, but this can create a textured feeling rather than overload.
 5. Try out the different effects (effect families) that exist, they have subtle differences that add up over time
-
-
-[BUMP SPAM]
-
-
-
-[CHEST WASHER]
-

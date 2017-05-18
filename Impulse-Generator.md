@@ -17,7 +17,7 @@ Impulses offer our developers a way to deliver on that higher fidelity haptic ef
 Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.  
 
 ### Emanation Options  
-**Effect**: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.  
+**Effect**: Takes a HapticSequence (loaded from a file or created at runtime)  
 **Start Location**: A single starting AreaFlag (do not provide Chest_Left|Chest_Right or Left_All or other multiple Area Flags)  
 **Depth**: The number of stages that this will create. Max is currently 7 for the default Graph Engine connections.  
 **Effect Duration**: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
@@ -50,7 +50,7 @@ myImpulse.Play();
 Traversal is a more controlled type of impulse. It is about a moving effect going from a start point to an end point.  
 
 ### Traversal Options  
-Effect: Takes a [basic effect](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects) or a CodeSequence.    
+**Effect**: Takes a HapticSequence (loaded from a file or created at runtime)   
 Start Location: A single starting AreaFlag (again, do not provide a multi AreaFlag value). This is where the effect will first start playing.   
 End Location: A single ending AreaFlag (no multi-AreaFlag values). This is where the effect will path-find towards taking the most 'direct' route. For more information on how this works, look at the source of GraphEngine.cs.  
 Effect Duration: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  

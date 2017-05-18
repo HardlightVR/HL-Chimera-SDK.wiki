@@ -65,79 +65,83 @@ Because it is an electrical shock, we will conceptualize that the impulse will b
 ````
 using UnityEngine;
 using System.Collections;
-public class LightningExample : MonoBehaviour
+
+namespace NullSpace.SDK.Demos
 {
-  //Should we start a shock.
-  public bool ShouldShock = true;
-  
-  //Set to False to disrupt the current shock
-  public bool CurrentlyShocking = true;
-  
-  //The Shock Impulse we want to make. We save this to only pay the more expensive cost
-  ImpulseGenerator.Impulse shockImpulse;
-  
-  private void Start()
+  public class LightningExample : MonoBehaviour
   {
-    string whichEffect = "pulse";           //What's more electrical than pulses.
-    float totalImpulseDuration = .35f;      //How long does the shock take to traverse to the heart.
-    float effectDuration = 0.0f;            //0.0 defaults to the natural duration of the pulse effect.
-    float effectStrength = 1;               //How strong is the pulse effect
-  
-    //Create the Impulse object (which can be told to play, which instantiates what it 'is')
-    shockImpulse = ImpulseGenerator.BeginTraversingImpulse(AreaFlag.Forearm_Right, AreaFlag.Chest_Left);
-  
-    // This sets the duration to be .25 seconds
-    shockImpulse.WithDuration(totalImpulseDuration);
-  
-    //This defines the base effect (which needs an effect name, a strength and a duration)
-    shockImpulse.WithEffect(whichEffect, effectDuration, effectStrength);
-  }
-  
-  void Update()
-  {
-    //IF we should shock and we aren't currently
-    if (ShouldShock && !CurrentlyShocking)
+    //Should we start a shock.
+    public bool ShouldShock = true;
+
+    //Set to False to disrupt the current shock
+    public bool CurrentlyShocking = true;
+
+    //The Shock Impulse we want to make. We save this to only pay the more expensive cost
+    ImpulseGenerator.Impulse shockImpulse;
+
+    private void Start()
     {
-      //Start the coroutine!
-      StartCoroutine(ShockPlayer());
-      ShouldShock = false;
+      Effect whichEffect = Effect.Pulse;      //What's more electrical than pulses.
+      float totalImpulseDuration = .35f;      //How long does the shock take to traverse to the heart.
+      float effectDuration = 0.0f;            //0.0 defaults to the natural duration of the pulse effect.
+      float effectStrength = 1;               //How strong is the pulse effect
+
+      //Create the Impulse object (which can be told to play, which instantiates what it 'is')
+      shockImpulse = ImpulseGenerator.BeginTraversingImpulse(AreaFlag.Forearm_Right, AreaFlag.Chest_Left);
+
+      // This sets the duration to be .25 seconds
+      shockImpulse.WithDuration(totalImpulseDuration);
+
+      //This defines the base effect (which needs an effect name, a strength and a duration)
+      shockImpulse.WithEffect(whichEffect, effectDuration, effectStrength);
     }
-  }
-  
-  //
-  IEnumerator ShockPlayer()
-  {
-    //This serves as the 'Is Coroutine Running' variable
-    CurrentlyShocking = true;
-  
-    //This is a construct for our repetition of the traversal effect.
-    float delay = .4f;                      
-  
-    //Prevent the loop/effect from running forever.
-    int breakout = 0;
-  
-    //A handle for canceling the shock when the condition is no longer true.
-    HapticHandle shockHandle = null;
-  
-    //This is the loop that will re-start the impulse
-    //Remember that CurrentShocking is a bool from outside this function. Meaning it can be turned off and then we leave the loop.
-    while (CurrentlyShocking && breakout < 25)
+
+    void Update()
     {
-      //Finally, don't forget to play the effect.
-      shockHandle = shockImpulse.Play();
-  
-      //Wait before the next zap
-      yield return new WaitForSeconds(delay);
-  
-      //Max of X Zaps.
-      breakout++;
+      //IF we should shock and we aren't currently
+      if (ShouldShock && !CurrentlyShocking)
+      {
+        //Start the coroutine!
+        StartCoroutine(ShockPlayer());
+        ShouldShock = false;
+      }
     }
-  
-    //If we stop shocking the player, we want to clean up the last effect played. This means when the player stops touching the outlet, they stop getting shocked.
-    shockHandle.Reset();
-  
-    //Mark that we aren't shocking the player.
-    CurrentlyShocking = false;
+
+    //
+    IEnumerator ShockPlayer()
+    {
+      //This serves as the 'Is Coroutine Running' variable
+      CurrentlyShocking = true;
+
+      //This is a construct for our repetition of the traversal effect.
+      float delay = .4f;                      
+
+      //Prevent the loop/effect from running forever.
+      int breakout = 0;
+
+      //A handle for canceling the shock when the condition is no longer true.
+      HapticHandle shockHandle = null;
+
+      //This is the loop that will re-start the impulse
+      //Remember that CurrentShocking is a bool from outside this function. Meaning it can be turned off and then we leave the loop.
+      while (CurrentlyShocking && breakout < 25)
+      {
+        //Finally, don't forget to play the effect.
+        shockHandle = shockImpulse.Play();
+
+        //Wait before the next zap
+        yield return new WaitForSeconds(delay);
+
+        //Max of X Zaps.
+        breakout++;
+      }
+
+      //If we stop shocking the player, we want to clean up the last effect played. This means when the player stops touching the outlet, they stop getting shocked.
+      shockHandle.Stop();
+
+      //Mark that we aren't shocking the player.
+      CurrentlyShocking = false;
+    }
   }
 }
 ````
@@ -147,17 +151,22 @@ public class LightningExample : MonoBehaviour
 The current implementation of the ImpulseGenerator works closely with a temporary class called GraphEngine.  
 The purpose of the GraphEngine is to construct a simple graph representing the suit and perform searches on it to evaluate adjacency, optimal paths and other pathfinding like behaviors.
 
-We aim to integrate a similar functionality into the lower layers in the future. We are exposing the GraphEngine for the time being in the event you want to modify it or reimplement your own.
+We're in the process of reimplementing the Graph Engine and Impulse Generator into the lower layers of the API (specifically in a UtilityDLL). We are exposing the GraphEngine for the time being in the event you want to modify it or reimplement your own.
 
-For the source: check out the included source of the .unitypackage - if this fails, email devs@nullSpacevr.com 
+For the source: check out the included source of the .unitypackage - if this fails, email devs@nullspacevr.com 
+
+## Code vs File Sequence Support
+
+Impulses can take any HapticSequence as input to play across all visited pads. This is because the way .HDF file format works.
+You can procedurally create HapticSequences for your specific Impulse use cases.
 
 ## Unfinished Features
 
 ### Strength & Attenuation 
 
-Much like File-defined haptics, code defined haptics intend to support strength and inherited strength for components of haptics. However, strength and attenuation aren't yet implemented in the ImpulseGenerator.
+Much like File-defined haptics, code defined haptics intend to support strength and inherited strength for components of haptics. However, strength and attenuation aren't fully implemented in the ImpulseGenerator.
 
-The Attenuation feature will behave like an Impulse Modification function letting you change the intended strength of future components of the impulse.
+The Attenuation feature will behave like an Impulse Modification function letting you change the intended strength of future steps of the impulse.
 
 #### Attenuation Examples  
 
@@ -181,14 +190,7 @@ Strength 1 -> 0 (clamped from -1) -> 1 -> 0 (clamped from -1) -> 1
 
 ````
 
-### File Sequence Support
+## Unreal Impulse Generator
 
-Code and file defined haptics are not capable of cross use quite yet.
-
-This means you'll have to use CodeSequences to instead of file sequences for more complicated Impulse created haptics.
-
-
-### Unreal Impulse Generator
-
-The ImpulseGenerator is not on the short list of features for Unreal. We aim to reimplement it in the future. You have access to the ImpulseGenerator and GraphEngine source so you could create a C++ or Blueprint implementation yourself.  
-If this feature is important to you - please reach out to us so we know to prioritize it more. We legitimately care about your game and want to do our best to help you.
+The ImpulseGenerator is now on the short list of features for Unreal. We've reimplemented much of the necessary functionality into a Utility DLL that will be accessible to the wrappers of both C# and C++. The goal here is that future updates to the Impulse Generator will benefit both Unreal and Unity.
+It should be coming after the Chimera v0-2-0 update.

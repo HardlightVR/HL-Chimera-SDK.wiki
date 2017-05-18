@@ -26,7 +26,7 @@ public class Haptics : MonoBehaviour
 
     void OnGUI()
     {
-        if (GUI.Button(new Rect(200, 100, 200, 100), "Feel the Pulse"))
+        if (GUI.Button(new Rect(200, 100, 200, 100), "Feel stuff"))
         {
             //This creates a new handle, plays the handle and then disposes of the handle
             pulse.Play(AreaFlag.All_Areas);

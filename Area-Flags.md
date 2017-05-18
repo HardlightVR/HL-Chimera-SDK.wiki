@@ -21,12 +21,13 @@ You can also select a large variety of areas, and remove out specific ones you d
 **Example**  
 
 ```c#
-string file = "ns.click";
+HapticSequence seq = new HapticSequence();
+seq.LoadFromAsset("Haptics/pulse");
 AreaFlag allAbs = AreaFlag.None;
 allAbs = allAbs | AreaFlag.Lower_Ab_Both;
 allAbs = allAbs | AreaFlag.Mid_Ab_Both;
 allAbs = allAbs | AreaFlag.Upper_Ab_Both;
-new Sequence(file).CreateHandle(allAbs).Play();
+seq.CreateHandle(allAbs).Play();
 ```
 
 

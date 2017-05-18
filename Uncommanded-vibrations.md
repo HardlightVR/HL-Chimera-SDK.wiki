@@ -1,1 +1,1 @@
-This page's contents have been relocated to the [Suit Troubleshooting page](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Suit-Troubleshooting)
+This page's contents have been relocated to the [Haptic Troubleshooting page](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptic-Troubleshooting)

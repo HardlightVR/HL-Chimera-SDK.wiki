@@ -27,7 +27,7 @@ Emanation is the most basic type of Impulse. It occurs in one location and the e
 ### Impulse Example  
 The player was shot in the middle ab on their right side. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.  
 
-````
+```` C#
 int depth = 1;
 float totalImpulseDuration = .25f;
 float effectDuration = .25f;

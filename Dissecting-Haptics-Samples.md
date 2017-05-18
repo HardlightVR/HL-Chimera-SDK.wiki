@@ -91,7 +91,6 @@ So what did we learn from mech_stomp.experience?
 4. The strength parameter is a necessary part of accessing lower strength members of each [**effect family**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/haptic-effects)
 5. Sudden stopping of strong effects can feel like something on their own. This is a topic we aim to spend a bit of time researching.
 
-[FLEXING PECTORALS]
 ## Pattern: FLEXING PECTORALS  
 
 Flexing Pectorals is a simple pattern made up of two different sequences.  

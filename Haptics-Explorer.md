@@ -2,23 +2,23 @@ The Haptic Explorer is intended as a standalone test bench for playing and testi
 
 [**Download Link to Built Explorer**](https://drive.google.com/drive/u/0/folders/0BzDLhj68fxxvM1VNcmhRejhkN1k)
 
-# Quick Explanation
+# Quick Explanation  
 **Top Left**: Haptic Packages. Groups of different haptics. Click the folder icon to open the directory.  
 **Right Half**: All the files in the selected. Green = sequence, Blue = pattern, Yellow = experience. Click the icon to open the file. Reload scene to test changes.  
 **Bottom Left**: Testing options and buttons.  
 
-* Green box plays its haptic on pads it touches (control with arrows)
-* You can click pads to toggle them from being played when a Sequence button is played
+* Green box plays its haptic on pads it touches (control with arrows)  
+* You can click pads to toggle them from being played when a Sequence button is played.  
 
 The full source of the Haptic Explorer is provided in the NullSpace Unity SDK.
 
-# Packages
+# Packages  
 The top left area of the Haptic Explorer shows the different Haptic Packages accessible in the StreamingAssets.
 
-Click on one of these to open that package. The Haptic Explorer will remember the last package opened and will return to that if possible.
+Click on one of these to open that package. The Haptic Explorer will remember the last package opened and will return to that if possible.  
 You can click on the folder button to directly open that directory.
 
-# Package Contents
+# Package Contents  
 The right half of the Haptic Explorer is dedicated to individual files within the selected package.
 
 There are three types of files included - Experiences, Patterns and Sequence. To learn more about Sequences, Patterns and Experiences [**check out the terminology page**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/terminology)
@@ -41,8 +41,6 @@ The bottom left half is dedicated to suit display and testing options.
   
 ## Testing Options   
   
-
-
 
 ### Mode: Traversal Impulses  
 Hotkey: [1]   
@@ -79,56 +77,56 @@ Opens configuration options:
 How many neighbors the impulse will traverse before ending.  
 * Impulse Duration - The duration of the total impulse. The time between each stage is ImpulseDur/Depth.  
 
-Note: The last three CodeSequence samples use randomization, so the impulse will have a different effect from usage to usage. This is most noticeable with the last VeryRandomEffect option. This is to demonstrate that it is possible and one way of doing it rather than stating it is the best possible haptic.
+Note: The last three CodeSequence samples use randomization, so the impulse will have a different effect from usage to usage. This is most noticeable with the last VeryRandomEffect option. This is to demonstrate that it is possible and one way of doing it rather than stating it is the best possible haptic.  
 
 
 ### Mode: Select Pads   
-Hotkey: [4]
+Hotkey: [4]  
 
-* Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)  
-* Select No Areas - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)  
+* Select All Areas - Selects each area on the suit. Selected areas control which pads a played Sequence (green button) is play. (Faster than clicking each pad individually)   
+* Select No Areas - Unselect each area on the suit. Great for testing if a specific pad is working. (Faster than clicking each pad individually)   
 
 
 ### Mode: Drawing Haptics  
-Hotkey: [5]
+Hotkey: [5]  
 
-Click and drag across the pads to play haptics.
-The last selected sequence (labeled on the green box) is played when touched by a mouse when the primary mouse button is down.
+Click and drag across the pads to play haptics.  
+The last selected sequence (labeled on the green box) is played when touched by a mouse when the primary mouse button is down.  
 
-* Refresh Duration: The frequency before it begins a new effect on the drawn location. Most effects have a natural duration of .10 to .25 seconds.
+* Refresh Duration: The frequency before it begins a new effect on the drawn location. Most effects have a natural duration of .10 to .25 seconds.  
 
   
 ### Mode: Tracking [Incomplete]   
-Hotkey: [6]
+Hotkey: [6]  
 This is a stub for the mode when stable & robust source is released later.  
-Currently in development and partially hidden.
+Currently in development and partially hidden.  
 
   
 ### Option: Massage   
-Hotkey: [7]
+Hotkey: [7]  
 Starts or Stops the green collider box from massaging up and down on the suit.  
 Will play the last selected haptic sequence.  
 
 
 ### Mode: Emulation [Incomplete]  
-Hotkey: [8]
-A panel that visually emulates the functionality of a connected suit.
-Currently in development and partially hidden.
+Hotkey: [8]  
+A panel that visually emulates the functionality of a connected suit.  
+Currently in development and partially hidden.  
 
 
 ### Option: Stop All Haptics  
-Hotkey: [Space]
+Hotkey: [Space]  
 Stops all haptics that are currently playing. Good if you accidentally set a duration for like 5 hours... Not speaking from personal experience or anything.  
 
 ### Option: Quit Explorer   
-Hotkey: [Escape]
-Self explanatory - this surrenders your creativity and freedom as you settle into a life in the suburbs full of longing for what could have been.
+Hotkey: [Escape]  
+Self explanatory - this surrenders your creativity and freedom as you settle into a life in the suburbs full of longing for what could have been.  
 
 ### Green Haptic Collider  
-Hotkey: [Arrow Keys]
-Can be moved around using the arrow keys (or Massage button). When it collides with a pad, it will play the sequence listed on the green box.
+Hotkey: [Arrow Keys]  
+Can be moved around using the arrow keys (or Massage button). When it collides with a pad, it will play the sequence listed on the green box.  
 
-### Suit Status Indicator  
+### Suit Status Indicator   
 This will update whether or not the suit is currently connected.  
-During high volume periods with lots of haptic traffic, the suit will appear to disconnect.
+During high volume periods with lots of haptic traffic, the suit will appear to disconnect.  
 Important Note: Do not regularly poll for if the suit is connected and use that information to branch your code. It could result in incorrect information depending on the volume of haptic traffic.

@@ -16,3 +16,15 @@ A haptic pattern is a list of one or more sequences, each bound to a specific ar
 
 #### Experience 
 An experience is a collection of patterns with time offsets. Experience files are useful when you want to create a long, on-rails experience, or a short one composed of multiple patterns. 
+
+#### Impulse
+An impulse is a broad term to describe multi-pad haptics that are created at runtime, usually through forms of graph traversal. Impulses allow for customization of which effect is traveling or moving. Controlling the duration of the entire impulse or for each step along the way is easily achievable. Attenuation, or change in effect strength over the course of the impulse is mostly implemented.
+
+There are several types of Impulse
+
+* Traversal - Point A to Point B
+* Emanation - Starting at Point A, expanding to all unvisited neighbors with each step.
+* Gathering - Starting at many points, gathering at a single destination point
+* Pressure - Point A, expanding to more locations but maintaining the effect on origin point.
+
+Gathering and Pressure are not yet implemented. For more information, [view the C# Impulse Generator page](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Impulse-Generator). Unreal Impulses are scheduled for support after the service v0-2-0 release.

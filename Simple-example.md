@@ -12,23 +12,24 @@ Third, write some code to trigger the haptics.
 using UnityEngine;
 using NullSpace.SDK;
 
-public class Haptics : MonoBehaviour {
+public class Haptics : MonoBehaviour 
+{
+    HapticSequence pulse;
 
-    Sequence five_second_hum;
-    void Start () {
-        
-        five_second_hum = new Sequence("ns.demos.five_second_hum");
-	}
-	
-	void Update () {
-	
+    void Start () 
+    {
+        pulse = new HapticSequence();
+
+        //This is where we load the native Unity asset that we imported.
+        pulse.LoadFromAsset("Haptics\pulse");
 	}
 
     void OnGUI()
     {
-        if (GUI.Button(new Rect(200, 100, 200, 100), "Feel stuff"))
+        if (GUI.Button(new Rect(200, 100, 200, 100), "Feel the Pulse"))
         {
-            five_second_hum.CreateHandle(AreaFlag.All_Areas).Play();
+            //This creates a new handle, plays the handle and then disposes of the handle
+            pulse.Play(AreaFlag.All_Areas);
         }
     }
 }

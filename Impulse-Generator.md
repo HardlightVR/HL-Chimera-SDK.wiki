@@ -1,10 +1,10 @@
-#ImpulseGenerator
+# ImpulseGenerator
 
 In C# we have an Impulse Generator. We'll be re-implementing a similar system into Unreal as we get our Editor tools into a better state.  
 To understand it, first we'll talk about an Impulse is.
 
 
-#What is an Impulse 
+# What is an Impulse 
 
 An Impulse is a solved haptic effect that happens in multiple stages across multiple areas. Think of it like a Unity prefab that you instantiate, or an Unreal Blueprint. It is the basis for a complex effect that will change based on runtime.
 

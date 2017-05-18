@@ -4,15 +4,15 @@ This page exists to dig into the common checklist to go through when a haptic fi
 ## Haptic Effect varies slightly on each play.
 
 Lets say you have a HapticSequence in Unity, or a Blueprint Haptic in Unreal.
-You tell this effect to play.
+You tell this effect to play.  
 
-It feels & sounds like
-Buzzzzzz-Cli-buzzzzzz
+It feels & sounds like   
+Buzzzzzz-Cli-buzzzzzz  
 
-Good. Now we play it again.
-Buzzzzzz-Clicbuzzzzzz
+Good. Now we play it again.  
+Buzzzzzz-Clicbuzzzzzz  
 
-Hmm, that seems a bit different. Why is that?
+Hmm, that seems a bit different. Why is that?  
 
 Well, the truth of the matter is that because of the software communication and physical hardware, individual haptic effects are not deterministic. This means that they will not always play the exact same way. It takes time to communicate to the hardware and the physical orientation of the motor might not be in the same location as the prior play. This will result in a slight delay or a difference in physical sensation.
 

@@ -1,44 +1,16 @@
 [Under Construction]
 
+## Can't connect to suit
+
+* Are the suit's power and data cables plugged in?
+* Is the NullSpace Service running?
+* Is the NullSpace service icon Green?
+* Did the suit [vibrate all motors on startup?](pad-malfunctioning) 
+
+#### Reset the suit
+This is a catch-all solution.
+Unplug both cables and then plug in the power cable, **followed by** the data cable. 
+
+Indication that motors are functional is given by the startup sequence, which will trigger every motor on the suit sequentially.
 
 
-## Later Haptic Effects are Disrupting Prior Effects
-
-Say you have a pair of sequences
-
-**Sequence A**
-````
-{"sequence": 
-[	
-	{"time" : 0.0, "effect" : "hum", "duration" : 3.0},
-	{"time" : 1.0, "effect" : "click", "duration" : 0.0}
-]
-}
-````
-
-and another sequence like this
-
-**Sequence B**
-````
-{"sequence": 
-[	
-	{"time" : 0.0, "effect" : "hum", "duration" : 3.0},
-]
-}
-````
-
-Sequence A will play out like this:
-
-````
-T=0      T=1
-HUUMMMMM-Click-
-````
-
-Sequence B will play out like this:
-
-````
-T=0      T=1      T=2      T=3
-HUUMMMMMMMMMMMMMMMMMMMMMMMMMMM
-````
-
-These two sequences will produce VERY different behavior. That is because within a sequence, a new effect will step on a previous effect. We view this as a bug and intend to fix it in the future. This behavior is easy to identify in this case, but it can sneak into a pattern or experience that has many components with time offset information. If you're experiencing a loss of intended haptics, take a bit to examine for this problem.

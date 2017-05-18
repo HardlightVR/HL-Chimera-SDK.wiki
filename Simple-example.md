@@ -50,11 +50,12 @@ For more, move on to [file-defined haptics](file-defined-haptics).
 
 4. Place something like the following into the `OnGUI()` function:
    ```c#
-   if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) {  
+   if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) 
+   {  
         HapticSequence seq = new HapticSequence();  
         seq.LoadFromAsset("Haptics/pulse");  
         seq.Play(AreaFlag.All_Areas);  
-    }
+   }
    ```
 This will immediately trigger a brief pulse on all of the pads.
 

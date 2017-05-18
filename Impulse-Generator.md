@@ -12,7 +12,7 @@ An Impulse is a solved haptic effect that happens in multiple stages across mult
 
 Impulses offer our developers a way to deliver on that higher fidelity haptic effect.
 
-##Type of Impulse - Emanation
+## Type of Impulse - Emanation  
 
 Emanation is the most basic type of Impulse. It occurs in one location and the emanates to a certain depth of N stages away.  
 
@@ -45,7 +45,7 @@ myImpulse.WithEffect("buzz", effectDuration, effectStrength);
 myImpulse.Play();
 ````
 
-##Type of Impulse - Traversal  
+## Type of Impulse - Traversal  
 
 Traversal is a more controlled type of impulse. It is about a moving effect going from a start point to an end point.  
 

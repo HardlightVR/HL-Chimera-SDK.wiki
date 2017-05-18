@@ -4,11 +4,11 @@
 
 Did a location (perhaps a shoulder pad) on the suit play an unwanted effect?
 
-More likely - did a pad seem to stay on after the effect should've ended, playing the desired effect ad-nauseum almost as if the SUIT IS HAUNTED?! This effect is known as a ghost. It occurs when a halt command was not received by the suit, resulting in an infinite-play.
+More likely - did a pad seem to stay on after the effect should've ended, playing the desired effect ad-nauseum almost as if the SUIT IS HAUNTED?! This effect is known as a ghost. It occurs when a halt command was not received by the suit, resulting in an infinite-play.  
 
-[This is caused when the suit's connection is lost due to dropped pings.]
-[This can be fixed by playing another effect]
-[Service 0.2.0 solved a major type of ghost (known as Poltergeist) which was from pings not being batched.]
+[This is caused when the suit's connection is lost due to dropped pings.]  
+[This can be fixed by playing another effect]  
+[Service 0.2.0 solved a major type of ghost (known as Poltergeist) which was from pings not being batched.]  
 
 If you experience this to an excessive degree, send an email to casey@nullspacevr.com or message him in Slack.
 

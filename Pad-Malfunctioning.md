@@ -1,5 +1,1 @@
-If the suit does not vibrate all motors on startup, or if a particular motor is nonfunctional, it may be fixable.
-
-We're sorry it's happening, and a diagnostic tool will be released soon.
-
-Email lucian@nullspacevr.com if this happens
+This page's contents have been relocated to the [Suit Troubleshooting page](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Suit-Troubleshooting)

@@ -20,7 +20,7 @@ Emanation is the most basic type of Impulse. It occurs in one location and the e
 **Effect**: Takes a HapticSequence (loaded from a file or created at runtime)  
 **Start Location**: A single starting AreaFlag (do not provide Chest_Left|Chest_Right or Left_All or other multiple Area Flags)  
 **Depth**: The number of stages that this will create. Max is currently 7 for the default Graph Engine connections.  
-**Effect Duration**: An extrapolation of the created CodeSequence for the HapticsExplorer. The idea is how long the individual effect plays when the Impulse reaches that pad.  
+**Effect Duration**: How long the individual effect plays when the Impulse reaches that pad.  
 **Impulse Duration**: The total duration the impulse takes to reach every pad at every stage.  
 
 
@@ -151,7 +151,7 @@ namespace NullSpace.SDK.Demos
 The current implementation of the ImpulseGenerator works closely with a temporary class called GraphEngine.  
 The purpose of the GraphEngine is to construct a simple graph representing the suit and perform searches on it to evaluate adjacency, optimal paths and other pathfinding like behaviors.
 
-We're in the process of reimplementing the Graph Engine and Impulse Generator into the lower layers of the API (specifically in a UtilityDLL). We are exposing the GraphEngine for the time being in the event you want to modify it or reimplement your own.
+We're in the process of re-implementing the Graph Engine and Impulse Generator into the lower layers of the API (specifically in a UtilityDLL). We are exposing the GraphEngine for the time being in the event you want to modify it or reimplement your own.
 
 For the source: check out the included source of the .unitypackage - if this fails, email devs@nullspacevr.com 
 

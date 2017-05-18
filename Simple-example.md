@@ -21,7 +21,7 @@ public class Haptics : MonoBehaviour
         pulse = new HapticSequence();
 
         //This is where we load the native Unity asset that we imported.
-        pulse.LoadFromAsset("Haptics\pulse");
+        pulse.LoadFromAsset("Haptics/pulse");
 	}
 
     void OnGUI()
@@ -51,10 +51,12 @@ For more, move on to [file-defined haptics](file-defined-haptics).
 4. Place something like the following into the `OnGUI()` function:
    ```c#
    if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) {
-        new Sequence("ns.demos.five_second_hum").CreateHandle(AreaFlag.All_Areas).Play();
+        HapticSequence seq = new HapticSequence();
+        seq.LoadFromAsset("Haptics/pulse");
+	seq.Play(AreaFlag.All_Areas);
     }
    ```
-This will immediately trigger a smooth hum for 5 seconds.
+This will immediately trigger a brief pulse on all of the pads.
 
 #### Further reading
 - To move on to file-defined haptics, look [here](file-defined-haptics).

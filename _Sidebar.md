@@ -5,12 +5,9 @@
 **SDK User Guide**
 * [Terminology](terminology)
 * [A simple example](simple-example)
-* [Suit options](suit-options)
 * [File-defined haptics](file-defined-haptics)
 * [Using Area Flags](Area-Flags)
 * [Effects List](haptic-effects)
-* [Haptic Explorer Test Bench](Haptic-Explorer)
-* [C# Impulse Generator](Impulse-Generator)
 
 **Haptics**
 * [Best Practices](Haptics-Best-Practices)
@@ -23,8 +20,17 @@
 * [Suit reconnects frequently](frequent-reconnects)
 * [Uncommanded vibrations](Uncommanded-vibrations)
 
-**Revised Troubleshooting**
-* [Unreal Troubleshooting](Unreal-Troubleshooting)
+**Unity**
 * [Unity Troubleshooting](Unity-Troubleshooting)
+* [C# Impulse Generator](Impulse-Generator)
+* [Haptic Explorer Test Bench](Haptic-Explorer)
+* [Suit options](suit-options)
+* [Unity Asset Importing](Unity-Asset-Importing)
+
+**Unreal**
+* [Unreal Troubleshooting](Unreal-Troubleshooting)
+* [Unreal Asset Importing](Unreal-Asset-Importing)
+
+**Revised Troubleshooting**
 * [Setup Troubleshooting](Setup-Troubleshooting)
 * [Suit Troubleshooting](Suit-Troubleshooting)

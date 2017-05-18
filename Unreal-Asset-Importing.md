@@ -4,7 +4,7 @@ In the recent V0.2.0 (Oh-2-Oh) of the service, there is a new asset importing st
 
 ### 1. Create HDFs of used files
 
-To create HDFs, you must use the HapticAssetTools.exe. This is tedious so we have created a PowerShell script that scrubs a parent directory and creates HDFs for all found files.
+To create HDFs, you must use the HapticAssetTools.exe. This is tedious so we have created a PowerShell script that scrubs a parent directory and creates HDFs for all found files. **The PowerShell script will be available soon.**
 
 Unreal does [not yet support](https://answers.unrealengine.com/questions/486823/reimport-assets-from-command-line.html) doing nicer command line actions.
 

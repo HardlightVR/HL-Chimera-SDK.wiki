@@ -12,10 +12,10 @@ An effect is the smallest haptic building block that is available to you. A list
 A haptic sequence is a list of one or more effects. A sequence file is not location specific; it only cares about a collection of effects, their associated durations, and their time offsets. For instance, to define a "taptaptap" sequence, one might string together three click effects at one second intervals. Later, this sequence can be played on on any area and can be referred to by name in pattern files. 
 
 #### Pattern
-A haptic pattern is a list of one or more sequences, each bound to a specific area. Defined patterns can be further composed into full experiences, or played alone. 
+A haptic pattern is a list of one or more sequences, each bound to a specific area. Defined patterns can be further composed into full experiences, or played alone. Additionally, individual sequences can be time-offset to occur before, after or alongside other haptics.
 
 #### Experience 
-An experience is a collection of patterns with time offsets. Experience files are useful when you want to create a long, on-rails experience, or a short one composed of multiple patterns. 
+An experience is a collection of patterns with time offsets. Experience files are useful when you want to create a long, on-rails experience, or a short one composed of multiple patterns. Again, each pattern can be time-offset allowing for specific control.
 
 #### Impulse
 An impulse is a broad term to describe multi-pad haptics that are created at runtime, usually through forms of graph traversal. Impulses allow for customization of which effect is traveling or moving. Controlling the duration of the entire impulse or for each step along the way is easily achievable. Attenuation, or change in effect strength over the course of the impulse is mostly implemented.

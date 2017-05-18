@@ -4,7 +4,7 @@
 
 ## Later Haptic Effects are Disrupting Prior Effects
 
-Say you have a sequence like this
+Say you have a pair of sequences
 
 **Sequence A**
 ````
@@ -41,4 +41,4 @@ T=0      T=1      T=2      T=3
 HUUMMMMMMMMMMMMMMMMMMMMMMMMMMM
 ````
 
-These two sequences will produce VERY different behavior. That is because within a sequence, a new effect will step on a previous effect. We view this as a bug and intend to fix it in the future.
+These two sequences will produce VERY different behavior. That is because within a sequence, a new effect will step on a previous effect. We view this as a bug and intend to fix it in the future. This behavior is easy to identify in this case, but it can sneak into a pattern or experience that has many components with time offset information. If you're experiencing a loss of intended haptics, take a bit to examine for this problem.

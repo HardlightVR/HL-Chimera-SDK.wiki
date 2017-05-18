@@ -6,7 +6,7 @@ This is a well known issue and we're working on the inner level workings to fix 
 
 If you experience this to an excessive degree, send an email to casey@nullspacevr.com or message him in Slack.
 
-##Fixes
+## Fixes
 These are temporary holdover fixes.
 
 * Play another effect

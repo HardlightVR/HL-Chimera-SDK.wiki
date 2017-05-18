@@ -27,7 +27,7 @@ Emanation is the most basic type of Impulse. It occurs in one location and the e
 ### Impulse Example  
 The player was shot in the middle ab on their right side. I want it to emanate out one pad. I want the entire emanation to take .25 seconds. I want each step of it to last for .25 more seconds.  
 
-```` C#
+```c#
 int depth = 1;
 float totalImpulseDuration = .25f;
 float effectDuration = .25f;
@@ -43,7 +43,7 @@ myImpulse.WithEffect("buzz", effectDuration, effectStrength);
 
 //Finally, don't forget to play the effect.
 myImpulse.Play();
-````
+```
 
 ## Type of Impulse - Traversal  
 
@@ -62,7 +62,7 @@ The player reached out and touched an electrical source.
 They receive an haptic effect that mimics the electric shock to their heart. This means our start location will be Forearm_Right and the end will be Chest_Left.  
 Because it is an electrical shock, we will conceptualize that the impulse will be re-run multiple times while the player is touching the electrical source. However, we only want to do the more expensive operation of calculating the impulse once.
 
-````
+```c#
 using UnityEngine;
 using System.Collections;
 
@@ -144,7 +144,7 @@ namespace NullSpace.SDK.Demos
     }
   }
 }
-````
+```
 
 ## Graph Engine
 

@@ -14,15 +14,6 @@
 * [Dissecting Samples](Dissecting-Haptics-Samples)
 * [Haptics Explorer Test Bench](Haptics-Explorer)
 
-**Troubleshooting**
-* [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)
-* [Pad is malfunctioning](pad-malfunctioning)
-* [Can't connect to suit](can't-connect-to-suit)
-* [Suit reconnects frequently](frequent-reconnects)
-* [Uncommanded vibrations](Uncommanded-vibrations)
-* [Setup Troubleshooting](Setup-Troubleshooting)
-* [Suit Troubleshooting](Suit-Troubleshooting)
-
 **Unity**
 * [Unity Troubleshooting](Unity-Troubleshooting)
 * [C# Impulse Generator](Impulse-Generator)
@@ -32,3 +23,12 @@
 **Unreal**
 * [Unreal Troubleshooting](Unreal-Troubleshooting)
 * [Unreal Asset Importing](Unreal-Asset-Importing)
+
+**Troubleshooting**
+* [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)
+* [Pad is malfunctioning](pad-malfunctioning)
+* [Can't connect to suit](can't-connect-to-suit)
+* [Suit reconnects frequently](frequent-reconnects)
+* [Uncommanded vibrations](Uncommanded-vibrations)
+* [Setup Troubleshooting](Setup-Troubleshooting)
+* [Suit Troubleshooting](Suit-Troubleshooting)

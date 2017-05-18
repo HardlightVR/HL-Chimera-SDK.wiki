@@ -1,8 +1,6 @@
 # Purpose
 This page exists to dig into the common checklist to go through when a haptic file or asset is not behaving as anticipated.
 
-[Link-name2](## Haptic Effect varies slightly on each play.)
-
 ## Haptic Effect varies slightly on each play.
 
 Lets say you have a HapticSequence in Unity, or a Blueprint Haptic in Unreal.

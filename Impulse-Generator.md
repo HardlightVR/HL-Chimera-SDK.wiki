@@ -192,5 +192,5 @@ Strength 1 -> 0 (clamped from -1) -> 1 -> 0 (clamped from -1) -> 1
 
 ## Unreal Impulse Generator
 
-The ImpulseGenerator is now on the short list of features for Unreal. We've reimplemented much of the necessary functionality into a Utility DLL that will be accessible to the wrappers of both C# and C++. The goal here is that future updates to the Impulse Generator will benefit both Unreal and Unity.
+The ImpulseGenerator is now on the short list of features for Unreal. We've re-implemented much of the necessary functionality into a Utility DLL that will be accessible to the wrappers of both C# and C++. The goal here is that future updates to the Impulse Generator will benefit both Unreal and Unity.
 It should be coming after the Chimera v0-2-0 update.

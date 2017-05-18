@@ -22,7 +22,7 @@ public class Haptics : MonoBehaviour
 
         //This is where we load the native Unity asset that we imported.
         pulse.LoadFromAsset("Haptics/pulse");
-	}
+    }
 
     void OnGUI()
     {

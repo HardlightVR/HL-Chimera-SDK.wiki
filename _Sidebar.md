@@ -12,6 +12,7 @@
 **Haptics**
 * [Best Practices](Haptics-Best-Practices)
 * [Dissecting Samples](Dissecting-Haptics-Samples)
+* [Haptics Explorer Test Bench](Haptics-Explorer)
 
 **Troubleshooting**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)
@@ -25,7 +26,6 @@
 **Unity**
 * [Unity Troubleshooting](Unity-Troubleshooting)
 * [C# Impulse Generator](Impulse-Generator)
-* [Haptic Explorer Test Bench](Haptic-Explorer)
 * [Suit options](suit-options)
 * [Unity Asset Importing](Unity-Asset-Importing)
 

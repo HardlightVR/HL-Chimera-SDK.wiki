@@ -25,10 +25,13 @@
 * [Unreal Asset Importing](Unreal-Asset-Importing)
 
 **Troubleshooting**
+* [Setup Troubleshooting](Setup-Troubleshooting)
+* [Suit Troubleshooting](Suit-Troubleshooting)
+* [Haptic Troubleshooting](Haptic-Troubleshooting)
+
+**To be removed**
 * [Suit unresponsive](Troubleshooting-an-Unresponsive-Suit)
 * [Pad is malfunctioning](pad-malfunctioning)
 * [Can't connect to suit](can't-connect-to-suit)
 * [Suit reconnects frequently](frequent-reconnects)
 * [Uncommanded vibrations](Uncommanded-vibrations)
-* [Setup Troubleshooting](Setup-Troubleshooting)
-* [Suit Troubleshooting](Suit-Troubleshooting)

@@ -23,21 +23,10 @@ We recommend using the [Haptics Explorer's drawing mode](https://github.com/Null
 Say you attempt to play a sequence on AreaFlag.Forearm_Right and the Lower_Abs_Left goes off, this is a config file fix. 
 Use the [Haptics Explorer's drawing mode](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptics-Explorer) to determine which pads are corresponding to incorrect regions and email casey@nullspacevr.com
 
-## We encountered a ghost (an effect continued after it should have ended)
+## Frequent Reconnects
 
-Did a location (perhaps a shoulder pad) on the suit play an unwanted effect?
+You may notice that the suit appears to disconnect (a flicker if viewing the Suit icon in Unity). This may be caused by sending too much data to the suit at once. 
 
-More likely - did a pad seem to stay on after the effect should've ended, playing the desired effect ad-nauseum almost as if the SUIT IS HAUNTED?! This effect is known as a ghost. It occurs when a halt command was not received by the suit, resulting in an infinite-play.  
+Additionally, make sure that the Micro USB connection to the suit is secure.
 
-This problems is caused by the suit losing connection and a corresponding halt command is not sent, leading to an effect to play endlessly.
-
-Most recently, our Service 0.2.0 solved a major type of ghost (known as Poltergeist) which was caused by pings to the suit not being batched.
-
-If you experience this to an excessive degree, send an email to casey@nullspacevr.com or message him in Slack.
-
-### Fixes
-These are temporary holdover fixes.
-
-* Play another effect - if you play an effect on the 'haunted pad', when it completes the new effect, it will exorcise the ghost.
-* Call ClearAll() from on NS Manager - this will disrupt ALL active effects and less preferred.
-* Run the Service Test Command - Right click the icon and select 'Test Suit'
+Please report frequent disconnects to casey@nullspacevr.com.

@@ -19,6 +19,8 @@
 * [Can't connect to suit](can't-connect-to-suit)
 * [Suit reconnects frequently](frequent-reconnects)
 * [Uncommanded vibrations](Uncommanded-vibrations)
+* [Setup Troubleshooting](Setup-Troubleshooting)
+* [Suit Troubleshooting](Suit-Troubleshooting)
 
 **Unity**
 * [Unity Troubleshooting](Unity-Troubleshooting)
@@ -30,7 +32,3 @@
 **Unreal**
 * [Unreal Troubleshooting](Unreal-Troubleshooting)
 * [Unreal Asset Importing](Unreal-Asset-Importing)
-
-**Revised Troubleshooting**
-* [Setup Troubleshooting](Setup-Troubleshooting)
-* [Suit Troubleshooting](Suit-Troubleshooting)

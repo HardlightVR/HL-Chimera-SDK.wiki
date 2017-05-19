@@ -1,6 +1,7 @@
 # Purpose
 This page digs into the common checklist for when haptics are not behaving as anticipated.
 
+**Table of Contents**
 
 [Ghost Effect](#Ghost-Effect) - an effect playing after it should have ended.  
 [Effect Variance](#haptic-effect-varies-slightly-on-each-play) - An effect varies slightly on each play.  

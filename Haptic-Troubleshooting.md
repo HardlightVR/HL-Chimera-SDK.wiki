@@ -2,9 +2,9 @@
 This page digs into the common checklist for when haptics are not behaving as anticipated.
 
 
-[Ghost Effect](#Ghost-Effect) - an effect playing after it should have ended.
-[Effect Variance](#haptic-effect-varies-slightly-on-each-play) - An effect varies slightly on each play.
-[Haptics Interrupting One Another](#later-haptic-effects-are-disrupting-prior-effects) - Learn about later effects disrupting effects with durations.
+[Ghost Effect](#Ghost-Effect) - an effect playing after it should have ended.  
+[Effect Variance](#haptic-effect-varies-slightly-on-each-play) - An effect varies slightly on each play.  
+[Haptics Interrupting One Another](#later-haptic-effects-are-disrupting-prior-effects) - Learn about later effects disrupting duration effects.
 
 ## Ghost Effect
 

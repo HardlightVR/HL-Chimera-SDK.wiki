@@ -2,8 +2,8 @@ This page is for taking apart several provided samples as well as talking about 
 
 **Table of Contents**
 
-[Mech Stomp](#experience-mech-stomp)  
-[Flexing Pectorals](#pattern-flexing-pectorals)
+* [Mech Stomp](#experience-mech-stomp)  
+* [Flexing Pectorals](#pattern-flexing-pectorals)
 
 ## Experience: MECH STOMP
 

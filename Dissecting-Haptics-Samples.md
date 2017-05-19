@@ -1,5 +1,10 @@
 This page is for taking apart several provided samples as well as talking about the thoughts behind their creation.
 
+**Table of Contents**
+
+[Mech Stomp](#experience-mech-stomp)
+[Flexing Pectorals](#pattern-flexing-pectorals)
+
 ## Experience: MECH STOMP
 
 Mech Stomp is made up of many Left-Right-Repeat individual stomps at decreasing intervals.

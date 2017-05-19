@@ -20,11 +20,11 @@ The minimum required version of Unity is Unity 5.3.4f1
 1. Import the NullSpace SDK into Unity (*Assets → Import Package → Custom Package*), or
 double click the `.unitypackage` provided in this repo
 2. Open the scene `NullSpace SDK/Demos/Haptics Explorer.unity` in the Unity Editor
-3. Hit play, and then click on the grey pads to verify that the suit is working. The pads should play a five second long hum. 
+3. Hit play. You should see a collection of elements on the right. Green elements will play on the entire suit. Clicking a green element will play that affect on all pads. You can also click and drag in draw mode across the pads on the suit.
 
 ***
 
 #### Further reading
-- Try out the [`Haptics Explorer`](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptics-Explorer) scene, which has a bunch of haptic effects
+- Try out other features of the [Haptics Explorer](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptics-Explorer) test bench, as well as it's many included haptic effects.
 - Creating your own [haptics](simple-example)!
-- Having setup problems? Check the [Setup Troubleshooting](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Setup-Troubleshooting) page
+- Having setup problems? Check the [Setup Troubleshooting](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Setup-Troubleshooting) page.

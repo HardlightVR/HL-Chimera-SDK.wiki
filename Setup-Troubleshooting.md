@@ -1,6 +1,6 @@
 This section covers  
 * Setting up the suit in its entirety
-* Common troubleshooting
+* [Common troubleshooting](#troubleshooting)
 
 ## NullSpace Service
 ### Step 1: Ensure the NullSpace Service is up to date and running

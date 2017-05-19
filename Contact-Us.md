@@ -6,6 +6,4 @@ For **software questions**:
 
 For **hardware questions**:
 - lucian@nullspacevr.com
-
-For **physical suit issues**, including material integrity and electronics:
 - jordan@nullspacevr.com

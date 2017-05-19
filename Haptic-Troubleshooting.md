@@ -1,5 +1,8 @@
 # Purpose
-This page exists to dig into the common checklist to go through when a haptic file or asset is not behaving as anticipated.
+This page digs into the common checklist for when haptics are not behaving as anticipated.
+
+
+[Ghost Effect](##We-encountered-a-ghost) to jump to use of file-defined haptics in C#.
 
 ## We encountered a ghost (an effect continued after it should have ended)
 

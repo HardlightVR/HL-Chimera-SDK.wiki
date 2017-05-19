@@ -4,7 +4,7 @@ This page digs into the common checklist for when haptics are not behaving as an
 
 [Ghost Effect](##We-encountered-a-ghost) to jump to use of file-defined haptics in C#.
 
-## We encountered a ghost (an effect continued after it should have ended)
+## Ghost Effect
 
 Did a location (perhaps a shoulder pad) on the suit play an unwanted effect?
 

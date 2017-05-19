@@ -2,7 +2,7 @@
 This page digs into the common checklist for when haptics are not behaving as anticipated.
 
 
-[Ghost Effect](##We-encountered-a-ghost) to jump to use of file-defined haptics in C#.
+[Ghost Effect](##Ghost-Effect) to jump to use of file-defined haptics in C#.
 
 ## Ghost Effect
 

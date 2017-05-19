@@ -16,7 +16,7 @@ Make sure you power the suit before connecting the USB data cable.
 
 ### Unity SDK
 The minimum required version of Unity varies.  
- If you want to use the Haptic Explorer, we recommend Unity 5.3.4f1 or later.  
+If you want to use the Haptic Explorer, we recommend **Unity 5.3.4f1 or later**.  
 We have tested the core functionality of our plugins as early as the introduction of Unity 5. Prior versions of Unity require a Unity 4 Pro license to run native plugins. Send devs@nullspacevr.com an email if you're concerned about Unity compatibility.
 
 #### Run the test scene

@@ -1,1 +1,1 @@
-If you have issues that aren't addressed here, please [contact us](contact-us)
+If you have issues that aren't addressed here, please [contact us](contact-us) or [leave feedback](https://docs.google.com/a/nullspacevr.com/forms/d/e/1FAIpQLSe3aVFxPJRbj9XVhiZpYxSq26RN9yWumBUu0rCacjCu-XkFwQ/viewform)

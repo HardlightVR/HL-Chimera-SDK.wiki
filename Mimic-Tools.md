@@ -15,6 +15,54 @@ Reduce the implementation cost of setting up upper body haptics.
  * Easily hide the body from cameras (so it is still Unity debuggable.
  * Give good raycast checking for evaluating aim-able targets
 
+# Documentation
+
+To Initialize the Body Mimic tools, call the following
+```
+//To initialize the Body Mimic tools. Just call this function.
+BodyMimic.Initialize();
+```
+
+It is recommended to pass in the main camera and the layer of the Haptics Body Mimic (31).
+This hides the Body Mimic object during the game view while leaving it visible in the editor for Debugging.
+```
+//This uses CameraExtension.HideLayer() to hide the PlayerBody from the game-view.
+BodyMimic.Initialize(Camera.main, 31);
+```
+
+## Getting the PlayerBody
+
+If you need to use the functionality of the PlayerBody, you can use it's Find() method.
+```
+PlayerBody body = PlayerBody.Find();
+if (body != null)
+{
+	//Some body functions like FindRandomLocation() and Hit()
+	body.Hit(body.transform.position + Random.onUnitSphere / 2, "pulse");
+}
+
+```
+
+## Available Functions
+
+*Documentation coming soon*
+
+ * Hit(AreaFlag where, HapticSequence seq)
+ * EmanatingHit()
+ * TraversingHit()
+ * Hit(Vector3 pos, string file)
+ * Hit(Vector3 pos, HapticSequence seq)
+ * HitImpulse(Vector3 pos)
+ * HitImpulse(Vector3 pos, Effect eff)
+ * HitExplosion() //Useful but does not tie into Desert of Danger's Explodables classes
+ * RepeatedEmanations() //Should Rename RepeatedEmanations
+ * DelayEmanation() //Should Rename DelayedImpulse
+ * FindNearest(Vector3 source)
+ * FindNearbyArea(Vector3 source)
+ * 
+ * 
+ * 
+
 # Future Features
 
  * VR Mimic headset and controllers

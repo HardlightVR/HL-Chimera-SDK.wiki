@@ -10,7 +10,7 @@ System.InvalidOperationException: Operation is not valid due to the state of the
   at Mono.Cecil.ModuleDefinition.ProcessDebugHeader () [0x00000] in <filename unknown>:0 
   at Mono.Cecil.ModuleDefinition.ReadSymbols (ISymbolReader reader) [0x00000] in <filename unknown>:0 
 
-Blah, blah, blah
+Blah, blah, blah, I'm your compiler and I don't like eating my broccoli.
 ```
 
 These errors are useless garbage that **can be completely ignored**. Anyways, you're probably a programmer, you should be used to seeing errors. It builds character.

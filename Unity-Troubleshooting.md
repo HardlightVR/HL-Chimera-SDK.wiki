@@ -1,7 +1,15 @@
 [Under Construction]
 Unity Dev Kit specific problems
 
+## System.InvalidOperationException
 
+Right after you import the unitypackage a pair of errors appear that read
+
+```
+System.InvalidOperationException: Operation is not valid due to the state of the object
+```
+
+These errors are useless garbage that can be ignored. They happen from the Mono parsing of the DebugHeaders that add the XML <summary> content to the plugin DLLs. We could choose not to include the XML Summary content, but we prefer our code to be readable. Anyways, you're probably a programmer, you should be used to seeing errors. It builds character
 
 ## Imported Haptic Assets are 'Missing Script Reference'
 

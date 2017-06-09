@@ -13,7 +13,7 @@ System.InvalidOperationException: Operation is not valid due to the state of the
 Blah, blah, blah
 ```
 
-These errors are useless garbage that can be ignored. Anyways, you're probably a programmer, you should be used to seeing errors. It builds character.
+These errors are useless garbage that **can be completely ignored**. Anyways, you're probably a programmer, you should be used to seeing errors. It builds character.
 
 ## Imported Haptic Assets are 'Missing Script Reference'
 

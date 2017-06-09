@@ -1,6 +1,12 @@
 This page digs into Unity & Unity editor specific problems or errors you might encounter. 
 If you encounter something not on this list, go ahead and [contact us](contact-us).
 
+**Table of Contents**
+
+* [Imported UnityPackage causes Exceptions](#systeminvalidoperationexception)  
+* [Imported asset behaves like missing script reference](#imported-haptic-assets-are-missing-script-reference)
+* [Hardlight Window Refreshes on Play/Pause](#the-hardlight-editor-window-refreshes-every-time-i-pauseplaystop-a-scene)
+
 ## System.InvalidOperationException
 
 Right after you import the unitypackage a pair of errors appear that read

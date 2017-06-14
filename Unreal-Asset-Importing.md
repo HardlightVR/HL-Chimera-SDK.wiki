@@ -47,6 +47,8 @@ All asset types use an array of elements combined with Time-Offsets (like [Eleme
 
 **Step 5**: Populate with Array elements to your fancy.
 
+* Patterns and Experiences will reference other existing assets in your project (and play their array of elements when their own time-offset is reached.)
+
 **Step 6**: Test your Haptic (Create a Handle and tell the Handle to Play)
 
 **Step 7**: Iterate and Improve - Haptics are a relatively unexplored field, so try a couple different ways of creating the same thing. 

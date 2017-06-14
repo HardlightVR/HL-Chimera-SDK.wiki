@@ -42,6 +42,12 @@ If you are compiling from source, you might need to add the Plugin to your sourc
 
 If this is the case please [contact us](contact-us) or [leave feedback](https://docs.google.com/a/nullspacevr.com/forms/d/e/1FAIpQLSe3aVFxPJRbj9XVhiZpYxSq26RN9yWumBUu0rCacjCu-XkFwQ/viewform)
 
+# Haptics Don't Work
+
+## Basic Troubleshooting
+
+The first step to things not working is to follow the [basic troubleshooting](Suit-Troubleshooting) (such as cables coming unplugged or getting damaged). If the tray icon's Test Routine successfully plays on the suit, skip this step.
+
 ## Service Reverts to Inactive Mode
 
 Is the NullSpace Service (the little white/green tray icon) switching from the active (Green) mode to the inactive (White) mode when you attempt to run commands?

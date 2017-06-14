@@ -38,16 +38,18 @@ You can create assets in Engine.
 **Step 3**: Name the new Asset  
 
 **Step 4**: Double click the new asset and edit it.  
-Regardless of which asset type you are creating, each will feature an array of Time-offset elements.  
-Sequences use an array of [Effects](haptic-effects) paired with duration and strength.  
-Patterns use an array of Sequences paired with [Location](Area-Flags) information.  
-Experiences use an array of Patterns.  
+
+All asset types use an array of elements combined with Time-Offsets (like [Element 2] should play 1.3 seconds after this Haptic starts).  
+
+ * Sequences use an array of [Effects](haptic-effects) paired with duration and strength.  
+ * Patterns use an array of Sequences paired with [Location](Area-Flags) information.  
+ * Experiences use an array of Patterns.  
 
 **Step 5**: Populate with Array elements to your fancy.
 
 **Step 6**: Test your Haptic (Create a Handle and tell the Handle to Play)
 
-**Step 7**: Revise it! 
+**Step 7**: Iterate and Improve - Haptics are a relatively unexplored field, so try a couple different ways of creating the same thing. 
 
 Engine-authored assets do not yet support exporting (to Unity) or a fancy editing interface (coming - eventually)
 

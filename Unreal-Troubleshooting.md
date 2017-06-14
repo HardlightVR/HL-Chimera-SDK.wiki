@@ -9,8 +9,6 @@ This will go over the 'fall through' cases if you missed a step in the [**Unreal
 # Table of Contents
 
 * [HapticSuit plugin fails to load](#systeminvalidoperationexception)  
-* [Imported asset behaves like missing script reference](#imported-haptic-assets-are-missing-script-reference)
-* [Hardlight Window Refreshes on Play/Pause](#the-hardlight-editor-window-refreshes-every-time-i-pauseplaystop-a-scene)
 
 # HapticSuit Plugin Fails to Load
 

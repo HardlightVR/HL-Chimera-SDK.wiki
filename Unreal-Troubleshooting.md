@@ -1,5 +1,3 @@
-
-[Under Construction]
 # Summary
 
 This document aims to hit all of the common troubleshooting problems in getting a UE4 work environment up and running. We won't dig into the specifics of getting UE4 itself working because that would require a team of writers and result in a rather thick novel.

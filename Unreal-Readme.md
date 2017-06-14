@@ -9,8 +9,10 @@ Within the Hardlight Plugin folder, you'll find two folders.
 'Binaries' - contains essential DLLs necessary for running in editor and packaged game 
 'HapticSuit' - the UE4.15 plugin containing haptic assets and blueprints
 
-0. Close your game.
-1. Copy the HapticSuit folder into your project's Plugins directory. If Plugins doesn't exist, create it.
+## Step 0: Close your game
+## Step 1: Copy the HapticSuit folder into your project's Plugins directory. 
+
+If the Plugins folder doesn't exist, create it and then copy HapticSuit into it.
 
 Your project should look a bit like this:
 

@@ -16,7 +16,6 @@ You can easily convert a Blueprint Project to a C++ project.
 
 2. Does your Project have a Binaries folder?
 
-```
 Your project might look a bit like this:
 
 ```

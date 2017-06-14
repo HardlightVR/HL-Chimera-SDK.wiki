@@ -29,5 +29,5 @@ double click the `.unitypackage` provided in this repo
 
 #### Further reading
 - Try out other features of the [Haptics Explorer](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptics-Explorer) test bench, as well as it's many included haptic effects.
-- Creating your own [haptics](simple-example)!
+- Creating your own [haptics](simple-Unity-example)!
 - Having setup problems? Check the [Setup Troubleshooting](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Setup-Troubleshooting) page.

@@ -8,7 +8,7 @@ This will go over the 'fall through' cases if you missed a step in the [**Unreal
 
 # Table of Contents
 
-* [HapticSuit plugin fails to load](#systeminvalidoperationexception)  
+* [HapticSuit plugin fails to load](#hapticsuit-plugin-fails-to-load)  
 
 # HapticSuit Plugin Fails to Load
 
@@ -38,13 +38,14 @@ If this is the case, you missed Step 2 in the included [**Unreal Readme**](https
 
 3. Does your Engine have a Binaries folder?
 
+If you are compiling from source, you might need to add the Plugin to your source version of Unreal.
 
-Unreal Dev Kit specific problems
+If this is the case please [contact us](contact-us) or [leave feedback](https://docs.google.com/a/nullspacevr.com/forms/d/e/1FAIpQLSe3aVFxPJRbj9XVhiZpYxSq26RN9yWumBUu0rCacjCu-XkFwQ/viewform)
 
-Quick notes:
-Merge the Binaries like suggested in the readme
-If you don't - it'll either crash the service (if you are updating)
-OR
-It'll fail/crash the thing?
+## Service Reverts to Inactive Mode
 
-Test this.
+Is the NullSpace Service (the little white/green tray icon) switching from the active (Green) mode to the inactive (White) mode when you attempt to run commands?
+
+This is likely the result of incorrect DLLs or non-updated DLLs. Try downloading the newest version of the service and following step 3 of the [**Unreal Readme**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Unreal-Readme).
+
+If the problem persists, [contact us](contact-us).

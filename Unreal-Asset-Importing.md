@@ -4,13 +4,21 @@ In the recent V0.2.0 (Oh-2-Oh) of the service, there is a new asset importing st
 
 ### 1. Create HDFs of used files
 
-To create HDFs, you must use the HapticAssetTools.exe. This is tedious so we have created a PowerShell script that scrubs a parent directory and creates HDFs for all found files. **The PowerShell script will be available soon.**
+To create HDFs, use the testbench application [**Haptics Explorer**](https://drive.google.com/open?id=0BzDLhj68fxxvM1VNcmhRejhkN1k). This application serves as a place for creating and testing new haptic effects. 
 
-Unreal does [not yet support](https://answers.unrealengine.com/questions/486823/reimport-assets-from-command-line.html) doing nicer command line actions.
+To create HDFs for an entire Package, look at the top left quadrant and press the cardboard box button. It should prompt you to open the new directory. If it doesn't, they are located in
+
+<Haptics Explorer Location>HapticsExplorer_v_#_#_Data/StreamingAssets/Haptics/<SelectedPackage - Converted>
+
+You can drag these right into Unreal to import them.
+
+External conversion is currently required because Unreal does [not yet support](https://answers.unrealengine.com/questions/486823/reimport-assets-from-command-line.html) doing JSON-to-HDF command line operations.
+
+An additional option outside of Haptics Explorer is the [HapticAssetTools.exe](Command-Line-Utility---HapticAssetTools.exe)
 
 ### 2. Import the HDFs to Unreal
 
-After you have created the individual HDF files, they can be directly imported into Unreal Engine. You can achieve this by either dragging it directly into Unreal's Content Browser or by using the Import button on the browser.
+After you have created a directory of HDFs, or individual HDF files, they can be directly imported into Unreal Engine. You can achieve this by either dragging it directly into Unreal's Content Browser or by using the Import button on the browser.
 
 **And now you're done!**
 

@@ -22,7 +22,7 @@ We have tested the core functionality of our plugins as early as the introductio
 #### Run the test scene
 1. Import the NullSpace SDK into Unity (*Assets → Import Package → Custom Package*), or
 double click the `.unitypackage` provided in this repo
-2. Open the scene `NullSpace SDK/Demos/Haptics Explorer.unity` in the Unity Editor
+2. Open the scene `NullSpace SDK/Demos/Haptics Explorer/Haptics Explorer.unity` in the Unity Editor
 3. Hit play. You should see a collection of elements on the right. Green elements will play on the entire suit. Clicking a green element will play that affect on all pads. You can also click and drag in draw mode across the pads on the suit.
 
 ***

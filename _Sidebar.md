@@ -4,7 +4,7 @@
 
 **SDK User Guide**
 * [Terminology](terminology)
-* [A simple example](simple-example)
+* [Simple Unity Example](Simple-Unity-Example)
 * [File-defined haptics](file-defined-haptics)
 * [Using Area Flags](Area-Flags)
 * [Effects List](haptic-effects)

@@ -11,7 +11,7 @@
 This is a first catch-all solution to non-hardware problems. It will not fix all problems, but it is critical to determine if it is a hardware or software problem.  
 **Procedure:** 
 1. Unplug both cables.
-2. Plug in the **power** cable (power **must** be plugged in first).
+2. Plug in the **power** cable (power __must__ be plugged in first).
 3. Plug in the **data** cable.
 
 2-5 seconds after receiving power, the suit should play a start-up routine demonstrating all of the suits are adequately powered.

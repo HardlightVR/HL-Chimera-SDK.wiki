@@ -25,12 +25,13 @@ One step up from sequences, patterns are the bread and butter of a haptic artist
 Think a gunshot, a punch, a teleportation effect, or a shockwave. 
 
 ```json
-      {
-	"pattern" : [
-		{"time" : 0.0, "sequence" : "ns.demos.click_click_click", "area": "Lower_Ab_Left"},
-		{"time" : 3.8, "sequence" : "ns.demos.click_click_click", "area": "Mid_Ab_Left"},
-		{"time" : 7.6, "sequence" : "ns.demos.click_click_click", "area": "Upper_Ab_Left"}
-	]
+{
+  "pattern" : 
+    [
+    {"time" : 0.0, "sequence" : "ns.demos.click_click_click", "area": "Lower_Ab_Left"},
+    {"time" : 3.8, "sequence" : "ns.demos.click_click_click", "area": "Mid_Ab_Left"},
+    {"time" : 7.6, "sequence" : "ns.demos.click_click_click", "area": "Upper_Ab_Left"}
+    ]
 }
 
 ```

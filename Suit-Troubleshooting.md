@@ -9,7 +9,10 @@
 
 ### Reset the suit  
 This is a first catch-all solution to non-hardware problems. It will not fix all problems, but it is critical to determine if it is a hardware or software problem.  
-**Procedure:** Unplug both cables and then plug in the power cable, **followed by** the data cable. 
+**Procedure:** 
+1. Unplug both cables.
+2. Plug in the **power** cable (power **must** be plugged in first).
+3. Plug in the **data** cable.
 
 2-5 seconds after receiving power, the suit should play a start-up routine demonstrating all of the suits are adequately powered.
 

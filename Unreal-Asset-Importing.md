@@ -6,9 +6,11 @@ In the recent V0.2.0 (Oh-2-Oh) of the service, there is a new asset importing st
 
 To create HDFs, use the testbench application [**Haptics Explorer**](https://drive.google.com/open?id=0BzDLhj68fxxvM1VNcmhRejhkN1k). This application serves as a place for creating and testing new haptic effects. 
 
-To create HDFs for an entire Package, look at the top left quadrant and press the cardboard box button. It should prompt you to open the new directory. If it doesn't, they are located in
+To create HDFs for an entire Package, look at the top left quadrant and press the cardboard box button. It should prompt you to open the new directory (the error reporting is a bit subpar right now). 
 
-<Haptics Explorer Location>HapticsExplorer_v_#_#_Data/StreamingAssets/Haptics/<SelectedPackage - Converted>
+If it doesn't provide the easy-open button, the new HDFs are located in:
+
+**<Haptics Explorer Location>HapticsExplorer_v_#_#_Data/StreamingAssets/Haptics/<SelectedPackage - Converted>**
 
 You can drag these right into Unreal to import them.
 
@@ -23,6 +25,31 @@ After you have created a directory of HDFs, or individual HDF files, they can be
 **And now you're done!**
 
 You can reimport assets if you change the source material. We're aiming to provide tools to make this easier.
+
+
+### Alternative: Author UE4 Haptics in Engine
+
+You can create assets in Engine.
+
+**Step 1**: Click Add New in the Content Browser.  
+
+**Step 2**: Miscellaneous->Haptic ([Sequence, Pattern or Experience](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Terminology))  
+
+**Step 3**: Name the new Asset  
+
+**Step 4**: Double click the new asset and edit it.  
+Regardless of which asset type you are creating, each will feature an array of Time-offset elements.  
+Sequences use an array of [Effects](haptic-effects) paired with duration and strength.  
+Patterns use an array of Sequences paired with [Location](Area-Flags) information.  
+Experiences use an array of Patterns.  
+
+**Step 5**: Populate with Array elements to your fancy.
+
+**Step 6**: Test your Haptic (Create a Handle and tell the Handle to Play)
+
+**Step 7**: Revise it! 
+
+Engine-authored assets do not yet support exporting (to Unity) or a fancy editing interface (coming - eventually)
 
 ------
 

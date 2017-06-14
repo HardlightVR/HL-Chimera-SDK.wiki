@@ -8,7 +8,7 @@ In the recent V0.2.0 (Oh-2-Oh) of the service, there is a new asset importing st
 * [Importing Assets](#importing-assets)  
 * [Creating HDFs](#1-create-hdfs-of-used-files)  
 * [Import the HDFs into Unreal](#2-import-the-hdfs-into-unreal)  
-* [Alternative to Importing: Authoring Haptics in UE4](#alternative-author-ue4-haptics-in-engine)  
+* [Alternative to Importing: Authoring Haptics in UE4](#alternative-authoring-ue4-haptics-in-engine)  
 
 ## Importing Assets
 

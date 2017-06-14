@@ -12,8 +12,26 @@ This could be a myriad of reasons (because Unreal provides quality errors)
 
 Our plugin won't work unless it is a C++ project.  
 You can easily convert a Blueprint Project to a C++ project.
-
 [Here are some instructions on that](https://wiki.unrealengine.com/How_to_Convert_a_BP/Content_Project_to_a_C%2B%2B_Project_in_8_Steps)
+
+2. Does your Project have a Binaries folder?
+
+```
+Your project might look a bit like this:
+
+```
+YourProject /
+	Build
+	Config
+	Content
+	..etc.
+	Plugins
+		HapticSuit <-- the Hardlight Plugin
+```
+
+If this is the case, you missed Step 2 in the included [README.txt](Unreal-Readme).
+
+3. Does your Engine have a Binaries folder?
 
 [Under Construction]
 

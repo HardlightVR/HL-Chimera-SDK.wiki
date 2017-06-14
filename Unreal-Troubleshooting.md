@@ -7,6 +7,9 @@ This will go over the 'fall through' cases if you missed a step in the [**Unreal
 # Table of Contents
 
 * [HapticSuit plugin fails to load](#hapticsuit-plugin-fails-to-load)  
+* [Haptics don't work!](#haptics-dont-work)  
+* [Start with Basic Troubleshooting](#basic-troubleshooting)  
+
 * [Service deactivates and doesn't play haptics](#service-reverts-to-inactive-mode)  
 
 

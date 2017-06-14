@@ -29,7 +29,7 @@ YourProject /
 		HapticSuit <-- the Hardlight Plugin
 ```
 
-If this is the case, you missed Step 2 in the included [README.txt](Unreal-Readme).
+If this is the case, you missed Step 2 in the included [README](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Unreal-Readme).
 
 3. Does your Engine have a Binaries folder?
 

@@ -63,7 +63,7 @@ All asset types use an array of elements combined with Time-Offsets (like [Eleme
 
 **Step 7**: Iterate and Improve - Haptics are a relatively unexplored field, so try a couple different ways of creating the same thing. 
 
-Engine-authored assets do not yet support exporting (to Unity) or a fancy editing interface (coming - eventually)
+Engine-authored assets do not yet support exporting (to non-UE4 version of assets) or a fancy editing interface (coming - eventually)
 
 ------
 

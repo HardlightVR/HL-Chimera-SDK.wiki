@@ -14,11 +14,11 @@ This will go over the 'fall through' cases if you missed a step in the [**Unreal
 
 This could be a myriad of reasons (because Unreal provides quality errors)
 
-1. Are you using a Blueprint only project?
+1. Are you using a Blueprint Project?
 
 Our plugin won't work unless it is a C++ project.  
 You can easily convert a Blueprint Project to a C++ project.  
-[Here are some instructions on that](https://wiki.unrealengine.com/How_to_Convert_a_BP/Content_Project_to_a_C%2B%2B_Project_in_8_Steps)
+[Here are some instructions on that](https://wiki.unrealengine.com/How_to_Convert_a_BP/Content_Project_to_a_C%2B%2B_Project_in_8_Steps).
 
 2. Does your Project have a Binaries folder?
 

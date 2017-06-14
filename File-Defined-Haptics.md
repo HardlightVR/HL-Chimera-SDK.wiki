@@ -15,7 +15,9 @@ A sequence is a list of *one or more [effects](haptic-effects)* that play on a s
 A sequence may map directly onto a single effect as is the case in `NS Core`, but this is not necessary.
 
 ```json
-    {"sequence": [	{"time" : 0.0, "effect" : "bump", "strength" : 1.0, "duration" : 0.0}	]}
+{ "sequence": 
+[ {"time" : 0.0, "effect" : "bump", "strength" : 1.0, "duration" : 0.0}	]
+}
 ```
 
 This sequence contains one effect, at time offset `0.0`, playing at full strength. Any effect with a duration of `0.0` will play for its natural duration, which is about 1/10 of a second. 

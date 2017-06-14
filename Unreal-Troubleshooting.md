@@ -1,4 +1,12 @@
-**Table of Contents**
+
+[Under Construction]
+# Summary
+
+This document aims to hit all of the common troubleshooting problems in getting a UE4 work environment up and running. We won't dig into the specifics of getting UE4 itself working because that would require a team of writers and result in a rather thick novel.
+
+This will go over the 'fall through' cases if you missed a step in the [**Unreal Readme**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Unreal-Readme).
+
+# Table of Contents
 
 * [HapticSuit plugin fails to load](#systeminvalidoperationexception)  
 * [Imported asset behaves like missing script reference](#imported-haptic-assets-are-missing-script-reference)
@@ -28,11 +36,10 @@ YourProject /
 		HapticSuit <-- the Hardlight Plugin
 ```
 
-If this is the case, you missed Step 2 in the included [**README**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Unreal-Readme).
+If this is the case, you missed Step 2 in the included [**Unreal Readme**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Unreal-Readme). Go follow it!
 
 3. Does your Engine have a Binaries folder?
 
-[Under Construction]
 
 Unreal Dev Kit specific problems
 

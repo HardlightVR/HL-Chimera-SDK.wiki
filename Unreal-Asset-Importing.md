@@ -1,4 +1,14 @@
+# Brief Note
+
 In the recent V0.2.0 (Oh-2-Oh) of the service, there is a new asset importing step. This step involves converting a json asset into standalone HDF (Haptic Definition File). A HDF file can be played without any additional hierarchy structure.
+
+
+# Table of Contents
+
+* [Importing Assets](#importing-assets)  
+* [Creating HDFs](#1-create-hdfs-of-used-files)  
+* [Import the HDFs into Unreal](#2-import-the-hdfs-into-unreal)  
+* [Alternative to Importing: Authoring Haptics in UE4](#alternative-author-ue4-haptics-in-engine)  
 
 ## Importing Assets
 
@@ -18,7 +28,7 @@ External conversion is currently required because Unreal does [not yet support](
 
 An additional option outside of Haptics Explorer is the [HapticAssetTools.exe](Command-Line-Utility---HapticAssetTools.exe)
 
-### 2. Import the HDFs to Unreal
+### 2. Import the HDFs into Unreal
 
 After you have created a directory of HDFs, or individual HDF files, they can be directly imported into Unreal Engine. You can achieve this by either dragging it directly into Unreal's Content Browser or by using the Import button on the browser.
 
@@ -27,7 +37,7 @@ After you have created a directory of HDFs, or individual HDF files, they can be
 You can reimport assets if you change the source material. We're aiming to provide tools to make this easier.
 
 
-### Alternative: Author UE4 Haptics in Engine
+### Alternative: Authoring UE4 Haptics in Engine
 
 You can create assets in Engine.
 

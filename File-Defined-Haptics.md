@@ -1,4 +1,4 @@
-Note: **all JSON haptics must be within the StreamingAssets folder**.
+Note: **all JSON haptics must be within the StreamingAssets folder**.  
 [Unity HDF assets](Unity-Asset-Importing) can be anywhere within your project.
 
 [Click here](#use-in-unity) to jump to use of file-defined haptics in C#.

@@ -66,7 +66,7 @@ After you save your file with the correct extensions (`.pattern`, `.pat`, `.expe
 
 Sequences, Patterns, and Experiences can be created by calling their constructors with a namespaced name as the argument. 
 
-````
+````C#
 void Start()
 {
 	//Define the pattern object
@@ -80,7 +80,7 @@ void Start()
 }
 ````
 
-````
+````C#
 HapticHandle heartbeatHandle;
 bool KeepBeating = true;
 float heartbeatFreq = 1.0f;

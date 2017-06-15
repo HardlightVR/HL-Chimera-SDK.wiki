@@ -17,10 +17,13 @@ Reduce the implementation cost of setting up precise upper body haptics.
 
 # Documentation
 
-To Initialize the Body Mimic tools, call the following
-```
-//To initialize the Body Mimic tools. Just call this function.
-BodyMimic.Initialize();
+To Initialize the VRMimic tools, call the following
+```c#
+void Awake()
+{
+  VRMimic.Initialize();
+  //Easy huh?
+}
 ```
 
 It is recommended to pass in the main camera and the layer of the Haptics Body Mimic (31).

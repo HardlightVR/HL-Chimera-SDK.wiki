@@ -1,19 +1,19 @@
 The Mimic Tools are a collection of scripts related to easing the implementation time of upper body haptics for VR applications.
 
-This tool should be available soon (5/24/2017). It will be in the release after the Service 0.2.0 version.
+This tool is currently available in the Service 0.2.2 release.
 
 # Mission Statement:
 
-Reduce the implementation cost of setting up upper body haptics.
+Reduce the implementation cost of setting up precise upper body haptics.
 
 # Features
 
- * Easily create dummy objects that copy the movement and orientation of the headset and controllers.
- * Easily create a body object that faces according to the headset's heading
- * Easily implement haptics onto the body based on the heading
+ * Easily create dummy objects that copy the movement and orientation of the headset.
+ * Easily create a body object that faces according to the HMD's heading.
+ * Easily implement haptics onto the body based on the heading.
  * Have easily requested targets to aim shots at.
- * Easily hide the body from cameras (so it is still Unity debuggable.
- * Give good raycast checking for evaluating aim-able targets
+ * Easily hide the body from cameras (for Unity debugging)
+ * Provide raycast checking for evaluating aim-able targets.
 
 # Documentation
 

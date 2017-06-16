@@ -18,7 +18,7 @@ Reduce the implementation cost of setting up precise upper body haptics.
 # Documentation
 
 To Initialize the VRMimic tools, call the following
-```c#
+```C#
 void Awake()
 {
     VRMimic.Initialize();
@@ -28,7 +28,7 @@ void Awake()
 
 It is recommended to pass in the main camera and the layer of the Haptics Body Mimic (31).
 This hides the Body Mimic object during the game view while leaving it visible in the editor for Debugging.
-```
+```C#
 //This uses CameraExtension.HideLayer() to hide the PlayerBody from the game-view.
 VRMimic.Initialize(Camera.main, 31);
 //There is a minor 
@@ -37,7 +37,7 @@ VRMimic.Initialize(Camera.main, 31);
 ## Getting the HardlightSuit
 
 To use the HardlightSuit, you want a reference which you can get with the Find() method.
-```
+```C#
 HardlightSuit suit = HardlightSuit.Find();
 if (suit != null)
 {

@@ -2,7 +2,7 @@ The Mimic Tools are a collection of scripts related to easing the implementation
 
 This tool is currently available in the Service 0.2.2 release.
 
-# Mission Statement:
+# Mission Statement
 
 Reduce the implementation cost of setting up precise upper body haptics.
 

@@ -48,38 +48,49 @@ if (suit != null)
 
 ## Available Functions
 
-*Documentation coming soon*
-
-**HitNearest**(Vector3 point, HapticSequence/string, float maxDistance)  
+**HitNearest** (Vector3 point, HapticSequence/string, float maxDistance)  
 Plays the sequence on the nearest HapticLocation within the maxDistance. Can take a filename in Resources/Haptics/[filename] or a HapticSequence.
 
-**HitNearby**(Vector3 point, HapticSequence/string, float impactRadius)  
+**HitNearby**( Vector3 point, HapticSequence/string, float impactRadius)  
 Plays the sequence on all HapticLocations within the impact radius of the point. Can take a filename in Resources/Haptics/[filename] or a HapticSequence.
 
-**EmanatingHit**(AreaFlag origin, HapticSequence sequence, float impulseDuration = .75f, int depth = 2)  
+**EmanatingHit** (AreaFlag origin, HapticSequence sequence, float impulseDuration = .75f, int depth = 2)  
 Begins an emanating impulse at origin with the given haptic sequence, total impulse duration and depth of emanation.
 
-**TraversingHit**(AreaFlag startLocation, AreaFlag endLocation, HapticSequence sequence, float impulseDuration = .75f) 
+**TraversingHit** (AreaFlag startLocation, AreaFlag endLocation, HapticSequence sequence, float impulseDuration = .75f) 
  
 Traverses the sequence from the start location to the end location over a total impulse duration.
 
-HitImpulse(Vector3 point, HapticSequence seq, float impulseDuration = .2f, int depth = 2, int repeats = 0, float delayBetweenRepeats = .15f, float maxDistance = 5.0f)  
+**HitImpulse** (Vector3 point, HapticSequence sequence, float impulseDuration, int depth, int repeats, float delayBetweenRepeats, float maxDistance)  
 
+Begins an emanation at the nearest flag from the provided point.
+This function is special and is built to allow for repeating impulses. Use the repeats/delayBetweenRepeats parameters to control this.
 
+**HitImpulse** (Vector3 point, Effect eff = Effect.Pulse, float effectDuration, float impulseDuration, float strength, int depth, float maxDistance)
 
- * Hit(Vector3 pos, HapticSequence seq)
- * HitImpulse(Vector3 pos)
- * HitImpulse(Vector3 pos, Effect eff)
- * HitExplosion() //Useful but does not tie into Desert of Danger's Explodables classes
- * RepeatedEmanations() //Should Rename RepeatedEmanations
- * DelayEmanation() //Should Rename DelayedImpulse
- * FindNearest(Vector3 source)
- * FindNearbyArea(Vector3 source)
- * 
- * 
- * 
+Begins an emanation (big surprise) that takes an Effect instead of a file. This function isn't really needed, but it aims to point out **you can create your own impulses & HapticSequence** without of these helper functions.
 
-# Future Features
+**FindNearestFlag** (Vector3 point, float maxDistance)  
+
+Finds the nearest HapticLocation.Where on the HardlightSuit to the provided point
+
+**FindAllFlagsWithinRange** (Vector3 point, float maxDistance, bool DisplayInEditor)
+
+This function finds all HapticLocations within maxDistance of the provided world space point.
+
+**FindNearbyLocation** (Vector3 point, float maxDistance)
+
+Finds a Haptic Location near the source point.
+
+**FindNearbyLocation** (Vector3 point, bool requireLineOfSight, LayerMask hitLayers, float maxDistance)
+
+Finds a Haptic Location near the source point. Requires line of sight and lets you specify which layers qualify as line of sight blockers.
+
+**FindRandomLocation** (AreaFlag OnlyAreasWithinSet, bool DisplayInEditor)
+
+Returns a HapticLocation that is listed as one of the set. The bool is largely irrelevant but assists in debugging.
+
+# Future Features (under consideration)
 
  * VR Mimic headset and controllers
  * Offset the VR Mimic position and orientation, allowing for easier testing
@@ -87,5 +98,3 @@ HitImpulse(Vector3 point, HapticSequence seq, float impulseDuration = .2f, int d
  * Have the body mimic receive tracking data and blend the HMD heading for smooth tracking
  * Body mimic uses arm tracking data along with controller for arm, elbow and upper arm tracking
  * Bundle in the recording tool support to make gameplay & haptic testing easier.
- * Explosion support
- * Better recoil/explosion support in the PlayerBody's default 'GotHit()' style functions

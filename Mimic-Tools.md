@@ -21,8 +21,8 @@ To Initialize the VRMimic tools, call the following
 ```c#
 void Awake()
 {
-  VRMimic.Initialize();
-  //Easy huh?
+    VRMimic.Initialize();
+    //Easy huh?
 }
 ```
 
@@ -30,7 +30,8 @@ It is recommended to pass in the main camera and the layer of the Haptics Body M
 This hides the Body Mimic object during the game view while leaving it visible in the editor for Debugging.
 ```
 //This uses CameraExtension.HideLayer() to hide the PlayerBody from the game-view.
-BodyMimic.Initialize(Camera.main, 31);
+VRMimic.Initialize(Camera.main, 31);
+//There is a minor 
 ```
 
 ## Getting the PlayerBody

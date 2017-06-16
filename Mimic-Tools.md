@@ -50,10 +50,23 @@ if (suit != null)
 
 *Documentation coming soon*
 
- * Hit(AreaFlag where, HapticSequence seq)
- * EmanatingHit()
- * TraversingHit()
- * Hit(Vector3 pos, string file)
+**HitNearest**(Vector3 point, HapticSequence/string, float maxDistance)  
+Plays the sequence on the nearest HapticLocation within the maxDistance. Can take a filename in Resources/Haptics/[filename] or a HapticSequence.
+
+**HitNearby**(Vector3 point, HapticSequence/string, float impactRadius)  
+Plays the sequence on all HapticLocations within the impact radius of the point. Can take a filename in Resources/Haptics/[filename] or a HapticSequence.
+
+**EmanatingHit**(AreaFlag origin, HapticSequence sequence, float impulseDuration = .75f, int depth = 2)  
+Begins an emanating impulse at origin with the given haptic sequence, total impulse duration and depth of emanation.
+
+**TraversingHit**(AreaFlag startLocation, AreaFlag endLocation, HapticSequence sequence, float impulseDuration = .75f) 
+ 
+Traverses the sequence from the start location to the end location over a total impulse duration.
+
+HitImpulse(Vector3 point, HapticSequence seq, float impulseDuration = .2f, int depth = 2, int repeats = 0, float delayBetweenRepeats = .15f, float maxDistance = 5.0f)  
+
+
+
  * Hit(Vector3 pos, HapticSequence seq)
  * HitImpulse(Vector3 pos)
  * HitImpulse(Vector3 pos, Effect eff)

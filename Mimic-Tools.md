@@ -34,17 +34,16 @@ VRMimic.Initialize(Camera.main, 31);
 //There is a minor 
 ```
 
-## Getting the PlayerBody
+## Getting the HardlightSuit
 
-If you need to use the functionality of the PlayerBody, you can use it's Find() method.
+To use the HardlightSuit, you want a reference which you can get with the Find() method.
 ```
-PlayerBody body = PlayerBody.Find();
-if (body != null)
+HardlightSuit suit = HardlightSuit.Find();
+if (suit != null)
 {
 	//Some body functions like FindRandomLocation() and Hit()
-	body.Hit(body.transform.position + Random.onUnitSphere / 2, "pulse");
+	suit.Hit(body.transform.position + Random.onUnitSphere / 2, "pulse");
 }
-
 ```
 
 ## Available Functions

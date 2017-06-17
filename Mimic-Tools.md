@@ -90,6 +90,12 @@ Finds a Haptic Location near the source point. Requires line of sight and lets y
 
 Returns a HapticLocation that is listed as one of the set. The bool is largely irrelevant but assists in debugging.
 
+# Meteor Massage - Example Projectile
+
+Within the distribution is a demo called Meteor Massage.
+
+It features a script called Example Projectile. A simple collider marked as OnTrigger that allows for a diversity of easily called haptics on contact with a HardlightSuit trigger volume.
+
 # Future Features (under consideration)
 
  * VR Mimic headset and controllers

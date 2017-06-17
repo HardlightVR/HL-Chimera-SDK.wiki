@@ -96,7 +96,7 @@ Within the distribution is a demo called Meteor Massage.
 
 It features a script called Example Projectile. A simple collider marked as OnTrigger that allows for a diversity of easily called haptics on contact with a HardlightSuit trigger volume.
 
-# Future Features (under consideration)
+### Future Features (under consideration)
 
  * VR Mimic headset and controllers
  * Offset the VR Mimic position and orientation, allowing for easier testing

@@ -3,7 +3,7 @@
 
 This section will dig into getting Unreal haptics working. It's pretty easy overall. However, I'll take the kid gloves off at points and lay down more complex subjects (but Unreal is all about the sudden increase in complexity). I'll label those sections for if you don't need to dig deep down into potential haptic approaches.
 
-#Seeing Plugin Content  
+# Seeing Plugin Content  
 A first step is to enable display of Plugin content.
 
 Select View Options and 'Show Plugin Content'

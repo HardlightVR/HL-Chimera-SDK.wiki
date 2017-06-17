@@ -50,3 +50,5 @@ You can clear out ALL haptics by using the general [Clear All Haptics]. Do note,
 # Using HDFs
 
 An important part of Unreal is that it uses a more standalone asset compared to the older JSON approaches. It constructs references to other existing assets. You'll need to [import HDF assets](Unreal-Asset-Importing).
+
+You can hold references to them.

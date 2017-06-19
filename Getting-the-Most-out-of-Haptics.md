@@ -33,7 +33,7 @@ Audio in VR is key. When you line up the audio with what a player experiences, i
 
 The other component of capitalizing on natural linking is to tie-in modulation of haptics with the interactivity. The easy metaphor is how when a player moves their head, their perspective changes. About ten years ago [Head tracking advances](https://www.youtube.com/watch?v=Jd3-eiid-Uw) were one of the first critical steps necessary. This is because at core, it is about the interactivity that makes the virtual reality feel immersive. Achieving the same with haptics is necessary to assist the brain in linking the simulated touch with the other senses.
 
-*Examples of Interaction Linking*
+**Examples of Interaction Linking**
 
 If the user engages in an activity, they feel haptics. If they engage with a lighter form of that activity, they feel a lesser form of this. Imagine pressing an imaginary object against your skin. The simulated touch you'd feel should match the pressure you apply.
 

@@ -1,4 +1,10 @@
-*Getting the biggest UmF!*
+This page digs into tips and tricks for higher level theory of how to develop quality haptics that don't get in the way of your user experience. These are lessons from our internal development as well as from our partners. We aim to improve the hardness of the science behind this advice.
+
+**Table of Contents**
+
+* [](#s)  
+* [](#e)
+* [](#the-hne)
 
 # Positional
 Positional haptics are a key aspect of enhancing the immersion of VR. Positional haptics are haptics that updated based on the orientation, rotation or position of the player's body.

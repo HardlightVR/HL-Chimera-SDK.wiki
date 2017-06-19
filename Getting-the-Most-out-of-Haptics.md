@@ -1,18 +1,69 @@
 *Getting the biggest UmF!*
+
 # Positional
+Positional haptics are 
+
 # Dont miss effects -> Absence is big
-# Do things behind/back
-# Visual/Audio/Spatial Audio
+
+One of the core emerging tenants of VR is fulfilling or subverting player expectations. If a player reaches for an object and expects an interaction to happen. The player's immersion is not interrupted when the expected interaction occurs, or if a different type of interaction occurs (this is usually for comedy or surprise reasons). However, the player's immersion will be disrupted by the absence of any interaction. It starkly reminds the player of the simulated nature of the game's reality.
+
+**This is the same with haptics** - if the player gets shot, they will expect a haptic interaction.
+
+To get the most out of haptics in your experience, don't miss effects that people will expect.
+
+# Player's listen to their backs
+
+A player is surprisingly attentive to effects that occur behind them. [Example (first 20 seconds)](https://www.youtube.com/watch?v=dw8zQC7ZKgQ) - if the player has to turn around, you want to make use of the shoulder and back pads. If your game has no reason for this to occur, you might want to consider finding a brief instance to use this capability as it will increase immersion.
+
+# Natural Linking
+
+The current generation of haptic technology is about creating a representation that the brain can link to other senses (audiovisual) and interaction. In order to best deliver on the true idea of 'touch' in games, you must use the strength of this natural linking.
+
+## Audiovisual
+
+Audio in VR is key. When you line up the audio with what a player experiences, it amplifies the grand effect. With the addition of visual line up, this achieves the major component of capitalizing on the brain's natural linking of senses.
+
+## Interaction
+
+The other component of capitalizing on natural linking is to tie-in modulation of haptics with the interactivity. The easy metaphor is how when a player moves their head, their perspective changes. About ten years ago [Head tracking advances](https://www.youtube.com/watch?v=Jd3-eiid-Uw) were one of the first critical steps necessary. This is because at core, it is about the interactivity that makes the virtual reality feel immersive. Achieving the same with haptics is necessary to assist the brain in linking the simulated touch with the other senses.
+
+*Examples of Interaction Linking*
+
+If the user engages in an activity, they feel haptics. If they engage with a lighter form of that activity, they feel a lesser form of this. Imagine pressing an imaginary object against your skin. The simulated touch you'd feel should match the pressure you apply.
+
+# Direct Player Attention
+
 # Timing
+
+
+
+# Over repetition
+
+As your brain experiences a physical sensation for a long time, it begins to ignore it. Think about the clothes you're wearing right now, how they press, hang or constrict your legs, arms or torso. I bet you didn't even notice them before the previous sentence and you'll forget them once again in less than 10 minutes. The brain is VERY good at ignoring physical sensation. If your effect repeats too often, the player's brain might start to ignore it, or not value it as crisply as shorter less common effects.
+
+I'm not advocating to remove an effect every time the player fires a gun, but be aware that they can become numb to it, absorbing it as a commonplace part of the experience. The danger of this ties in when an important effect feels similar to a regularly repeated effect. The user's physical inattention might miss the important effect.
 
 # Less is More
 
-One of the easiest traps to fall into when making haptics for an experience is to think that more effects and more powerful effects will improve the experience.
+One of the easiest traps to fall into when making haptics for an experience is to think that more effects and more powerful effects will improve the overall experience the most. Make sure you are hitting variety of these categories before you go with more effects.
+
+## Understand your baseline
+
+You will achieve a baseline level of haptics across your entire experience. Is your baseline very intense haptics that are very long? Is your baseline infrequent minor taps? Understanding the baseline amount of haptics the user experiences will help you deliver better experiences.
 
 ## Limit use of intensity
 
+More powerful effects aren't always better. Have you ever ridden a motorcycle, or pushed a heavy motor and your hands felt slightly numb afterwards, as if they were still shaking? You can achieve very intense levels of haptics with the suit's current 16 motors on the user. This can numb the user to more sensitive effects for a while, degrading their otherwise fine quality. As a result, you might want to make minor effects stronger. Find ways to space out the haptics so the intense moments stand out more.
 
 ## Limit excessive duration
-# Over repetition
 
+In the same vein as high intensity effects, if effects last too long, the user can become bored and inattentive to them. Long effects can also create minor numbness which makes the subtle effects less noticeable or easy to miss.
 
+Be very careful when you use effects that are very long. It might do more damage to your user experience than you could gain.
+
+# Use Silence
+
+One of the most valuable tools available to you is the concept of silence. Due to all of the ways you can numb the player or cause them to ignore your vital effects, don't be afraid to find the right time for the suit to be quiet.
+
+Haptics are a periphery sense. They are not the main attraction of Visual or Audio.
+Ask yourself if the use of haptics at a given moment are delivering on the support role.

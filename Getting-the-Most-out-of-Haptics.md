@@ -17,7 +17,7 @@ A player is surprisingly attentive to effects that occur behind them. [Example (
 
 # Natural Linking
 
-The current generation of haptic technology is about creating a representation that the brain can link to other senses (audiovisual) and interaction. In order to best deliver on the true idea of 'touch' in games, you must use the strength of this natural linking.
+The current generation of haptic technology is about creating a representation that the brain can link to other senses (audiovisual), interaction expectations and cognitive understanding. In order to best deliver on the true idea of 'touch' in games, you must use the strength of this natural linking.
 
 ## Audiovisual
 
@@ -31,7 +31,23 @@ The other component of capitalizing on natural linking is to tie-in modulation o
 
 If the user engages in an activity, they feel haptics. If they engage with a lighter form of that activity, they feel a lesser form of this. Imagine pressing an imaginary object against your skin. The simulated touch you'd feel should match the pressure you apply.
 
-# Direct Player Attention
+## Direct Player Attention
+
+Haptics are deeply tied to what the brain expects to interpret them as. The brain uses the other senses and cognitive understanding to construct this. If you felt a light thing 'landing' on your shoulder, depending on the prompting, you could believe this is a butterfly or a large hairy spider. If prompted differently, your reaction would vary because your mental state is in a different place.
+
+To make the most out of the currently achievable haptics, consider how to prompt your user to expect certain haptics.
+
+**Examples**
+
+ * Seeing gruesome maimed bodies will lead the player to expect that physical sensations won't be pleasant (thus they won't experience pleasant senses)
+ * Vocal terminology "Bees!" will lead a 
+ * The sound of 
+
+# Physical Attention
+
+The user's body is like a television screen. They are paying attention to it, but they aren't watching every part of the screen at once. Clever Hollywood directors use lighting, motion and lines to direct the spectator's attention. Your players only have so much 'physical attention'. If something occurs where they aren't paying attention, it is likely they could ignore it, misinterpret it or be confused, failing to parse all haptics they are receiving.
+
+Being as Haptics have a limited about of understandable bandwidth to the player, you don't want to exceed the supporting role that they should fit within.
 
 # Timing
 

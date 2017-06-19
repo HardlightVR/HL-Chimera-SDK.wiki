@@ -1,7 +1,13 @@
 *Getting the biggest UmF!*
 
 # Positional
-Positional haptics are 
+Positional haptics are a key aspect of enhancing the immersion of VR. Positional haptics are haptics that updated based on the orientation, rotation or position of the player's body.
+
+For instance, if the player is shot in the torso, it is best if the haptics correspond approximately with the location they were shot. Due to the range of orientations of the head/torso/arms, it is likely this could be incorrect. This is the reason for the VR Mimic Tools (to make positional haptics easier) as well as why it increases immersion.
+
+Another example would be if the user was standing in flowing water up to their shoulders. It would be best if the haptics felt like they were moving in the direction of the flowing water (or wind for another example). This requires the heading orientation of the user's torso. Knowing the position of the users arms also matters, being as if they are raised, they should not feel the rushing water.
+
+Positional effects are valuable when done correctly but tricky due to the edge cases. The VR Mimic Tools and other future simulation tools will seek to make this easier.
 
 # Dont miss effects -> Absence is big
 
@@ -11,7 +17,7 @@ One of the core emerging tenants of VR is fulfilling or subverting player expect
 
 To get the most out of haptics in your experience, don't miss effects that people will expect.
 
-# Player's listen to their backs
+# Players listen to their backs
 
 A player is surprisingly attentive to effects that occur behind them. [Example (first 20 seconds)](https://www.youtube.com/watch?v=dw8zQC7ZKgQ) - if the player has to turn around, you want to make use of the shoulder and back pads. If your game has no reason for this to occur, you might want to consider finding a brief instance to use this capability as it will increase immersion.
 

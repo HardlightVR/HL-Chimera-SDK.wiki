@@ -64,8 +64,7 @@ To make the most out of the currently achievable haptics, consider how to prompt
 **Examples**
 
  * Seeing gruesome maimed bodies will lead the player to expect that physical sensations won't be pleasant (thus they won't experience pleasant senses)
- * Vocal terminology "Bees!" will lead a 
- * The sound of 
+ * An NPC pointing at the player's torso with a shocked look on their face, shouting "SPIDER!"
 
 # Physical Attention
 

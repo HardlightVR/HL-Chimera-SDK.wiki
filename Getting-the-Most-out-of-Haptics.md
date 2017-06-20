@@ -74,7 +74,13 @@ Being as Haptics have a limited about of understandable bandwidth to the player,
 
 # Timing
 
+While it may seem apparent that haptics should always line up with the moment of visual impact, or with the audio, there is a complicating factor.
 
+Due to limitations of the current hardware, in ideal situations you must start the haptics slightly earlier for two reasons.  
+* The motors may take a moment to get up to speed for very powerful effects. This can take one to several frames worth of time.
+* The physical attention of players is not as crisp as audio or visual, which begins to influence their cognitive state like lightning.
+
+If you begin effects a small amount earlier than the audiovisual components, you can deliver three different dimensions of information which creates more powerful immersion and faster player experience processing.
 
 # Over repetition
 

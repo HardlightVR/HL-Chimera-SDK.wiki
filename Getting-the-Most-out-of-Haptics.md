@@ -3,7 +3,7 @@ This page digs into tips and tricks for higher level theory of how to develop qu
 **Table of Contents**
 
 * [Positional Effects](#positional-effects)
-* [Don't miss effects](#dont-miss-effects---absense-is-big)
+* [Don't miss effects](#dont-miss-effects---absence-is-big)
 * [Players listen to their backs](#players-listen-to-their-backs)
 * [Natural Linking](#natural-linking)
 * [Audiovisual](#audiovisual)

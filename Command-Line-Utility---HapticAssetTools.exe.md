@@ -1,6 +1,6 @@
 Provided in the newest version of the service is a command line utility known as the HapticAssetTools
 
-The purpose of this utility is to parse and translate haptic json files into HDF (Haptic Definition Files) which serve as standalone assets that can be executed without any dependencies (as exists with the Sequence/Pattern/Experience structure).
+The purpose of this utility is to parse and translate haptic json files into HDFs (Haptic Definition File) which serve as standalone assets that can be executed without any dependencies (as exists with the Sequence/Pattern/Experience structure).
 
 The utility is called from inside of the Unity and Unreal editors directly. It can also be executed from the Command Line.
 

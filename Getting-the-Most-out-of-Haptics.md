@@ -4,7 +4,7 @@ This page digs into tips and tricks for higher level theory of how to develop qu
 
 * [Positional Effects](#positional-effects)
 * [Don't miss effects](#dont-miss-effects---absense-is-big)
-* [](#players-listen-to-their-backs)
+* [Players listen to their backs](#players-listen-to-their-backs)
 * [Natural Linking](#natural-linking)
 * [Audiovisual](#audiovisual)
 * [Interaction Driven Linking](#interaction-driven-linking)

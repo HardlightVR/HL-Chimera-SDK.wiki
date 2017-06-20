@@ -1,4 +1,6 @@
-This page is for conveying some of the knowledge of what makes stronger, more interesting haptic effects. It was authored in **January 2017** - for more up to date information, check out [Getting the Most out of Haptics](Getting-the-Most-out-of-Haptics) which was authored in **June 2017** with expansions on some of these concepts.
+This page is for conveying some of the knowledge of what makes stronger, more interesting haptic effects. It was authored in **January 2017**
+
+For more up to date information, check out [**Getting the Most out of Haptics**](Getting-the-Most-out-of-Haptics) which was authored in **June 2017** with expansions on some of these concepts.
 
 
 ### Priming

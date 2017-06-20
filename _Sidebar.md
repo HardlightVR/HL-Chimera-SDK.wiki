@@ -11,8 +11,8 @@
 * [Effects List](haptic-effects)
 
 **Haptics**
-* [Best Practices](Haptics-Best-Practices)
 * [Getting the Most out of Haptics](Getting-the-Most-out-of-Haptics)
+* [Best Practices](Haptics-Best-Practices)
 * [Dissecting Samples](Dissecting-Haptics-Samples)
 * [Haptics Explorer Test Bench](Haptics-Explorer)
 

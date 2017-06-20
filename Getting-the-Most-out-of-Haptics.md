@@ -13,9 +13,9 @@ This page digs into tips and tricks for higher level theory of how to develop qu
 * [Timing](#timing)
 * [Over-repetition](#over-repetition)  
 * [More with Less](#less-is-more)
-* [Understand your Baseline](#understand-your-baseline)
-* [Limit use of high intensity](#limit-use-of-intensity)
-* [Limit excessive durations](#limit-excessive-durations)
+ * [Understand your Baseline](#understand-your-baseline)
+ * [Limit use of high intensity](#limit-use-of-intensity)
+ * [Limit excessive durations](#limit-excessive-durations)
 * [Use Silence](#use-silence)
 
 # Positional Effects

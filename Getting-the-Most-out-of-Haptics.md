@@ -2,11 +2,23 @@ This page digs into tips and tricks for higher level theory of how to develop qu
 
 **Table of Contents**
 
-* [](#s)  
-* [](#e)
-* [](#the-hne)
+* [Positional Effects](#positional-effects)
+* [Don't miss effects](#dont-miss-effects---absense-is-big)
+* [](#players-listen-to-their-backs)
+* [Natural Linking](#natural-linking)
+* [Audiovisual](#audiovisual)
+* [Interaction Driven Linking](#interaction-driven-linking)
+* [Direct Player Attention](#direct-player-attention)
+* [Physical Attention](#physical-attention)
+* [Timing](#timing)
+* [Over-repetition](#over-repetition)  
+* [More with Less](#less-is-more)
+* [Understand your Baseline](#understand-your-baseline)
+* [Limit use of high intensity](#limit-use-of-intensity)
+* [Limit excessive durations](#limit-excessive-durations)
+* [Use Silence](#use-silence)
 
-# Positional
+# Positional Effects
 Positional haptics are a key aspect of enhancing the immersion of VR. Positional haptics are haptics that updated based on the orientation, rotation or position of the player's body.
 
 For instance, if the player is shot in the torso, it is best if the haptics correspond approximately with the location they were shot. Due to the range of orientations of the head/torso/arms, it is likely this could be incorrect. This is the reason for the VR Mimic Tools (to make positional haptics easier) as well as why it increases immersion.
@@ -35,7 +47,7 @@ The current generation of haptic technology is about creating a representation t
 
 Audio in VR is key. When you line up the audio with what a player experiences, it amplifies the grand effect. With the addition of visual line up, this achieves the major component of capitalizing on the brain's natural linking of senses.
 
-## Interaction
+## Interaction Driven Linking
 
 The other component of capitalizing on natural linking is to tie-in modulation of haptics with the interactivity. The easy metaphor is how when a player moves their head, their perspective changes. About ten years ago [Head tracking advances](https://www.youtube.com/watch?v=Jd3-eiid-Uw) were one of the first critical steps necessary. This is because at core, it is about the interactivity that makes the virtual reality feel immersive. Achieving the same with haptics is necessary to assist the brain in linking the simulated touch with the other senses.
 
@@ -83,7 +95,7 @@ You will achieve a baseline level of haptics across your entire experience. Is y
 
 More powerful effects aren't always better. Have you ever ridden a motorcycle, or pushed a heavy motor and your hands felt slightly numb afterwards, as if they were still shaking? You can achieve very intense levels of haptics with the suit's current 16 motors on the user. This can numb the user to more sensitive effects for a while, degrading their otherwise fine quality. As a result, you might want to make minor effects stronger. Find ways to space out the haptics so the intense moments stand out more.
 
-## Limit excessive duration
+## Limit excessive durations
 
 In the same vein as high intensity effects, if effects last too long, the user can become bored and inattentive to them. Long effects can also create minor numbness which makes the subtle effects less noticeable or easy to miss.
 

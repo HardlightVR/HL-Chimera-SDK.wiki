@@ -80,14 +80,15 @@ You might have a few sequences grouped together in a pattern, which is then grou
 This allows you to reuse your assets over and over, referencing them when needed. 
 										
 ```									
-	HapticExperience   											
-	|	
-	|_X_____________________________X________________________X_____________________
-	  t0.0 HapticPattern			t 1.0 HapticPattern 	 t 1.8 Haptic Pattern
-	  | 							|						 |
-	  |_x______x_________x____		|x__________x_____x		 |______xxxxx________
-		seq    seq 		 seq		 seq 		seq   seq			seq	 	   	
-		t0.2   t0.5		 t0.7		 t0.0 		t0.5  t0.65         t0.2 dur:.25
+Hierarchy Example:
+HapticExperience   											
+|	
+|_X_____________________________X________________________X_____________________
+  t 0.0 HapticPattern		t 1.0 HapticPattern 	 t 1.8 Haptic Pattern
+  | 				|			 |
+  |_x______x_________x____	|x__________x_____x	 |______xxxxx________
+    seq    seq 	     seq	 seq 	    seq   seq		seq	 	   	
+    t0.2   t0.5	     t0.7	 t0.0 	    t0.5  t0.65         t0.2 dur:.25
 ```
 
 

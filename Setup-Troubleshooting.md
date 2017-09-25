@@ -53,6 +53,10 @@ Once you have confirmed the suit works, feel free to begin your application.
 
 ## ====Troubleshooting====
 
+### My computer crashed (Blue Screen of Death) when I unplugged the suit  
+This is a driver issue. You must have version 2.12.28 or later of FTDI drivers.
+You can update your driver through windows. [Instructions available here](https://support.microsoft.com/en-us/help/4028443/windows-update-drivers-in-windows-10)
+
 ### The tray icon is green but it isn't detecting the suit/working.
 This is likely a Tray Icon/Service problem.  
 This assumes you have properly set up the data & power cables as they can cause this problem.

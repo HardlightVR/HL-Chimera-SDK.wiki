@@ -4,6 +4,8 @@ Tracking (on this page) refers to the aspect of tracking the user's body, arms a
 
 There are two primary goals for tracking: Precision Haptics & Body Representation
 
+Purposes that are not primary goals for our tracking: Full Body Motion Capture, Tracked Action as Input (like waving your arm and having that behave like an gesture/input action)
+
 ## Hardware
 
 The suit uses 3 IMUs. One is located in the center chest LED pad and two are located in the upper arm pads (left and right). They are 9-axis IMUs. This means 3-axis gyroscope, 3-axis accelerometer and 3-axis magnetometer.

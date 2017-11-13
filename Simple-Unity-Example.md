@@ -10,28 +10,30 @@ Third, write some code to trigger the haptics.
 
 ```c#
 using UnityEngine;
-using NullSpace.SDK;
+using System.Collections;
 
-public class Haptics : MonoBehaviour 
+//Necessary using for haptic concepts
+using Hardlight.SDK;
+
+public class SimpleHapticCreationCase : MonoBehaviour
 {
-    HapticSequence pulse;
+	public HapticSequence mySequence;
 
-    void Start () 
-    {
-        pulse = new HapticSequence();
+	void Start()
+	{
+		mySequence = HapticSequence.CreateNew("Test Sequence");
 
-        //This is where we load the native Unity asset that we imported.
-        pulse.LoadFromAsset("Haptics/pulse");
-    }
+		mySequence.AddEffect(Effect.Click);
+	}
 
-    void OnGUI()
-    {
-        if (GUI.Button(new Rect(200, 100, 200, 100), "Feel stuff"))
-        {
-            //This creates a new handle, plays the handle and then disposes of the handle
-            pulse.Play(AreaFlag.All_Areas);
-        }
-    }
+	void OnGUI()
+	{
+		if (GUI.Button(new Rect(200, 100, 200, 100), "Play Sequence"))
+		{
+			//This creates a new handle, plays the handle. Handle will be disposed automatically
+			mySequence.Play(AreaFlag.All_Areas);
+		}
+	}
 }
 ```
 

@@ -5,7 +5,6 @@ If you encounter something not on this list, go ahead and [contact us](contact-u
 
 * [Imported UnityPackage causes Exceptions](#systeminvalidoperationexception)  
 * [Imported asset behaves like missing script reference](#imported-haptic-assets-are-missing-script-reference)
-* [Hardlight Window Refreshes on Play/Pause](#the-hardlight-editor-window-refreshes-every-time-i-pauseplaystop-a-scene)
 
 ## System.InvalidOperationException
 

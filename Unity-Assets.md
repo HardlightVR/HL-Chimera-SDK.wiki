@@ -8,7 +8,7 @@ The Package Importer includes an embedded tutorial. You can press the green Star
 
 ### 1. Open the Package Importer
 
-Open Unity and select Tools->Hardlight Window. 
+Open Unity and select Tools->Hardlight Window.  
 Dock the new window somewhere and then select the Package Importer tab.
 
 ### 2. Select the root package directory.
@@ -22,12 +22,12 @@ The package importer must have a source directory to import haptics from. This c
 If you have selected a populated haptic directory, the middle section of the Package Importer will display individual companies.
 The format is as follows
 
-**Company Name**
-[Package Selector Dropdown]
-Package description
-[Button to Import all by Company Name]
-[Button to Import this entire package]
-[Import single sequence] [Import single pattern] [Import single experience]
+**Company Name**  
+[Package Selector Dropdown]  
+Package description  
+[Button to Import all by Company Name]  
+[Button to Import this entire package]  
+[Import single sequence] [Import single pattern] [Import single experience]  
 
 I would recommend just importing all by Hardlight VR from the get-go.
 

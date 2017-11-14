@@ -27,4 +27,4 @@ There are several types of Impulse
 * Gathering - Starting at many points, gathering at a single destination point
 * Pressure - Point A, expanding to more locations but maintaining the effect on origin point.
 
-Gathering and Pressure are not yet implemented. For more information, [view the C# Impulse Generator page](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Impulse-Generator). Unreal Impulses are scheduled for support after the service v0-2-0 release.
+Gathering and Pressure are not yet implemented. For more information, [view the C# Impulse Generator page](Impulse-Generator).

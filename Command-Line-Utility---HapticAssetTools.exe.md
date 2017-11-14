@@ -2,7 +2,7 @@ Provided in the newest version of the service is a command line utility known as
 
 The purpose of this utility is to parse and translate haptic json files into HDFs (Haptic Definition File) which serve as the standalone assets that are used to create the engine dependent assets ([Unity](Unity-Assets) or [Unreal](Unreal-Asset-Importing)).
 
-The utility is called from inside of the Unity and Unreal editors directly. It can also be executed from the Command Line.
+The utility is called from inside of the Unity and Unreal editors directly. It can also be executed from the Command Line. It is installed where you choose to install the Hardlight Service. It can be found in the Windows registry (HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\Hardlight VR\AssetTool)
 
 ## Allowed Options
 

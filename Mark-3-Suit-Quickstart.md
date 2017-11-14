@@ -1,4 +1,4 @@
-# Hardlight Mark 3Quickstart
+# Hardlight Mark 3 Quickstart
 
 Current requirements:
 - Windows (7, 8, 8.1, **recommended** 10)

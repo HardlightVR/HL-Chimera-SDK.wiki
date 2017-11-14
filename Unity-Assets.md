@@ -2,6 +2,17 @@ In the Hardlight SDK, Unity has a native haptic asset format.
 
 These can be created in editor or imported from JSON using the Package Importer tab in the Hardlight Window.
 
+# Creating Assets in Editor
+
+You can create and edit Unity haptic assets in the editor.  
+In the project window, right-click in the Project window and select Create->Hardlight->(Sequence, Pattern or Experience)
+
+This creates an asset in the selected directory. You can then add elements and modify parameters in the Inspector.
+
+This interface provides support for a preview button which will play 
+
+HapticSequence has a single green star icon. HapticPattern has a icon of three blue stars. HapticExperience's icon is a yellow galaxy. The purpose of these icons is to easily distinguish between the asset type.
+
 ### 0. Tutorial?
 
 The Package Importer includes an embedded tutorial. You can press the green Start Tutorial button instead of reading these instructions if you want to get acquainted with the tool.

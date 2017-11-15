@@ -34,19 +34,22 @@ It creates projectiles and shoots them at the player (allowing the player to att
 
 To Initialize the VRMimic tools, call the following
 ```C#
+public Camera targetCamera;
+HardlightSuit suit;
 void Awake()
 {
-    VRMimic.Initialize();
-    //Easy huh?
+    //This will set up the bulk of the VRMimic
+    VRMimic.Initialize(targetCamera.gameObject);
+    //Keeping a local ref to HardlightSuit makes later syntax nice and short.
+    suit = HardlightSuit.Find();
 }
 ```
 
-It is recommended to pass in the main camera and the layer of the Haptics Body Mimic (31).
+It is recommended to pass in the main camera and the layer of the Haptics Body Mimic (default 31).
 This hides the Body Mimic object during the game view while leaving it visible in the editor for Debugging.
 ```C#
-//This uses CameraExtension.HideLayer() to hide the PlayerBody from the game-view.
-VRMimic.Initialize(Camera.main, 31);
-//There is a minor 
+//This uses CameraExtension.HideLayer() to hide the player's haptic body from the game-view.
+VRMimic.Initialize(targetCamera.gameObject, 31);
 ```
 
 ## Getting the HardlightSuit

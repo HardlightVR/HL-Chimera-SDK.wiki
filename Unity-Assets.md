@@ -6,18 +6,14 @@ These can be created in editor or imported from JSON using the Package Importer 
 
 You can create and edit Unity haptic assets in the editor.  
 
-![My Image](images/Creating_Assets.PNG)
-
-![Creating assets in the editor](images/Unity_Assets.png)  
-
-![Creating assets in the editor](images/Creating_Assets.png)  
+![Creating assets in the editor](images/asset_creation.png)  
 
 In the project window, right-click in the Project window and select Create->Hardlight->(Sequence, Pattern or Experience)
 This creates an asset in the selected directory.
 
 It is recommended to assign the tags 'Haptics' and 'Sequence/Pattern/Experience' depending on the file.
 
-![Creating assets in the editor](images/Unity_Assets.PNG)  
+![Creating assets in the editor](images/custom_inspector.PNG)  
 Each of the three asset types has a custom inspector.  
 You can add or remove elements. You can adjust parameters like time, duration, strength, which effect, sequence or pattern used.  
 Finally, the preview button will play effects right out of the editor.

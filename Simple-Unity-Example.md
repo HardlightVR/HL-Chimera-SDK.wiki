@@ -47,16 +47,16 @@ For more, move on to [file-defined haptics](file-defined-haptics).
 2. Create a new script, or use an existing one.
 3. Bring the SDK into scope:
     ```c#
-    using NullSpace.SDK;
+    using Hardlight.SDK;
     ```
 
 4. Place something like the following into the `OnGUI()` function:
    ```c#
    if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) 
    {  
-        HapticSequence seq = new HapticSequence();  
-        seq.LoadFromAsset("Haptics/pulse");  
-        seq.Play(AreaFlag.All_Areas);  
+	mySequence = HapticSequence.CreateNew("Test Sequence");
+	mySequence.AddEffect(Effect.Click);
+	mySequence.Play(AreaFlag.All_Areas);
    }
    ```
 This will immediately trigger a brief pulse on all of the pads.

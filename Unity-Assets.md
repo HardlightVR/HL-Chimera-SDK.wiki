@@ -6,7 +6,9 @@ These can be created in editor or imported from JSON using the Package Importer 
 
 You can create and edit Unity haptic assets in the editor.  
 
-[Thing](https://raw.githubusercontent.com/wiki/NullSpaceVR/NullSpace-Chimera-SDK/images/Creating_Assets.png)
+![My Image](images/Creating_Assets.PNG)
+
+![Creating assets in the editor](images/Unity_Assets.PNG)  
 
 ![Creating assets in the editor](images/Creating_Assets.PNG)
 

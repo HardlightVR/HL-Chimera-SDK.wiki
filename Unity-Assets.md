@@ -1,4 +1,4 @@
-In the Hardlight SDK, Unity has a native haptic asset format. 
+In the Hardlight SDK, Unity has a native haptic asset format. These assets derive from the Unity ScriptableObject class.
 
 These can be created in editor or imported from JSON using the Package Importer tab in the Hardlight Window.
 
@@ -25,6 +25,8 @@ HapticPattern - three blue stars.
 HapticExperience - yellow galaxy.
 
 ## Importing From JSON
+
+![Creating assets in the editor](images/importing_assets.png)  
 
 ### 0. Tutorial?
 
@@ -55,15 +57,16 @@ Package description
 
 I would recommend just importing all by Hardlight VR from the get-go.
 
-### Important Notes:
+**And now you're done!**
+
+You can re-import individual files after tuning the source file, but **imported files will reimport required components**. They do not modify the source file's json or the already existing ScriptableObject assets.
+
+# Important Importing Notes
 
 * When importing assets, it will create needed references - importing a pattern will also import the sequences it references.  
 * When importing many assets, it will re-use commonly referenced elements. If two patterns use the same sequence in JSON, they will both point to the same created HapticSequence.
 * On each new import it will not use references among already imported elements. If you import all sequences, and then import all patterns, you will end up with many duplicate sequences. **This will be fixed later**
 
-**And now you're done!**
-
-You can re-import individual files after tuning the source file, but **imported files always overwrite existing imported haptics**. They do not modify the source file's json however.
 
 ------
 

@@ -23,7 +23,7 @@ public class SimpleHapticCreationCase : MonoBehaviour
 	{
 		mySequence = HapticSequence.CreateNew("Test Sequence");
 
-		mySequence.AddEffect(Effect.Click);
+		mySequence.AddEffect(Effect.Pulse);
 	}
 
 	void OnGUI()
@@ -59,7 +59,7 @@ void Start()
       //mySequence is a ScriptableObject. We can use an existing asset or create one during runtime
       mySequence = HapticSequence.CreateNew("Test Sequence");  
       //Populate with elements
-      mySequence.AddEffect(Effect.Click);
+      mySequence.AddEffect(Effect.Pulse);
 }
 ```
 

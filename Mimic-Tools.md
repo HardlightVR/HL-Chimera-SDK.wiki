@@ -1,7 +1,5 @@
 The Mimic Tools are a collection of scripts related to easing the implementation time of upper body haptics for VR applications.
 
-This tool is currently available in the Service 0.2.2 release.
-
 # Mission Statement
 
 Reduce the implementation cost of setting up precise upper body haptics.

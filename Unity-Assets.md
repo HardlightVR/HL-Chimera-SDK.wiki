@@ -13,7 +13,7 @@ This creates an asset in the selected directory.
 
 It is recommended to assign the tags 'Haptics' and 'Sequence/Pattern/Experience' depending on the file.
 
-![Creating assets in the editor](images/custom_inspector.PNG)  
+![Creating assets in the editor](images/custom_inspector.png)  
 Each of the three asset types has a custom inspector.  
 You can add or remove elements. You can adjust parameters like time, duration, strength, which effect, sequence or pattern used.  
 Finally, the preview button will play effects right out of the editor.

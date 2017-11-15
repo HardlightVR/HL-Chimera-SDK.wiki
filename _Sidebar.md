@@ -17,11 +17,11 @@
 * [Haptics Explorer Test Bench](Haptics-Explorer)
 
 **Unity**
-* [Unity Troubleshooting](Unity-Troubleshooting)
 * [Unity Asset](Unity-Assets)
 * [C# Impulse Generator](Impulse-Generator)
 * [Suit options](suit-options)
 * [Mimic Tools](mimic-tools)
+* [Unity Troubleshooting](Unity-Troubleshooting)
 
 **Unreal**
 * [Unreal Troubleshooting](Unreal-Troubleshooting)

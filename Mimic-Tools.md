@@ -27,7 +27,6 @@ It creates projectiles and shoots them at the player (allowing the player to att
 2. Replace the Camera Rig (or Missing Prefab) with a fresh [Camera Rig] prefab from the SteamVR plugin.
 3. Assign the Mimic Test GameObject's Target Camera field with the Camera (eyes) from inside the newly added [Camera Rig]
 
-
 # Documentation
 
 ![Sample Image](images/vr_mimic.png)  

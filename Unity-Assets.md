@@ -5,13 +5,25 @@ These can be created in editor or imported from JSON using the Package Importer 
 # Creating Assets in Editor
 
 You can create and edit Unity haptic assets in the editor.  
+
+![Creating assets in the editor](images/Creating_Assets.PNG)  
 In the project window, right-click in the Project window and select Create->Hardlight->(Sequence, Pattern or Experience)
+This creates an asset in the selected directory.
 
-This creates an asset in the selected directory. You can then add elements and modify parameters in the Inspector.
+It is recommended to assign the tags 'Haptics' and 'Sequence/Pattern/Experience' depending on the file.
 
-This interface provides support for a preview button which will play 
+![Creating assets in the editor](images/Unity_Assets.PNG)  
+Each of the three asset types has a custom inspector.  
+You can add or remove elements. You can adjust parameters like time, duration, strength, which effect, sequence or pattern used.  
+Finally, the preview button will play effects right out of the editor.
 
-HapticSequence has a single green star icon. HapticPattern has a icon of three blue stars. HapticExperience's icon is a yellow galaxy. The purpose of these icons is to easily distinguish between the asset type.
+Due to each asset having the '.asset' extension, they also have a custom icons to ease developer workflow:
+
+HapticSequence - single green star.
+HapticPattern - three blue stars.
+HapticExperience - yellow galaxy.
+
+## Importing From JSON
 
 ### 0. Tutorial?
 
@@ -41,6 +53,12 @@ Package description
 [Import single sequence] [Import single pattern] [Import single experience]  
 
 I would recommend just importing all by Hardlight VR from the get-go.
+
+### Important Notes:
+
+* When importing assets, it will create needed references - importing a pattern will also import the sequences it references.  
+* When importing many assets, it will re-use commonly referenced elements. If two patterns use the same sequence in JSON, they will both point to the same created HapticSequence.
+* On each new import it will not use references among already imported elements. If you import all sequences, and then import all patterns, you will end up with many duplicate sequences. **This will be fixed later**
 
 **And now you're done!**
 

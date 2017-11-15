@@ -107,10 +107,10 @@ Finds a Haptic Location near the source point.
 Finds a Haptic Location near the source point. Requires line of sight and lets you specify which layers qualify as line of sight blockers.
 
 ------
-**FindRandomLocation** (AreaFlag OnlyAreasWithinSet, bool DisplayInEditor)
-
+**FindRandomLocation** (AreaFlag OnlyAreasWithinSet, bool DisplayInEditor)  
 Returns a HapticLocation that is listed as one of the set. The bool is largely irrelevant but assists in debugging.
 
+------
 # Meteor Massage - Example Projectile
 
 Within the distribution is a demo called Meteor Massage.

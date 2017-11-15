@@ -78,39 +78,32 @@ Plays the sequence on all HapticLocations within the impact radius of the point.
 Begins an emanating impulse at origin with the given haptic sequence, total impulse duration and depth of emanation.
 
 ------
-**TraversingHit** (AreaFlag startLocation, AreaFlag endLocation, HapticSequence sequence, float impulseDuration = .75f) 
- 
+**TraversingHit** (AreaFlag startLocation, AreaFlag endLocation, HapticSequence sequence, float impulseDuration = .75f)  
 Traverses the sequence from the start location to the end location over a total impulse duration.
 
 ------
 HitImpulse (Vector3 point, HapticSequence sequence, float impulseDuration, int depth, int repeats, float delayBetweenRepeats, float maxDistance)  
-
 Begins an emanation at the nearest flag from the provided point.
 This function is special and is built to allow for repeating impulses. Use the repeats/delayBetweenRepeats parameters to control this.
 
 ------
-HitImpulse (Vector3 point, Effect eff = Effect.Pulse, float effectDuration, float impulseDuration, float strength, int depth, float maxDistance)
-
+HitImpulse (Vector3 point, Effect eff = Effect.Pulse, float effectDuration, float impulseDuration, float strength, int depth, float maxDistance)   
 Begins an emanation (big surprise) that takes an Effect instead of a file. This function isn't really needed, but it aims to point out **you can create your own impulses & HapticSequence** without of these helper functions.
 
 ------
 **FindNearestFlag** (Vector3 point, float maxDistance)  
-
 Finds the nearest HapticLocation.Where on the HardlightSuit to the provided point
 
 ------
-**FindAllFlagsWithinRange** (Vector3 point, float maxDistance, bool DisplayInEditor)
-
+**FindAllFlagsWithinRange** (Vector3 point, float maxDistance, bool DisplayInEditor)  
 This function finds all HapticLocations within maxDistance of the provided world space point.
 
 ------
-**FindNearbyLocation** (Vector3 point, float maxDistance)
-
+**FindNearbyLocation** (Vector3 point, float maxDistance)  
 Finds a Haptic Location near the source point.
 
 ------
-**FindNearbyLocation** (Vector3 point, bool requireLineOfSight, LayerMask hitLayers, float maxDistance)
-
+**FindNearbyLocation** (Vector3 point, bool requireLineOfSight, LayerMask hitLayers, float maxDistance)  
 Finds a Haptic Location near the source point. Requires line of sight and lets you specify which layers qualify as line of sight blockers.
 
 ------

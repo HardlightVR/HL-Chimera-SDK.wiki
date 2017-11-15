@@ -1,7 +1,9 @@
 If you prefer text, go [here](#text-guide).
 
-First, drag the `NSManager` prefab into the scene.
-![Drag the NSManager prefab into the scene](images/nsmanager_prefab.PNG)*This image is slightly out of date*
+First, drag the `NSManager` prefab into the scene.  
+[Thing](images/Add_Hardlight_Manager.PNG)
+![Drag the NSManager prefab into the scene](images/Add_Hardlight_Manager.PNG)  
+*This image is slightly out of date*
 
 Second, create a new script for your haptics code, or integrate into an existing one.
 ![Create a new script, or use an existing one](images/new_script.png)

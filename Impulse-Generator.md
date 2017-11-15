@@ -157,8 +157,7 @@ For the source: check out the included source of the .unitypackage - if this fai
 
 ## Code vs File Sequence Support
 
-Impulses can take any HapticSequence as input to play across all visited pads. This is because the way .HDF file format works.
-You can procedurally create HapticSequences for your specific Impulse use cases.
+Impulses can take any HapticSequence as input to play across all visited pads. An important caveat of this is it is a reference to a HapticSequence. If you modify the original HapticSequence, it will modify the impulse. As noted in the [Unity Assets](unity-assets) page, modifications to Haptic[Element] assets will persist outside of runtime.
 
 ## Unfinished Features
 

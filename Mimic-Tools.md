@@ -21,8 +21,6 @@ The demo scene for Mimic Tools is called Meteor Massage.
 
 It creates projectiles and shoots them at the player (allowing the player to attempt to dodge them, or simply stand and feel body positional haptics)
 
-![Sample Image](images/vr_mimic.png)  
-
 **Minor Note**: The scene does **not** run out of the box. If it does not start, you must perform the following steps:
 
 1. Add the [SteamVR Unity Plugin](https://www.assetstore.unity3d.com/en/#!/content/32647) to the project.
@@ -31,6 +29,8 @@ It creates projectiles and shoots them at the player (allowing the player to att
 
 
 # Documentation
+
+![Sample Image](images/vr_mimic.png)  
 
 To Initialize the VRMimic tools, call the following
 ```C#

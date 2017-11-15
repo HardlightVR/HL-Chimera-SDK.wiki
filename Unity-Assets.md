@@ -26,6 +26,8 @@ HapticExperience - yellow galaxy.
 
 ## Importing From JSON
 
+![Creating assets in the editor](images/importing_assets.png)  
+
 ### 0. Tutorial?
 
 The Package Importer includes an embedded tutorial. You can press the green Start Tutorial button instead of reading these instructions if you want to get acquainted with the tool.

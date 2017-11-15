@@ -48,7 +48,7 @@ VRMimic.Initialize(Camera.main, 31);
 
 ## Getting the HardlightSuit
 
-To use the HardlightSuit, you want a reference which you can get with the Find() method.
+To use the HardlightSuit, you want a reference which you can get with the Find() method. Note, this function only calls FindObjectOfType<HardlightSuit> if it is null rather than a Unity GameObject.Find() which is far more expensive.
 ```C#
 HardlightSuit suit = HardlightSuit.Find();
 if (suit != null)

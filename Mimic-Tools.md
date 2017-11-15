@@ -82,12 +82,12 @@ Begins an emanating impulse at origin with the given haptic sequence, total impu
 Traverses the sequence from the start location to the end location over a total impulse duration.
 
 ------
-HitImpulse (Vector3 point, HapticSequence sequence, float impulseDuration, int depth, int repeats, float delayBetweenRepeats, float maxDistance)  
+**HitImpulse** (Vector3 point, HapticSequence sequence, float impulseDuration, int depth, int repeats, float delayBetweenRepeats, float maxDistance)  
 Begins an emanation at the nearest flag from the provided point.
 This function is special and is built to allow for repeating impulses. Use the repeats/delayBetweenRepeats parameters to control this.
 
 ------
-HitImpulse (Vector3 point, Effect eff = Effect.Pulse, float effectDuration, float impulseDuration, float strength, int depth, float maxDistance)   
+**HitImpulse** (Vector3 point, Effect eff = Effect.Pulse, float effectDuration, float impulseDuration, float strength, int depth, float maxDistance)   
 Begins an emanation (big surprise) that takes an Effect instead of a file. This function isn't really needed, but it aims to point out **you can create your own impulses & HapticSequence** without of these helper functions.
 
 ------

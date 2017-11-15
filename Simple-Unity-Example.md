@@ -50,15 +50,27 @@ For more, move on to [file-defined haptics](file-defined-haptics).
     using Hardlight.SDK;
     ```
 
-4. Place something like the following into the `OnGUI()` function:
-   ```c#
-   if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) 
-   {  
-        mySequence = HapticSequence.CreateNew("Test Sequence");
-        mySequence.AddEffect(Effect.Click);
-        mySequence.Play(AreaFlag.All_Areas);
-   }
-   ```
+4. Create a local HapticSequence variable
+```c#
+HapticSequence mySequence;
+
+void Start()
+{
+      //mySequence is a ScriptableObject. We can use an existing asset or create one during runtime
+      mySequence = HapticSequence.CreateNew("Test Sequence");  
+      //Populate with elements
+      mySequence.AddEffect(Effect.Click);
+}
+```
+
+5. Place something like the following into the `OnGUI()` function:
+```c#
+if (GUI.Button(new Rect(20, 80, 120, 40), "Touch World!")) 
+{
+     //Play's parameter controls where on the suit/hardware it will play.
+     mySequence.Play(AreaFlag.All_Areas);
+}
+```
 This will immediately trigger a brief pulse on all of the pads.
 
 #### Further reading

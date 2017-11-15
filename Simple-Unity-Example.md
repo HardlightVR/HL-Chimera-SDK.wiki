@@ -1,7 +1,6 @@
 If you prefer text, go [here](#text-guide).
 
 First, drag the `NSManager` prefab into the scene.  
-[Thing](images/Add_Hardlight_Manager.PNG)
 ![Drag the NSManager prefab into the scene](images/Add_Hardlight_Manager.PNG)  
 *This image is slightly out of date*
 

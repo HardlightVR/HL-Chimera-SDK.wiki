@@ -31,6 +31,7 @@ seq.CreateHandle(allAbs).Play();
 ```
 
 ##Extension Helper Functions
+
 ![Sample Image](images/area_flag_helper_functions.png)  
 
 There are plenty of available helper functions that can make it easier to interact with AreaFlags.

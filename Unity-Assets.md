@@ -55,7 +55,7 @@ Package description
 
 I would recommend just importing all by Hardlight VR from the get-go.
 
-### Important Notes:
+# Important Importing Notes
 
 * When importing assets, it will create needed references - importing a pattern will also import the sequences it references.  
 * When importing many assets, it will re-use commonly referenced elements. If two patterns use the same sequence in JSON, they will both point to the same created HapticSequence.

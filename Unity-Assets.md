@@ -7,9 +7,6 @@ These can be created in editor or imported from JSON using the Package Importer 
 You can create and edit Unity haptic assets in the editor.  
 
 ![Creating assets in the editor](images/Creating_Assets.PNG)
-![Creating assets in the editor](images/Creating_Assets.PNG)  
-
-Creating assets in the editor - images/Creating_Assets.PNG   
 
 In the project window, right-click in the Project window and select Create->Hardlight->(Sequence, Pattern or Experience)
 This creates an asset in the selected directory.

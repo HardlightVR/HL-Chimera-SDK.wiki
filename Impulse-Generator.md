@@ -155,15 +155,15 @@ We're in the process of re-implementing the Graph Engine and Impulse Generator i
 
 For the source: check out the included source of the .unitypackage - if this fails, email devs@nullspacevr.com 
 
-## Code vs File Sequence Support
+## HapticSequence Reference
 
 Impulses can take any HapticSequence as input to play across all visited pads. An important caveat of this is it is a reference to a HapticSequence. If you modify the original HapticSequence, it will modify the impulse. As noted in the [Unity Assets](unity-assets) page, modifications to Haptic[Element] assets will persist outside of runtime.
 
-## Unfinished Features
+## Partially Complete Features
 
 ### Strength & Attenuation 
 
-Much like File-defined haptics, code defined haptics intend to support strength and inherited strength for components of haptics. However, strength and attenuation aren't fully implemented in the ImpulseGenerator.
+Strength and attenuation in impulses are not completely finished and tested in the ImpulseGenerator. It was not the most important feature being as you can control the strength of the HapticSequence provided.
 
 The Attenuation feature will behave like an Impulse Modification function letting you change the intended strength of future steps of the impulse.
 

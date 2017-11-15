@@ -30,7 +30,7 @@ allAbs = allAbs | AreaFlag.Upper_Ab_Both;
 seq.CreateHandle(allAbs).Play();
 ```
 
-##Extension Helper Functions
+## Extension Helper Functions
 
 ![Sample Image](images/area_flag_helper_functions.png)  
 

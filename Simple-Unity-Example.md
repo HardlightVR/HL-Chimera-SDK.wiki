@@ -17,6 +17,7 @@ using Hardlight.SDK;
 
 public class SimpleHapticCreationCase : MonoBehaviour
 {
+	//This variable can be assigned in the inspector with a HapticSequence asset.
 	public HapticSequence mySequence;
 
 	void Start()

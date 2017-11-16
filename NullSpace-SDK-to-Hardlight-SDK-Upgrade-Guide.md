@@ -18,24 +18,31 @@ These can be imported from Json files using Tools->Hardlight Window or created i
 Check out the [Unity Assets page](Unity-assets) for more details
 
 ## Script Syntax
-
+```C#
 //Early - V0.2.0 Json Approach
 HapticSequence seq = new HapticSequence();
 seq.LoadFromAsset("JsonPath");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
+```
 
+```C#
 //V0.2.1 - V0.2.6 JsonAsset Approach
 HapticSequence seq = new HapticSequence();
 seq.LoadFromAsset("JsonPath");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
+```
 
+```C#
 //For code created haptics
 //Create New Scrob Asset Usage
 HapticSequence seq = HapticSequence.CreateNew(); //optional name parameter)
 seq.LoadFromJson(Resources/"Haptics/sequence_name");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
+```
 
+```C#
 //For existing created or imported
 //Load Scrob Asset Usage
 HapticSequence seq = seq.LoadFromJson("Haptics/sequence_name"); //Path: Resources/Haptics/sequence_name.asset
 seq.CreateHandle(AreaFlags.All_Areas).Play();
+```

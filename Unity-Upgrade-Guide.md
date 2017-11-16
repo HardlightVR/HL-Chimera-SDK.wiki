@@ -26,14 +26,7 @@ Check out the [Unity Assets page](Unity-assets) for more details
 
 ## NullSpace SDK Usage
 
-Early - V0.2.0 Json Approach
-```C#
-HapticSequence seq = new HapticSequence();
-seq.LoadFromAsset("JsonPath");
-seq.CreateHandle(AreaFlags.All_Areas).Play();
-```
-
-V0.2.1 - V0.2.6 JsonAsset Approach
+Old approach - V0.2.x 
 ```C#
 HapticSequence seq = new HapticSequence();
 seq.LoadFromAsset("JsonPath");
@@ -41,7 +34,7 @@ seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```
 
 ## Hardlight SDK Usage
-
+New approach - V0.9, v1.0+
 For creating new assets (usually at runtime)
 ```C#
 //Create New Scrob Asset Usage

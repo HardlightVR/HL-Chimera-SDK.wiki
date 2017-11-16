@@ -50,12 +50,21 @@ Once you have confirmed the suit works, feel free to begin your application.
 
 ### My computer crashed (Blue Screen of Death) when I unplugged the suit  
 This is a driver issue. You must have version 2.12.28 or later of FTDI drivers.
-You can update your driver through windows. [Instructions available here](https://support.microsoft.com/en-us/help/4028443/windows-update-drivers-in-windows-10)
+You can update your driver through Windows; the simplest method is:
+- Verify that the Runtime is disabled
+- Open Device Manager
+- Expand `Ports (COM & LPT)` 
+- Connect suit to computer, and then right click on the entry that appears (should be named like `USB Serial Port (COM[n])`)
+- Select properties
+- Select `Driver` tab
+- Select Update Driver
+- Reboot
 
 ### The tray icon is green but it isn't detecting the suit/working.
+**First, verify that power and data are plugged in correctly**
+
 This is likely a HardlightControl/Runtime problem.  
-This assumes you have properly set up the data & power cables as they can cause this problem.
-  
+
 
 * Press Ctrl+Shift+Esc to open the task manager.  
 * Navigate to the Processes Tab. Click More Details on the bottom (Don't click Fewer Details)  

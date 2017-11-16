@@ -6,9 +6,10 @@ This page is for upgrading your NullSpace SDK (our old name) to the most recent 
 # Unity 
 Make sure your project is in source-control before attempting these steps.
 
-Upgrade: Delete your NullSpace SDK folder
-
-Find and Replace 'using NullSpace.SDK' with 'using Hardlight.SDK'
+Upgrade: 
+- Delete your NullSpace SDK folder
+- Import the new `.unitypackage`
+- Find and Replace occurrences of 'using NullSpace.SDK' in your code with 'using Hardlight.SDK'
 
 # Assets
 

@@ -4,7 +4,7 @@ Current requirements:
 - Windows (7, 8, 8.1, 10)
 
 ### Install and enable the runtime
-1. See the README.md in this repo
+1. See the [README.md](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/blob/master/README.md) in this repo
 
 ###  Verify that the hardware is working 
 1. Plug the suit into its power source. The motors should play a startup routine; you should count 16 activations.

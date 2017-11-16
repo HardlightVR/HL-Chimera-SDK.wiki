@@ -38,8 +38,8 @@ New approach - V0.9, v1.0+
 For creating new assets (usually at runtime)
 ```C#
 //Create New Scrob Asset Usage
-HapticSequence seq = HapticSequence.CreateNew(); //optional name parameter)
-seq.LoadFromJson(Resources/"Haptics/sequence_name");
+HapticSequence seq = HapticSequence.CreateNew(); //optional name parameter
+seq.LoadFromJson("Resources/Haptics/sequence_name");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```
 

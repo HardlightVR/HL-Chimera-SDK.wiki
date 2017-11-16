@@ -2,8 +2,8 @@ This section covers
 * Setting up the suit in its entirety
 * [Common troubleshooting](#troubleshooting)
 
-## NullSpace Service
-### Step 1: Ensure the NullSpace Service is up to date and running
+## Hardlight Service
+### Step 1: Ensure the Hardlight Service is up to date and running
 
 * If you were specified to use a specific version, use that one, otherwise use the most up to date.  
 * The service does not yet automatically update. You can check the version by right clicking the trap icon and selecting the [Version Info] option.  
@@ -44,7 +44,7 @@ You have been provided with:
 ### Step 4: Test the Suit using Software  
 There are many ways to test the suit.  
 The tray icon has an option [Test Suit]. This will play a simple effect on each pad.
-You can also use the [**HapticExplorer**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Haptic-Explorer).
+You can also use the Haptics Explorer.
 
 * The source for the HapticExplorer is included in the Unity SDK .unitypackage.  
 * A standalone built version of the HapticExplorer is included in the Unreal SDK.  

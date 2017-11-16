@@ -21,7 +21,7 @@ Current versions of the suit require 2 things:
 
 You have been provided with:  
 
-1. A power adapter for the suit (5V/.5A Adapter)  
+1. A power adapter for the suit (5V/4A Adapter)  
 2. A USB data cable
 
 ### Step 3A: Powering the Suit  

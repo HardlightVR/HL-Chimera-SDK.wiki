@@ -17,6 +17,7 @@
 * [Haptics Explorer Test Bench](Haptics-Explorer)
 
 **Unity**
+* [Upgrading to new SDKs](Unity-Upgrade-Guide)
 * [Unity Asset](Unity-Assets)
 * [C# Impulse Generator](Impulse-Generator)
 * [Suit options](suit-options)

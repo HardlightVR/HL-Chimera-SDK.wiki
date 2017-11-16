@@ -3,7 +3,7 @@
 Current requirements:
 - Windows (7, 8, 8.1, 10)
 
-### Install the runtime
+### Install and enable the runtime
 1. See the README.md in this repo
 
 ###  Verify that the hardware is working 

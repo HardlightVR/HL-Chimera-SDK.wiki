@@ -76,3 +76,18 @@ This is likely a HardlightControl/Runtime problem.
 If each of these processes & services are in the appropriate states and you're still having problems, [**contact us**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/Contact-Us).  
 
 Attempt to end the process of HardlightService. This should set the 'Hardlight VR Runtime' to Stopped.
+
+### The tray icon is white and will not turn green when I enable the Runtime
+This most likely means the Runtime is crashing. 
+
+- Close any running games that use the Hardlight SDK
+- Quit HardlightControl (right click the icon -> Exit)
+- Navigate to the Hardlight VR installation directory (most likely `C:\Program Files (x86)\Hardlight VR\Hardlight Runtime`)
+- Double click HardlightService.exe, verify that it launches and runs
+- If yes, close it and you should be good to open HardlightControl.exe
+- If it crashes, see if hardlight_service.log contains any recent errors (search 'error')
+- Try deleting the folder inside `%ProgramData%\boost_interprocess`
+- Try restarting your computer
+- If these steps fail, email casey@hardlightvr.com:
+    - the hardlight_service.log
+    - right click HardlightPlatform.dll -> Properties -> Details, and send the "Product version" field.

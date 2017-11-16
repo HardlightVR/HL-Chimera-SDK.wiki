@@ -1,5 +1,6 @@
-# Purpose
 
+# Purpose
+## Unity NullSpace SDK -> Hardlight SDK Upgrade Guide
 This page is for upgrading your NullSpace SDK (our old name) to the most recent Hardlight SDK (V0.9 or V1.0)
 
 # Unity 

@@ -5,7 +5,7 @@ This page is for upgrading your NullSpace SDK (our old name) to the most recent 
 Upgrade: Delete your NullSpace SDK folder
 Find and Replace 'using NullSpace.SDK' with 'using Hardlight.SDK'
 
-## Assets
+# Assets
 
 Before NullSpace v0.2, we used exclusively json .sequence/.pattern/.experience assets located in the StreamAssets/Haptics folder.
 
@@ -17,32 +17,37 @@ These can be imported from Json files using Tools->Hardlight Window or created i
 
 Check out the [Unity Assets page](Unity-assets) for more details
 
-## Script Syntax
+# Script Syntax
+
+## NullSpace SDK Usage
+
+Early - V0.2.0 Json Approach
 ```C#
-//Early - V0.2.0 Json Approach
 HapticSequence seq = new HapticSequence();
 seq.LoadFromAsset("JsonPath");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```
 
+V0.2.1 - V0.2.6 JsonAsset Approach
 ```C#
-//V0.2.1 - V0.2.6 JsonAsset Approach
 HapticSequence seq = new HapticSequence();
 seq.LoadFromAsset("JsonPath");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```
 
+## Hardlight SDK Usage
+
+For creating new assets (usually at runtime)
 ```C#
-//For code created haptics
 //Create New Scrob Asset Usage
 HapticSequence seq = HapticSequence.CreateNew(); //optional name parameter)
 seq.LoadFromJson(Resources/"Haptics/sequence_name");
 seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```
 
+For using assets in a Resources folder
 ```C#
-//For existing created or imported
-//Load Scrob Asset Usage
-HapticSequence seq = seq.LoadFromJson("Haptics/sequence_name"); //Path: Resources/Haptics/sequence_name.asset
+//Asset's Path: Resources/Haptics/sequence_name.asset
+HapticSequence seq = seq.LoadFromJson("Haptics/sequence_name"); 
 seq.CreateHandle(AreaFlags.All_Areas).Play();
 ```

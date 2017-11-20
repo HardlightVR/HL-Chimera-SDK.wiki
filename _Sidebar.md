@@ -18,11 +18,11 @@
 
 **Unity**
 * [Upgrading to new SDKs](Unity-Upgrade-Guide)
-* [Unity Asset](Unity-Assets)
-* [C# Impulse Generator](Impulse-Generator)
-* [Suit options](suit-options)
-* [Mimic Tools](mimic-tools)
+* [Unity Assets](Unity-Assets)
 * [Unity Troubleshooting](Unity-Troubleshooting)
+* [C# Impulse Generator](Impulse-Generator)
+* [Mimic Tools](mimic-tools)
+* [Suit options](suit-options)
 
 **Unreal**
 * [Unreal Troubleshooting](Unreal-Troubleshooting)

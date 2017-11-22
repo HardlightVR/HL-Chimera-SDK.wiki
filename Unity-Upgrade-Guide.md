@@ -13,11 +13,7 @@ Upgrade:
 
 # Assets
 
-Before NullSpace v0.2, we used exclusively json .sequence/.pattern/.experience assets located in the StreamAssets/Haptics folder.
-
-In between SDK versions v0.2 and v0.2.6 we used a ScriptableObject JsonAsset (.asset) located in the Resources folder. These stored internal HDF json. These were imported from Json.
-
-Now runtime assets want to be in the native unity formats (HapticSequence, HapticPattern and HapticSequence)
+Runtime haptic assets want to be in the native unity formats (HapticSequence, HapticPattern and HapticSequence)
 
 These can be imported from Json files using Tools->Hardlight Window or created in the project window.
 

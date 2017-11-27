@@ -8,7 +8,7 @@ Current requirements:
 
 ###  Verify that the hardware is working 
 1. Plug the suit into its power source. The motors should play a startup routine; you should count 16 activations.
-2. Plug one end of the Micro USB into the suit, and the other end into a free USB port on your computer.
+2. Plug one end of the USB into the suit, and the other end into a free USB port on your computer.
 
 ### Unity SDK
 The minimum required version of Unity varies.  

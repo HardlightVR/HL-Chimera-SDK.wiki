@@ -68,7 +68,7 @@ This is likely a HardlightControl/Runtime problem.
 
 * Press Ctrl+Shift+Esc to open the task manager.  
 * Navigate to the Processes Tab. Click More Details on the bottom (Don't click Fewer Details)  
-* Select a process and press 'N' on your keyboard to cycle through Processes that start with N  
+* Select a process and press 'H' on your keyboard to cycle through Processes that start with H
 * Confirm both Hardlight Tray Icon and HardlightService exist.  
 * Navigate to the Services Tab.  
 * Press 'H' to find 'Hardlight VR Runtime' and confirm it is in the Running status.  

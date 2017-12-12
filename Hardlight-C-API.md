@@ -47,11 +47,11 @@ std::vector<uint32_t> regions = {hlvr_region_chest_left, hlvr_region_chest_right
 HLVR_Event* event = nullptr;
 if (HLVR_FAIL(HLVR_Event_Create(&event, HLVR_EventType_DiscreteHaptic))) { /* maybe next time! */ }
 
-//set the waveform property. Note choice of SetInt matches the _Int suffix on the HLVR_EventKey
+//set waveform property. Choice of SetInt matches the _Int suffix on the HLVR_EventKey
 HLVR_Event_SetInt(event, HLVR_EventKey_DiscreteHaptic_Waveform_Int, HLVR_Waveform_Click);
 
-//set the target property, which comes in two flavors: regions or nodes. Here we target regions because we don't 
-//care about any particular device, we just want haptics on someone's chest!
+//set target property, which comes in two flavors: regions or nodes. 
+//here we target regions because we don't care about any particular device
 HLVR_Event_SetUInt32s(event, HLVR_EventKey_Target_Regions_UInt32s, regions.data(), regions.size());
 
 // <snip> send to timeline..

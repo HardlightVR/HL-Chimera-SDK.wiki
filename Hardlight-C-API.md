@@ -52,7 +52,7 @@ HLVR_Event_SetInt(event, HLVR_EventKey_DiscreteHaptic_Waveform_Int, HLVR_Wavefor
 
 //set the target property, which comes in two flavors: regions or nodes. Here we target regions because we don't 
 //care about any particular device, we just want haptics on someone's chest!
-HLVR_Event_SetUInt32s(event, HLVR_EventKey_Target_Regions, regions.data(), regions.size());
+HLVR_Event_SetUInt32s(event, HLVR_EventKey_Target_Regions_UInt32s, regions.data(), regions.size());
 
 // <snip> send to timeline..
 //make sure to cleanup the event
@@ -119,6 +119,24 @@ HLVR_Effect_GetInfo(effect, &info);
 float duration = info.Duration; //in seconds
 float elapsed = info.Elapsed; //in seconds
 if (info.PlaybackState == HLVR_EffectInfo_State_Playing) {
-  //hooray!
+    //hooray!
 }
 ```
+
+## Error handling
+Almost all API calls (except for `HLVR_Version_*` calls and `*_Destroy(ptr)` calls) return an `HLVR_Result` status code.
+
+_To obtain a simple success/fail result_
+```c++
+HLVR_Result sc = HLVR_SomeCall();
+if (HLVR_OK(sc)) {
+    //was successful
+} 
+
+if (HLVR_FAIL(sc)) {
+    //was not successful
+}
+```
+
+All error codes are listed in `HLVR_Errors.h`.
+Currently, required pointer arguments are checked for `nullptr` and associated API calls will return `HLVR_Error_NullArgument`.

@@ -20,7 +20,7 @@ if (HLVR_FAIL(sc)) {
 All error codes are listed in `HLVR_Errors.h`.
 Currently, required pointer arguments are checked for `nullptr` and associated API calls will return `HLVR_Error_NullArgument`.
 
-*For brevity the following code examples will not check the returned status codes.*
+**For brevity the following code examples will not check the returned status codes.**
 
 
 ## Core abstractions

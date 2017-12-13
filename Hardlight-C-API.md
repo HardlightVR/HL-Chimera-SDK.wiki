@@ -1,4 +1,4 @@
-The Hardlight C API is the lowest layer that a developer may interact to create haptic effects. Various wrappers around this functionality exist, e.g. the Unity SDK and the Unreal Engine plugin. Those wrappers provide higher level functionality and abstractions such as [patterns and impulses](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/terminology). 
+The Hardlight C API is the lowest layer that a developer may interact with to create haptic effects. Various wrappers around this functionality exist, e.g. the Unity SDK and the Unreal Engine plugin. Those wrappers provide higher level functionality and abstractions such as [patterns and impulses](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/wiki/terminology). 
 
 If you are writing bindings for a language other than `C#` or `C++`, or you'd like to create your own abstractions, this is a quick overview of the API.
 

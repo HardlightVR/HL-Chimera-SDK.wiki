@@ -17,7 +17,8 @@ if (HLVR_OK(HLVR_System_Create(&system))) {
 }
 //<snip> initialize rest of your game..
 
-//free resources allocated to system, closing connection to runtime and invalidating existing effects
+//free resources allocated to system,
+//closing connection to runtime and invalidating existing effects
 HLVR_System_Destroy(system);
 ```
 

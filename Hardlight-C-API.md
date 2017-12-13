@@ -8,13 +8,8 @@ Almost all API calls (except for `HLVR_Version_*` calls and `*_Destroy(ptr)` cal
 _To obtain a simple success/fail result_
 ```c++
 HLVR_Result sc = HLVR_SomeCall();
-if (HLVR_OK(sc)) {
-    //was successful
-} 
-
-if (HLVR_FAIL(sc)) {
-    //was not successful
-}
+if (HLVR_OK(sc)) { /* was successful */ } 
+if (HLVR_FAIL(sc)) { /* was not successful */ }
 ```
 
 All error codes are listed in `HLVR_Errors.h`.

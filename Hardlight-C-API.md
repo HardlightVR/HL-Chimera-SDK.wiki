@@ -2,7 +2,30 @@ The Hardlight C API is the lowest layer that a developer may interact with to cr
 
 If you are writing bindings for a language other than `C#` or `C++`, or you'd like to create your own abstractions, this is a quick overview of the API.
 
+## Error handling
+Almost all API calls (except for `HLVR_Version_*` calls and `*_Destroy(ptr)` calls) return an `HLVR_Result` status code.
+
+_To obtain a simple success/fail result_
+```c++
+HLVR_Result sc = HLVR_SomeCall();
+if (HLVR_OK(sc)) {
+    //was successful
+} 
+
+if (HLVR_FAIL(sc)) {
+    //was not successful
+}
+```
+
+All error codes are listed in `HLVR_Errors.h`.
+Currently, required pointer arguments are checked for `nullptr` and associated API calls will return `HLVR_Error_NullArgument`.
+
+*For brevity the following code examples will not check the returned status codes.*
+
+
 ## Core abstractions
+
+
 ### HLVR_System
 System is the main context used to interact with the Hardlight runtime. High level actions such as suspending execution of effects and fetching runtime info live here.
 
@@ -12,9 +35,8 @@ _Setting up the system_
 assert(HLVR_Version_IsCompatibleDLL()); 
 
 HLVR_System* system = nullptr;
-if (HLVR_OK(HLVR_System_Create(&system))) { 
-    //system was successfully created. 
-}
+HLVR_System_Create(&system);
+
 //<snip> initialize rest of your game..
 
 //free resources allocated to system,
@@ -46,7 +68,7 @@ _Requesting a 'click' on chest_left and chest_right_
 std::vector<uint32_t> regions = {hlvr_region_chest_left, hlvr_region_chest_right};
 
 HLVR_Event* event = nullptr;
-if (HLVR_FAIL(HLVR_Event_Create(&event, HLVR_EventType_DiscreteHaptic))) { /* maybe next time! */ }
+HLVR_Event_Create(&event, HLVR_EventType_DiscreteHaptic);
 
 //set waveform property. Choice of SetInt matches the _Int suffix on the HLVR_EventKey
 HLVR_Event_SetInt(event, HLVR_EventKey_DiscreteHaptic_Waveform_Int, HLVR_Waveform_Click);
@@ -66,7 +88,7 @@ A timeline is a time-ordered container of events. Once you have built a timeline
 _Adding events to a timeline_
 ```c++
 HLVR_Timeline* timeline = nullptr;
-if (HLVR_FAIL(HLVR_Timeline_Create(&timeline))) { /* drats! */ }
+HLVR_Timeline_Create(&timeline);
 
 //add foo event at 0 seconds
 HLVR_Timeline_AddEvent(timeline, 0.0 /*seconds*/, fooEventPtr);
@@ -86,7 +108,7 @@ An effect is a series of one or more events playing in the system. Effects can b
 _Creating an effect from a timeline_
 ```c++
 HLVR_Effect* effect = nullptr;
-if (HLVR_FAIL(HLVR_Effect_Create(&effect))) { /* guess there'll be no haptics today */ }
+HLVR_Effect_Create(&effect);
 
 //HLVR_Timeline* timelinePtr is in scope
 //HLVR_System* systemPtr is in scope
@@ -124,23 +146,7 @@ if (info.PlaybackState == HLVR_EffectInfo_State_Playing) {
 }
 ```
 
-## Error handling
-Almost all API calls (except for `HLVR_Version_*` calls and `*_Destroy(ptr)` calls) return an `HLVR_Result` status code.
 
-_To obtain a simple success/fail result_
-```c++
-HLVR_Result sc = HLVR_SomeCall();
-if (HLVR_OK(sc)) {
-    //was successful
-} 
-
-if (HLVR_FAIL(sc)) {
-    //was not successful
-}
-```
-
-All error codes are listed in `HLVR_Errors.h`.
-Currently, required pointer arguments are checked for `nullptr` and associated API calls will return `HLVR_Error_NullArgument`.
 
 
 

@@ -7,7 +7,7 @@ This section covers
 
 * If you were specified to use a particular version, use that one, otherwise use the most up to date.  
 * To check for updates, right click on HardlightControl icon and select Updates -> Check now.
-* Make sure you have the latest FTDI drivers: [**Here**] (https://www.ftdichip.com/Drivers/VCP.htm) 
+* Make sure you have the latest FTDI drivers: [**Here**](https://www.ftdichip.com/Drivers/VCP.htm) 
 
 For more information on the service: check the [**Readme**](https://github.com/NullSpaceVR/NullSpace-Chimera-SDK/blob/master/README.md).
 

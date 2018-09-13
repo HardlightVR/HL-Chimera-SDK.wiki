@@ -33,6 +33,8 @@
 * [Suit Troubleshooting](Suit-Troubleshooting)
 * [Haptic Troubleshooting](Haptic-Troubleshooting)
 
+**Native**
+* [Hardlight C API](Hardlight-C-API)
 
 **Want to give feedback?**
 * [Click Here](https://docs.google.com/a/nullspacevr.com/forms/d/e/1FAIpQLSe3aVFxPJRbj9XVhiZpYxSq26RN9yWumBUu0rCacjCu-XkFwQ/viewform)

@@ -2,6 +2,9 @@ The Hardlight C API is the lowest layer that a developer may interact with to cr
 
 If you are writing bindings for a language other than `C#` or `C++`, or you'd like to create your own abstractions, this is a quick overview of the API.
 
+***Note***: if you attempt to play an effect immediately after initializing the HLVR_System, it may not be transmitted and will likely not play. You should wait a few hundred milliseconds before transmitting a timeline. This is usually only an issue in simple test applications; game engines often specify different hooks for loading VS using plugins, so there will be sufficient delay already introduced. 
+
+
 ## Error handling
 Almost all API calls (except for `HLVR_Version_*` calls and `*_Destroy(ptr)` calls) return an `HLVR_Result` status code.
 
